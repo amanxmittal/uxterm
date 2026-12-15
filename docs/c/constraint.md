@@ -1,13 +1,15 @@
 ---
 id: constraint
 title: Constraint
+tags:
+  - UI & Visual Design
+  - UX Laws & Psychology
+description: "The practice of limiting user actions on a system in order to make it easier to use"
 ---
-
-<!-- [![docs-source](https://img.shields.io/badge/SRC-UX%20Companion-blue)](https://play.google.com/store/apps/details?id=com.cyberduck.uxcompanion) -->
 
 #### Define
 
-**The practice of limiting user actions on a system In order to make it easier to use**
+**The practice of limiting user actions on a system in order to make it easier to use**
 
 The right constraints can improve usability by limiting user actions. The concept was introduced by Don Norman, who suggested that the best way to avoid user errors is to prevent them from happening. There are two types of constraint, physical and psychological.
 
@@ -15,13 +17,24 @@ The right constraints can improve usability by limiting user actions. The concep
 
 * **Paths** that allow only linear or curvilinear action, like a scrollbar.
 * **Axes** that enforce rotary motion, like the wheels on a car.
-* **Barriers** that stop or slow down user actions, like "Are you sure?' dialogue boxes.
+* **Barriers** that stop or slow down user actions, like "Are you sure?" dialogue boxes.
 
 **Psychological constraints** use the way that people perceive things to improve the intuitiveness of a design. They can be:
 
 * **Symbols** can be icons or sounds used to label, clarify, and warn users, like an error sound effect.
 * **Conventions** are based on learned practices, like the expectation that underlined text in the color blue will be a link.
 * **Mappings** create a perceived relationship between elements - based on prominence, position, and appearance - to illustrate possible actions, like a label adjacent to a radio button.
+
+#### In Practice & Interviews
+
+* **Example:** Disabling past dates in a flight-booking calendar and disabling the 'Confirm' button—or validating inline—before an invalid date range is submitted.
+* **In an interview:** Describe constraints as error-prevention guardrails (Don Norman): well-placed constraints make invalid states impossible instead of scolding users afterward.
+
+#### Related Terms
+
+* [Affordance](/a/affordance)
+* [Mapping](/m/mapping)
+* [Usability](/u/usability)
 
 #### Resources
 

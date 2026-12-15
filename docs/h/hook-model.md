@@ -1,9 +1,11 @@
 ---
 id: hook-model
 title: Hook Model
+tags:
+  - UX Laws & Psychology
+  - Product Strategy
+description: "A four-phase process that companies use to design habit-forming products and services"
 ---
-
-<!-- [![docs-source](https://img.shields.io/badge/SRC-UX%20Companion-blue)](https://play.google.com/store/apps/details?id=com.cyberduck.uxcompanion) -->
 
 #### Define
 
@@ -17,6 +19,17 @@ The hook has four sequential stages that if repeated can generate unprompted, re
 * **Action** - is the behaviour done in anticipation of reward (e.g. receiving a 'Like'). Actions require triggers and their likelihood depends on the user's motivation and how easy the action is.
 * **Variable Rewards** - are required to form habits. Anticipation of unpredictable rewards is highly motivating, and activates brain areas associated with desire.
 * **Investment** - is what the user puts into the product to improve it for their next use (e.g. inviting friends, subscribing). Investments make triggers more engaging, actions easier, and rewards more exciting, so habits are more likely to form.
+
+#### In Practice & Interviews
+
+* **Example:** Duolingo's daily reminder (Trigger) → 2-minute lesson (Action) → XP/streak celebration (Variable Reward) → setting a personal goal (Investment).
+* **In an interview:** Discuss both the mechanics (Trigger → Action → Variable Reward → Investment) and the ethical boundary between helpful habit loops and manipulative addiction.
+
+#### Related Terms
+
+* [Fogg's Behaviour Model](/f/foggs-behaviour-model)
+* [Persuasive Design](/p/persuasive-design)
+* [Dark Patterns](/d/dark-patterns)
 
 #### Resources
 

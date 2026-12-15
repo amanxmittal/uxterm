@@ -1,9 +1,11 @@
 ---
 id: native-web-hybrid-apps
 title: Native, Web and Hybrid Apps
+tags:
+  - Product Strategy
+  - UI & Visual Design
+description: "Different approaches used to deliver mobile apps"
 ---
-
-<!-- [![docs-source](https://img.shields.io/badge/SRC-UX%20Companion-blue)](https://play.google.com/store/apps/details?id=com.cyberduck.uxcompanion) -->
 
 #### Define
 
@@ -18,6 +20,17 @@ When creating an app a number of different approaches can be used:
 3. Hybrid apps Are web apps wrapped in a native apps to allow access to all device features and produce a better user experience. Like native apps, they are installed from an app store. 
 
 Each type of app has pros and cons, so the choice depends on your objectives and audience needs.
+
+#### In Practice & Interviews
+
+* **Example:** Choosing a responsive web app for quick search discovery and broad reach vs. a native iOS/Android app when offline GPS, camera, or OS widgets are core.
+* **In an interview:** Frame platform choice around user context and constraints: cost/maintenance speed vs. platform conventions, offline reliability, and hardware access.
+
+#### Related Terms
+
+* [Responsive Web Design (RWD)](/r/responsive-web-design)
+* [Mobile-First Design](/m/mobile-first-design)
+* [Omni-channel UX](/o/omni-channel-ux)
 
 #### Resources
 

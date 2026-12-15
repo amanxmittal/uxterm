@@ -1,9 +1,11 @@
 ---
 id: content-strategy
 title: Content Strategy
+tags:
+  - Information Architecture
+  - Product Strategy
+description: "The planning, creation, and management of content"
 ---
-
-<!-- [![docs-source](https://img.shields.io/badge/SRC-UX%20Companion-blue)](https://play.google.com/store/apps/details?id=com.cyberduck.uxcompanion) -->
 
 #### Define
 
@@ -11,9 +13,20 @@ title: Content Strategy
 
 Content strategy is a collective term for many tasks related to the management of a set of content for a website or similar system, particularly with regards to creation, delivery, and maintenance.
 
-It is the role Of a content strategist to ensure each piece of content is delivered in the most appropriate form (be it text, video, image, or other media) and that it is findable, readable, understandable, actionable, and shareable.
+It is the role of a content strategist to ensure each piece of content is delivered in the most appropriate form (be it text, video, image, or other media) and that it is findable, readable, understandable, actionable, and shareable.
 
 Though content strategy is related to information architecture, the latter is more concerned with categorisation and labelling of content.
+
+#### In Practice & Interviews
+
+* **Example:** Auditing an onboarding flow's empty states, tooltips, and help articles so every screen uses consistent terminology ('Workspace' instead of alternating with 'Team' and 'Org').
+* **In an interview:** Clarify how Content Strategy complements IA: IA structures and labels the system, while Content Strategy plans what content exists, who owns it, and how it speaks to users.
+
+#### Related Terms
+
+* [Information Architecture](/i/information-architecture)
+* [Cooperative Principle](/c/cooperative-principle)
+* [Searchability](/s/searchability)
 
 #### Resources
 

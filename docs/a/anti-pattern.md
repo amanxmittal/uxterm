@@ -1,19 +1,21 @@
 ---
 id: anti-pattern
 title: Anti-Pattern
+tags:
+  - UI & Visual Design
+  - Accessibility & Ethics
+description: "A common response to a repeated issue, which can be ineffective"
 ---
-
-<!-- [![docs-source](https://img.shields.io/badge/SRC-UX%20Companion-blue)](https://play.google.com/store/apps/details?id=com.cyberduck.uxcompanion) -->
 
 #### Define
 
 **A common response to a repeated issue, which can be ineffective**
 
-Coined by Andrew Koenig in 1995. anti-patterns are the ineffective opposite of reliable design patterns. Two factors that must be present to define the common response (or solution) as an anti- pattern, rather than a bad idea or habit.
+Coined by Andrew Koenig in 1995, anti-patterns are the ineffective opposite of reliable design patterns. There are two factors that must be present to define the common response (or solution) as an anti-pattern, rather than a bad idea or habit.
 
 These are:
 
-* The course Of action appears helpful initially, but typically generates more negative outcomes than positive
+* The course of action appears helpful initially, but typically generates more negative outcomes than positive
 * There is another solution that has been documented and validated as more effective
 
 Anti-patterns can occur from lack of knowledge (or experience) with solving a problem, or little awareness of other solutions. Others are caused by applying a good design pattern to an incompatible issue.
@@ -25,7 +27,18 @@ Common anti-patterns include:
 * Design by committee: involving too many contributors in a design process, without a unifying vision
 * Scope creep: unregulated changes or adding new features to a project, after the original key requirements have been agreed
 
+#### In Practice & Interviews
+
+* **Example:** Using placeholder text inside form inputs without persistent labels—it saves vertical space initially, but causes users to forget what a field asked for once they start typing.
+* **In an interview:** Share a real example of an anti-pattern you spotted in a critique or audit and explain the proven design pattern you replaced it with.
+
+#### Related Terms
+
+* [Design Pattern](/d/design-pattern)
+* [Dark Patterns](/d/dark-patterns)
+* [Pattern Library](/p/pattern-library)
+
 #### Resources
 
 * 📃 [Anti-Patterns](https://sourcemaking.com/antipatterns) - SourceMaking
-* 📃 [User Interface Anti-Patterns](http://ui-patterns.com/blog/User-Interface-AntiPatterns) - Ui Patterns
+* 📃 [User Interface Anti-Patterns](https://ui-patterns.com/blog/User-Interface-AntiPatterns) - UI Patterns

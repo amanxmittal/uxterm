@@ -1,34 +1,33 @@
-# uxterm
- 
-![image](https://user-images.githubusercontent.com/77000136/146529640-fb4a0dc8-af62-4249-ae05-fa3286b46a22.png#gh-light-mode-only)
-![image](https://user-images.githubusercontent.com/77000136/146529660-5a68acb5-e6a3-4634-8603-5c03e52779ea.png#gh-dark-mode-only)
+# UX Terms (`uxterm`)
 
-[![GitHub tag](https://img.shields.io/github/tag/infinum/eightshift-docs.svg?style=for-the-badge)](https://github.com/infinum/eightshift-docs)
-[![GitHub stars](https://img.shields.io/github/stars/infinum/eightshift-docs.svg?style=for-the-badge&label=Stars)](https://github.com/infinum/eightshift-docs/)
-[![license](https://img.shields.io/github/license/infinum/eightshift-docs.svg?style=for-the-badge)](https://github.com/infinum/eightshift-docs)
+An A–Z glossary of common User Experience (UX) design, UI, research, and writing terms, built with [Docusaurus](https://docusaurus.io/) and hosted at [uxterm.amanmittal.me](https://uxterm.amanmittal.me).
 
-# Eightshift Docs
+## Local Development
 
-A documentation website for Eightshift open source projects.
+1. Clone this repository:
+   ```bash
+   git clone https://github.com/amanxmittal/uxterm.git
+   cd uxterm
+   ```
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+3. Start the local development server:
+   ```bash
+   npm start
+   ```
+4. Build the static site:
+   ```bash
+   npm run build
+   ```
 
-Visit:
+## Content Structure
 
-[https://infinum.github.io/eightshift-docs/](https://infinum.github.io/eightshift-docs/).
-    
-To run docs locally:
-
-1. Clone this repo
-2. Navigate to `websites` folder inside the repo
-3. Run `npm install`
-4. Run `npm start`
-
-## Who do I talk to?
-
-If you have any questions or problems, please [open an issue](https://github.com/infinum/eightshift-docs/issues) on github and we will do our best to give you a timely answer.
-
-## Maintainers
-Eightshift Docs is maintained and sponsored by
-[Eightshift](https://eightshift.com) and [Infinum](https://infinum.com).
+- `docs/welcome.md` — Home / introduction page served at `/`
+- `docs/<letter>/<term>.md` — Individual UX glossary entries with definitions and curated resources
+- `sidebars.js` — Alphabetical navigation configuration
 
 ## License
-Eightshift Docs &copy;2021 [Eightshift](https://eightshift.com) and [Infinum](https://infinum.com). It is free software, and may be redistributed under the terms specified in the LICENSE file.
+
+MIT License — Copyright (c) 2022 Aman Mittal. See [LICENSE](./LICENSE) for details.

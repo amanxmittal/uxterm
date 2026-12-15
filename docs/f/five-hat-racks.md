@@ -1,9 +1,10 @@
 ---
 id: five-hat-racks
 title: Five Hat Racks
+tags:
+  - Information Architecture
+description: "Information can be organised in five ways: by category, time, location, alphabet, and continuum"
 ---
-
-<!-- [![docs-source](https://img.shields.io/badge/SRC-UX%20Companion-blue)](https://play.google.com/store/apps/details?id=com.cyberduck.uxcompanion) -->
 
 #### Define
 
@@ -23,8 +24,17 @@ The five methods are also known by the acronym ‘LATCH’.
 
 The name is derived from an analogy, where 'hats' represent information, and 'racks' are the organisation strategies on which they are hung.
 
+#### In Practice & Interviews
+
+* **Example:** An e-commerce shoe store letting shoppers switch organization from Category (Running, Casual) to Price (Continuum) or Brand (Alphabetical).
+* **In an interview:** Reference Richard Saul Wurman's LATCH framework (Location, Alphabet, Time, Category, Hierarchy) when justifying how you structured navigation or filters.
+
+#### Related Terms
+
+* [Information Architecture](/i/information-architecture)
+* [Sitemap](/s/sitemap)
+* [Findability](/f/findability)
+
 #### Resources
 
-* 📃 [Creating a Framework for Your Ideas](https://dougtoft.net/2014/03/11/creating-a-framework-for-your-ideas/) - Doug Toft
-* 📃 [ Information Anxiety](http://www.jonkolko.com/projectFiles/scad/IACT370_04_InformationAnxiety.pdf) - Richard S. Wurman (summary by Jon Kolko)
 * ▶️ [The Five Hat Racks](https://www.youtube.com/watch?v=Tgi1JQGHENI) - W. Wong

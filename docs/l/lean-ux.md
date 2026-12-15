@@ -1,9 +1,11 @@
 ---
 id: lean-ux
 title: Lean UX
+tags:
+  - Product Strategy
+  - Testing & Validation
+description: "A design practice which focuses on the end-goal and the elimination of unnecessary tasks"
 ---
-
-<!-- [![docs-source](https://img.shields.io/badge/SRC-UX%20Companion-blue)](https://play.google.com/store/apps/details?id=com.cyberduck.uxcompanion) -->
 
 #### Define
 
@@ -16,6 +18,17 @@ With this approach, traditional documents are stripped down to their bare compon
 A key element is feedback — early and often - both from the development team and users.
 
 Lean UX requires input from the whole team to ensure success, rather than relying on a solitary designer working to a specification.
+
+#### In Practice & Interviews
+
+* **Example:** Testing a concierge 'manual' version of a meal-planning service using a simple Typeform and WhatsApp messages before writing any recommendation engine code.
+* **In an interview:** Frame Lean UX around hypotheses and outcomes over heavy deliverables: 'We believe [feature] for [users] will achieve [outcome]; we'll know we succeeded when [metric].'
+
+#### Related Terms
+
+* [Agile](/a/agile)
+* [Minimum Viable Product (MVP)](/m/minimum-viable-product)
+* [Iterative Design](/i/iterative-design)
 
 #### Resources
 

@@ -1,9 +1,11 @@
 ---
 id: think-aloud-protocol
 title: Think-Aloud Protocol
+tags:
+  - User Research
+  - Testing & Validation
+description: "A method of gathering verbal data during usability testing"
 ---
-
-<!-- [![docs-source](https://img.shields.io/badge/SRC-UX%20Companion-blue)](https://play.google.com/store/apps/details?id=com.cyberduck.uxcompanion) -->
 
 #### Define
 
@@ -17,9 +19,20 @@ There are two main approaches: capturing what is recorded during the task, and w
 
 A slightly different method is the Talk-Aloud Protocol. Users only describe their actions, and do not offer an explanation. This can be more objective, as the users do not interpret their actions for the researcher, or justify their choices.
 
+#### In Practice & Interviews
+
+* **Example:** Asking a participant in a usability session to narrate what they expect to happen before clicking 'Schedule', revealing that the label felt ambiguous.
+* **In an interview:** Mention moderator discipline: stay neutral, avoid rescuing participants too early, and watch for mismatches between what users *say* and what they actually *click*.
+
+#### Related Terms
+
+* [User Testing](/u/user-testing)
+* [Heuristic Evaluation](/h/heuristic-evaluation)
+* [Eye Tracking](/e/eye-tracking)
+
 #### Resources
 
 * 📘 [Smashing UX Design: Foundations for Designing Online user Experiences](https://www.amazon.co.uk/Smashing-Design-Foundations-Designing-Experiences/dp/0470666854) - Jesmond Allen, James Chudley
 * 📃 [Think aloud protocol](https://en.wikipedia.org/wiki/Think_aloud_protocol) - Wikipedia
 * 📃 [Thinking Aloud: The #1 Usability Tool](https://www.nngroup.com/articles/thinking-aloud-the-1-usability-tool/) - Nielsen Norman Group
-* 📃 [Verbal Protocols](http://www.designcritique.net/podcasts/wordcast-verbal-protocols-thinking-aloud/) - Design Critique
+* 📃 [Verbal Protocols](https://www.designcritique.net/podcasts/wordcast-verbal-protocols-thinking-aloud/) - Design Critique

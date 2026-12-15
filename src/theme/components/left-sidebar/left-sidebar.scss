@@ -4,7 +4,7 @@
 	background-color: var(--global-colors-cararra);
 	display: none;
 	margin-top: calc(-1 * var(--global-header-height));
-	border-right: none;
+	border-right: 1px solid var(--global-border-subtle);
 	min-height: 100vh;
 
 	> * {

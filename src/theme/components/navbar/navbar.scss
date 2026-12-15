@@ -1,41 +1,44 @@
 #__docusaurus .navbar {
-	$this: &;
 	box-shadow: none;
+	border-bottom: 1px solid var(--global-border-subtle);
 	height: var(--global-header-height);
 	background-color: var(--global-colors-white);
 	padding: 0;
 	display: flex;
-	box-shadow: 0 2px 3px var(--global-shadow-elephant);
 
 	&__inner {
 		padding: 0 var(--global-gutter);
 		margin: 0 auto;
+		align-items: center;
+	}
+
+	&__items {
+		gap: 4px;
 	}
 
 	&__link {
-		@extend .paragraph-size--medium;
+		font-size: 14.5px;
 		font-weight: 500;
-		padding: 0 20px;
-		transition: {
-			property: color;
-			timing-function: ease-out;
-			duration: 0.3s;
-		}
+		padding: 6px 12px;
+		border-radius: var(--global-border-radius);
+		transition: color 0.18s ease, background-color 0.18s ease;
 		color: var(--global-colors-cape);
 
-		&:hover {
+		&:hover,
+		&--active {
 			color: var(--global-colors-mandy);
+			background-color: var(--global-colors-cararra);
 		}
 	}
 
 	&__brand {
 		height: auto;
-		margin: 0;
+		margin: 0 18px 0 0;
 	}
 
 	&__logo {
 		height: auto;
-		max-width: 156px;
+		max-width: 144px;
 		margin: 0;
 
 		img {
@@ -43,56 +46,36 @@
 		}
 	}
 
-	&__search {
-		height: 48px;
-		padding-left: 20px;
-		display: none;
-
-		@include media(tablet up) {
-			display: block;
-		}
-	}
-
 	&__search-input {
-		width: 122px;
-		height: 100%;
-		background-color: var(--global-colors-white);
-		padding-left: 40px;
-		padding-right: 20px;
+		height: 36px;
+		border-radius: var(--global-border-radius);
+		border: 1px solid var(--global-border-subtle);
+		background-color: var(--global-colors-cararra);
 		font-family: var(--global-font-family);
-		@extend .paragraph-size--medium;
-		font-weight: 500;
-		color: var(--global-colors-nevada);
-		transition: {
-			property: width;
-			timing-function: ease-out;
-			duration: 0.3s;
-		}
-
-		&:focus {
-			width: 300px;
-			transition: {
-				property: width;
-				timing-function: ease-out;
-				duration: 0.3s;
-			}
-		}
+		font-size: 14px;
+		color: var(--global-colors-elephant);
 
 		&::placeholder {
 			color: var(--global-colors-nevada);
 		}
+
+		&:focus {
+			border-color: var(--global-colors-accent);
+			background-color: var(--global-surface-card);
+		}
 	}
 
 	&__toggle {
-		background-color: var(--global-colors-white);
-		border-radius: 50%;
+		background-color: transparent;
+		border-radius: var(--global-border-radius);
 		width: var(--global-mobile-nav-button-size);
 		height: var(--global-mobile-nav-button-size);
 		display: flex;
 		align-items: center;
 		justify-content: center;
-		padding: 9px;
-		margin-right: 20px;
+		padding: 8px;
+		margin-right: 12px;
+		color: var(--global-colors-elephant);
 
 		@include media(desktop up) {
 			display: none;

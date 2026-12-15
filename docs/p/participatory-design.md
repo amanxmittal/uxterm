@@ -1,9 +1,11 @@
 ---
 id: participatory-design
 title: Participatory Design
+tags:
+  - User Research
+  - Accessibility & Ethics
+description: "Including the widest range of stakeholders throughout the design process"
 ---
-
-<!-- [![docs-source](https://img.shields.io/badge/SRC-UX%20Companion-blue)](https://play.google.com/store/apps/details?id=com.cyberduck.uxcompanion) -->
 
 #### Define
 
@@ -13,9 +15,19 @@ This approach to the design process directly involves stakeholders, from project
 
 Quick, low-fidelity exercises like card sorting and paper prototyping are often used in participatory design to start conversations and draw out useful knowledge.
 
+#### In Practice & Interviews
+
+* **Example:** Inviting nurses and clinic receptionists to co-sketch the patient intake dashboard alongside designers rather than only showing them a finished prototype months later.
+* **In an interview:** Distinguish designing *for* users from designing *with* users: participatory co-design surfaces domain edge cases and builds stakeholder buy-in early.
+
+#### Related Terms
+
+* [User Centred Design](/u/user-centred-design)
+* [Brainstorming](/b/brainstorming)
+* [Card Sorting](/c/card-sorting)
+
 #### Resources
 
 * 📃 [Building Clickthrough Prototypes To Support Participatory Design](https://www.smashingmagazine.com/2014/03/building-clickthrough-prototypes-to-support-participatory-design/) - Smashing magazine
-* 📃 [From User-Centered to Participatory Design Approaches](http://www.maketools.com/articles-papers/FromUsercenteredtoParticipatory_Sanders_%2002.pdf) - SonicRim
 * 📃 [Participatory design](https://en.wikipedia.org/wiki/Participatory_design) - Wikipedia
 * 📘 [Routledge Handbook of Participatory Design](https://www.amazon.co.uk/Routledge-Handbook-Participatory-International-Handbooks-ebook/dp/B009W4BNM4) - Jesper Simonsen, Toni Robertson

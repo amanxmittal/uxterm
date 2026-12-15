@@ -1,9 +1,11 @@
 ---
 id: persuasive-design
 title: Persuasive Design
+tags:
+  - UX Laws & Psychology
+  - Accessibility & Ethics
+description: "Designing interactions to influence the behaviour and decisions of users"
 ---
-
-<!-- [![docs-source](https://img.shields.io/badge/SRC-UX%20Companion-blue)](https://play.google.com/store/apps/details?id=com.cyberduck.uxcompanion) -->
 
 #### Define
 
@@ -21,6 +23,17 @@ Examples of persuasive design techniques are:
 * **Positive Reinforcement** : telling users when they are doing well to keep them engaged.
 * **Loss Aversion** : telling users when they are about to miss out on something is a chance to hold their attention.
 * **The Power of Free** : users tend to go for items that are free, even if there is a price later on.
+
+#### In Practice & Interviews
+
+* **Example:** Pre-selecting a green eco-shipping default and showing community savings ('Join 12,000 paperless subscribers') while keeping opt-out equally prominent and easy.
+* **In an interview:** Draw the ethical line clearly: persuasive design nudges users toward goals *they* value transparently; dark patterns trick or trap users against their intent.
+
+#### Related Terms
+
+* [Fogg's Behaviour Model](/f/foggs-behaviour-model)
+* [Dark Patterns](/d/dark-patterns)
+* [Social Proof](/s/social-proof)
 
 #### Resources
 

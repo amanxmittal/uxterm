@@ -1,13 +1,15 @@
 ---
 id: dark-patterns
 title: Dark Patterns
+tags:
+  - Accessibility & Ethics
+  - UX Laws & Psychology
+description: "Interfaces designed to trick users into taking actions they may not choose otherwise"
 ---
-
-<!-- [![docs-source](https://img.shields.io/badge/SRC-UX%20Companion-blue)](https://play.google.com/store/apps/details?id=com.cyberduck.uxcompanion) -->
 
 #### Define
 
-**Interfaces designed to trick users Into taking actions they may not choose otherwise**
+**Interfaces designed to trick users into taking actions they may not choose otherwise**
 
 These visual techniques take advantage of cognitive bias. They are intentionally used to create interfaces that make users take actions that benefit the business - which they may not choose otherwise.
 
@@ -19,13 +21,24 @@ Common dark patterns include:
 
 * **Roach motel**: interfaces that make it easy for users to achieve goals, but difficult to exit if they desire e.g. memberships that are hard to cancel.
 * **Forced continuity**: after subscribing to a free trial, automatically rolling users over to a paid plan.
-* **Sneak Into basket**: interfaces that add an extra item (or fee) to baskets during the online purchase process.
+* **Sneak into basket**: interfaces that add an extra item (or fee) to baskets during the online purchase process.
 
 The outcomes seem lucrative, manipulating users to achieve business goals rapidly. But dark patterns are regarded as an unethical approach. Some businesses using these techniques have been publicly fined, which could reduce brand perception. Persuasive design has been advocated as the alternative.
 
+#### In Practice & Interviews
+
+* **Example:** Making it one click to subscribe to a membership online while forcing users to call customer support during business hours to cancel ('Roach Motel').
+* **In an interview:** Articulate why deceptive patterns hurt long-term retention, brand trust, and legal compliance (e.g., GDPR/FTC enforcement)—and offer ethical persuasive alternatives.
+
+#### Related Terms
+
+* [Persuasive Design](/p/persuasive-design)
+* [Cognitive Bias](/c/cognitive-bias)
+* [Privacy by Design](/p/privacy-by-design)
+
 #### Resources
 
-* 📃 [Dark Patterns: Deception vs. Honesty in Ul Design](https://alistapart.com/article/dark-patterns-deception-vs.-honesty-in-ui-design) - Harry Brignull
+* 📃 [Dark Patterns: Deception vs. Honesty in UI Design](https://alistapart.com/article/dark-patterns-deception-vs.-honesty-in-ui-design) - Harry Brignull
 * 📘 [Evil by Design](https://www.amazon.co.uk/Evil-Design-Interaction-Lead-Temptation/dp/1118422147) - Chris Nodder
 * 📃 [SXSW 2016 Talk: Dark Times for Dark Patterns](https://www.slideshare.net/criviga/dark-times-for-dark-patterns-59440001) - Cristina Viganö and Neil Dawson
-* 🧑‍💻 [darkpatterns.org](https://darkpatterns.org/) - Harry Brignull
+* 🧑‍💻 [Deceptive Design (formerly darkpatterns.org)](https://deceptive.design/) - Harry Brignull

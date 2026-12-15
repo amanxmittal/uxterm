@@ -1,9 +1,11 @@
 ---
 id: mental-conceptual-model
 title: Mental/Conceptual Model
+tags:
+  - UX Laws & Psychology
+  - Information Architecture
+description: "The concepts and thought processes which define a user's understanding of a system's functions or structure"
 ---
-
-<!-- [![docs-source](https://img.shields.io/badge/SRC-UX%20Companion-blue)](https://play.google.com/store/apps/details?id=com.cyberduck.uxcompanion) -->
 
 #### Define
 
@@ -12,6 +14,17 @@ title: Mental/Conceptual Model
 Users have a mental picture of how a system is organised, often mapping how objects work in the physical world. If the model used by the system designers is similar (or complementary) to the user's mental model, the user's understanding of that system is accurate. If the system uses a different model from the user's own, it can be difficult to use.
 
 A system's actual model, whether or not it is compatible with the user's own, is known as the conceptual model. It is important to thoroughly research users' understanding to be sure the conceptual and mental models are compatible.
+
+#### In Practice & Interviews
+
+* **Example:** A cloud drive using 'Folders', 'Trash', and 'Drag-and-drop' mirrors users' mental model of a physical desk/desktop so they predict how files behave immediately.
+* **In an interview:** Explain that usability friction happens when the developer's implementation model leaks into the UI instead of matching the user's mental model.
+
+#### Related Terms
+
+* [Mapping](/m/mapping)
+* [Information Architecture](/i/information-architecture)
+* [Skeumorphism](/s/skeumorphism)
 
 #### Resources
 

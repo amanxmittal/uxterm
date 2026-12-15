@@ -1,9 +1,11 @@
 ---
 id: leading
 title: Leading
+tags:
+  - UI & Visual Design
+  - Accessibility & Ethics
+description: "The space between each line of text"
 ---
-
-<!-- [![docs-source](https://img.shields.io/badge/SRC-UX%20Companion-blue)](https://play.google.com/store/apps/details?id=com.cyberduck.uxcompanion) -->
 
 #### Define
 
@@ -15,8 +17,19 @@ Increasing or decreasing the spacing between lines of a block of text can alter 
 
 Leading is also used to create vertical rhythm on pages. Techniques include maintaining consistent spaces between different elements and repeating patterns, like a list of news articles. This allows the page to appear organised, balanced and easier to read as a whole.
 
+#### In Practice & Interviews
+
+* **Example:** Setting body copy at `16px` with a `1.5` (`24px`) line height so readers' eyes effortlessly track from the end of one line to the start of the next.
+* **In an interview:** Connect typography spacing directly to accessibility and readability: WCAG 1.4.12 recommends supporting line height of at least `1.5×` font size.
+
+#### Related Terms
+
+* [Legibility vs Readability](/l/legibility-vs-readability)
+* [Modular Scale](/m/modular-scale)
+* [Web Accessibility](/w/web-accessibility)
+
 #### Resources
 
 * 📃 [Leading](https://en.wikipedia.org/wiki/Leading) - Wikipedia
-* 📃 [Line Spacing](http://practicaltypography.com/line-spacing.html) - Matthew Butterick
+* 📃 [Line Spacing](https://practicaltypography.com/line-spacing.html) - Matthew Butterick
 * 📃 [Why is Vertical Rhythm an Important Typography Practice?](https://zellwk.com/blog/why-vertical-rhythms/) - Zell Liew

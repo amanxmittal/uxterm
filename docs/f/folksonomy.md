@@ -1,9 +1,10 @@
 ---
 id: folksonomy
 title: Folksonomy
+tags:
+  - Information Architecture
+description: "A system of user-defined content classification, where content Is tagged' with phrases they feel reflect the subject"
 ---
-
-<!-- [![docs-source](https://img.shields.io/badge/SRC-UX%20Companion-blue)](https://play.google.com/store/apps/details?id=com.cyberduck.uxcompanion) -->
 
 #### Define
 
@@ -15,8 +16,18 @@ The term ‘Folksonomy’ was created by Thomas Vander Wal in 2004 to describe t
 
 A folksonomy gives rise to collective intelligence. But, as it’s publicly sourced, the system can be open to abuse. Tag clouds are a common visualisation of folksonomy, with the most used phrases appearing more prominently than others. This sort of functionality can be found most regularly on blogs or news sites, where a large amount of content can create patterns in phrase popularity.
 
+#### In Practice & Interviews
+
+* **Example:** Allowing users on Stack Overflow or Notion to tag items freely (`#ux-research`, `#onboarding`) so shared community labels emerge organically.
+* **In an interview:** Contrast Folksonomy (bottom-up user tags) with Taxonomy (top-down curated hierarchy) and explain how hybrid systems avoid tag chaos.
+
+#### Related Terms
+
+* [Information Architecture](/i/information-architecture)
+* [Card Sorting](/c/card-sorting)
+* [Findability](/f/findability)
+
 #### Resources
 
 * 📃 [Folksonomies (Social Tagging)](http://www.gartner.com/it-glossary/folksonomy) - Gartner Research
-* 📃 [Folksonomies: A User-Driven Approach to Organizing Content](https://articles.uie.com/folksonomies/) - Joshua Porter
-* 📃 [Folksonomy Definition and Wikipedia](http://www.vanderwal.net/random/entrysel.php?blog=1750) - Thomas Vander Wal
+* 📃 [Folksonomy Definition and Wikipedia](https://www.vanderwal.net/random/entrysel.php?blog=1750) - Thomas Vander Wal

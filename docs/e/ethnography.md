@@ -1,19 +1,31 @@
 ---
 id: ethnography
 title: Ethnography
+tags:
+  - User Research
+description: "A qualitative research method where behaviour is observed in its natural setting"
 ---
-
-<!-- [![docs-source](https://img.shields.io/badge/SRC-UX%20Companion-blue)](https://play.google.com/store/apps/details?id=com.cyberduck.uxcompanion) -->
 
 #### Define
 
-**A qualitative research method where behaviour Is observed In Its natural setting**
+**A qualitative research method where behaviour is observed in its natural setting**
 
 Ethnography is a practice that emphasizes the detailed observation of people in naturally occurring settings. It originated in anthropology, with researchers studying a culture by spending long periods of time within it.
 
-In user Experience terms, ethnography is when researchers observe and/or interact with users in areas of their everyday lives. This contrasts with interview-based research which is usually more time limited, takes place outside the user's environment and is limited to a specific discussion format.
+In user experience terms, ethnography is when researchers observe and/or interact with users in areas of their everyday lives. This contrasts with interview-based research which is usually more time limited, takes place outside the user's environment and is limited to a specific discussion format.
 
 Ethnography enables researchers to go beyond demographics and gather rich data about users' lifestyles, attitudes, motivations and context that couldn't be achieved through other methods.
+
+#### In Practice & Interviews
+
+* **Example:** Shadowing warehouse workers during a 2-hour shift to see how gloves, dim lighting, and loud scanners shape how they actually hold and tap a handheld inventory tablet.
+* **In an interview:** Highlight why contextual observation beats self-reported surveys: people omit workarounds and sticky notes when interviewed in a conference room.
+
+#### Related Terms
+
+* [User Testing](/u/user-testing)
+* [Personas](/p/personas)
+* [User Journey](/u/user-journey)
 
 #### Resources
 

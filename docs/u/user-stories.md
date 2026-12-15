@@ -1,15 +1,17 @@
 ---
 id: user-stories
 title: User Stories
+tags:
+  - Product Strategy
+  - User Research
+description: "In an Agile environment, this tool is used to describe a feature from the end user's perspective, in simple language"
 ---
-
-<!-- [![docs-source](https://img.shields.io/badge/SRC-UX%20Companion-blue)](https://play.google.com/store/apps/details?id=com.cyberduck.uxcompanion) -->
 
 #### Define
 
-**In an Agile environment, this tool is used to describe a feature from the end user's perspective, In simple language**
+**In an Agile environment, this tool is used to describe a feature from the end user's perspective, in simple language**
 
-Writing user stories helps to gather all the requirements of a product's audience. Then, project managers can prioritize what order they should be solved, involving the production team and stakeholders. A user story contains a role or user type (the 'who'), a goal or desire (the 'what) and finally a benefit (the 'why'). They must be brief and written in plain language, so non- technical people can easily understand them. A user story is
+Writing user stories helps to gather all the requirements of a product's audience. Then, project managers can prioritize what order they should be solved, involving the production team and stakeholders. A user story contains a role or user type (the 'who'), a goal or desire (the 'what') and finally a benefit (the 'why'). They must be brief and written in plain language, so non-technical people can easily understand them. A user story is
 normally structured as follows:
 
 "As a _____ I want to _____ so that _____"
@@ -32,12 +34,23 @@ Some of the benefits of using user stories are:
 Some of the cons are:
 
 * If created just by using personas, they could be based on assumptions. Job stories are an alternative tool
-* They do not address non- functional requirements
+* They do not address non-functional requirements
 * They can be too vague
+
+#### In Practice & Interviews
+
+* **Example:** 'As a returning shopper, I want to reorder my past groceries in one click so I can finish weekly shopping in under two minutes'—paired with clear acceptance criteria.
+* **In an interview:** Explain how designers help refine user stories by grounding the 'who' and 'why' in research and comparing User Stories with context-rich Job Stories.
+
+#### Related Terms
+
+* [Job Stories](/j/job-stories)
+* [Agile](/a/agile)
+* [Personas](/p/personas)
 
 #### Resources
 
-* 📃 [10 tips for writing good user stories](http://www.romanpichler.com/blog/10-tips-writing-good-user-stories/) - Roman Pichler
+* 📃 [10 tips for writing good user stories](https://www.romanpichler.com/blog/10-tips-writing-good-user-stories/) - Roman Pichler
 * 📃 [User Stories](https://www.agilealliance.org/glossary/user-stories/) - Agile Alliance
 * 📘 [User Stories applied](https://www.amazon.com/User-Stories-Applied-Software-Development/dp/0321205685) - Mike Cohn
-* 📃 [User stories: An agile introduction](http://www.agilemodeling.com/artifacts/userStory.htm) - Agile Modeling
+* 📃 [User stories: An agile introduction](https://agilemodeling.com/artifacts/userStory.htm) - Agile Modeling

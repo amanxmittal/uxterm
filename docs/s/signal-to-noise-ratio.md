@@ -1,9 +1,11 @@
 ---
 id: signal-to-noise-ratio
 title: Signal-to-Noise Ratio
+tags:
+  - UI & Visual Design
+  - UX Laws & Psychology
+description: "The ratio of relevant to irrelevant information visible in a display"
 ---
-
-<!-- [![docs-source](https://img.shields.io/badge/SRC-UX%20Companion-blue)](https://play.google.com/store/apps/details?id=com.cyberduck.uxcompanion) -->
 
 #### Define
 
@@ -13,8 +15,18 @@ This term is borrowed from scientific and engineering fields such as electronics
 
 Designers should consider removing, hiding, or reducing the visual weight of unimportant information to increase the SNR ratio, and therefore clarity.
 
+#### In Practice & Interviews
+
+* **Example:** Replacing heavy zebra-striping, drop shadows, and thick borders in an analytics table with generous whitespace and subtle row dividers so the actual numbers pop.
+* **In an interview:** Cite Edward Tufte's data-ink ratio alongside Signal-to-Noise Ratio when presenting dashboard or table redesigns.
+
+#### Related Terms
+
+* [Ockham's Razor](/o/ockhams-razor)
+* [The KISS Principle](/t/the-kiss-principle)
+* [Visual Weight](/v/visual-weight)
+
 #### Resources
 
-* 📃 [Designing for Noise](http://www.uxbooth.com/articles/designing-for-noise/) - UX Booth
-* 📃 [Signal to noise ratio and the elimination of the nonessential](http://www.presentationzen.com/presentationzen/2007/03/signaltonoise_r.html) - Presentation Zen
+* 📃 [Signal-to-noise ratio](https://en.wikipedia.org/wiki/Signal-to-noise_ratio) - Wikipedia
 * 📘 [Universal Principles of Design](https://www.amazon.co.uk/gp/product/1592535879) - Lidwell, Holden and Butler

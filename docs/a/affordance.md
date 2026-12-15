@@ -1,9 +1,11 @@
 ---
 id: affordance
 title: Affordance
+tags:
+  - UI & Visual Design
+  - UX Laws & Psychology
+description: "The properties of an object which allow its function"
 ---
-
-<!-- [![docs-source](https://img.shields.io/badge/SRC-UX%20Companion-blue)](https://play.google.com/store/apps/details?id=com.cyberduck.uxcompanion) -->
 
 #### Define
 
@@ -18,6 +20,17 @@ Cues can be used to communicate actions afforded by an object. The ridges of a b
 Affordances can be deliberately constrained to enable only correct or desired actions. A bottle screw cap cannot be tightened further when the bottle is scaled. A door with a plate instead of a handle cannot be pulled. A car steering wheel won't turn any further when the wheels themselves are at the limit of their movement.
 
 Both actual and perceived affordances must be considered in design. Desired actions cannot be carried out if the object does not afford it, and afforded actions will not be carried out if the user does not perceive they are possible.
+
+#### In Practice & Interviews
+
+* **Example:** A raised button with a subtle shadow and label ('Save changes') affords clicking, whereas flat underlined blue text affords navigation.
+* **In an interview:** Distinguish between real affordances and perceived affordances (signifiers): good UI makes interactive states obvious without forcing users to hover or guess.
+
+#### Related Terms
+
+* [Mapping](/m/mapping)
+* [Constraint](/c/constraint)
+* [Skeumorphism](/s/skeumorphism)
 
 #### Resources
 

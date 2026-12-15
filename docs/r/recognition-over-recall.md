@@ -1,9 +1,11 @@
 ---
 id: recognition-over-recall
 title: Recognition over Recall
+tags:
+  - UX Laws & Psychology
+  - UI & Visual Design
+description: "Recognising familiar things is easier than recalling them from memory"
 ---
-
-<!-- [![docs-source](https://img.shields.io/badge/SRC-UX%20Companion-blue)](https://play.google.com/store/apps/details?id=com.cyberduck.uxcompanion) -->
 
 #### Define
 
@@ -17,8 +19,19 @@ Furthermore, a familiar option is often preferable to an unfamiliar option. Simp
 
 Make options clearly visible and available to aid recognition memory. Don't rely on users to recall essential information without help.
 
+#### In Practice & Interviews
+
+* **Example:** Showing recent searches and visual thumbnails when a user clicks the search bar instead of forcing them to remember exact SKU codes or page titles.
+* **In an interview:** This is one of Jakob Nielsen's 10 Heuristics—use it to justify autocomplete, visible labels alongside icons, and persistent context cues across multi-step flows.
+
+#### Related Terms
+
+* [Heuristic Evaluation](/h/heuristic-evaluation)
+* [Cognitive Load](/c/cognitive-load)
+* [Affordance](/a/affordance)
+
 #### Resources
 
 * 📃 [Memory Recognition and Recall in User Interfaces](https://www.nngroup.com/articles/recognition-and-recall/) - Nielsen Norman Group
 * 📘 [Recognition Over Recall Universal Principles of Design](https://www.amazon.co.uk/gp/product/1592535879) - Lidwell, Holden and Butler
-* 📃 [Recognition over recall](http://ui-patterns.com/patterns/Recognition-over-recall) - UI Patterns
+* 📃 [Recognition over recall](https://ui-patterns.com/patterns/Recognition-over-recall) - UI Patterns

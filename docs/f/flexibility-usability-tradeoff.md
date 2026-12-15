@@ -1,9 +1,11 @@
 ---
 id: flexibility-usability-tradeoff
 title: Flexibility-Usability Tradeoff
+tags:
+  - UX Laws & Psychology
+  - UI & Visual Design
+description: "As flexibility is increased, usability decreases"
 ---
-
-<!-- [![docs-source](https://img.shields.io/badge/SRC-UX%20Companion-blue)](https://play.google.com/store/apps/details?id=com.cyberduck.uxcompanion) -->
 
 #### Define
 
@@ -12,6 +14,17 @@ title: Flexibility-Usability Tradeoff
 Designers must compromise between the extremes of a completely flexible system and perfect usability. A completely flexible system, which could accommodate any task, would be infinitely complicated and so very difficult to use. A perfectly usable system, through removal of confusing or distracting elements and functions, would be incredibly simple, to the point where its usefulness would be very limited.
 
 A good balance between flexibility and usability is dependent on the needs and expectations of the user. If the needs of the audience are clearly defined, specialised solutions that target those needs exactly will be more successful. If the needs of the audience are very broad or cannot be clearly defined, a flexible solution will be necessary.
+
+#### In Practice & Interviews
+
+* **Example:** Figma offers immense customization for designers, whereas Canva trades deep vector flexibility for templates and simplicity so non-designers succeed in minutes.
+* **In an interview:** Use this tradeoff to justify scope cuts: adding 'just one more setting' increases flexibility for edge cases at the cost of everyday usability for everyone else.
+
+#### Related Terms
+
+* [Progressive Disclosure](/p/progressive-disclosure)
+* [Learnability](/l/learnability)
+* [Usability](/u/usability)
 
 #### Resources
 

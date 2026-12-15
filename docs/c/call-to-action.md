@@ -1,9 +1,11 @@
 ---
 id: call-to-action
 title: Call to Action
+tags:
+  - UI & Visual Design
+  - Product Strategy
+description: "An element that prompts a user to carry out a desired activity"
 ---
-
-<!-- [![docs-source](https://img.shields.io/badge/SRC-UX%20Companion-blue)](https://play.google.com/store/apps/details?id=com.cyberduck.uxcompanion) -->
 
 #### Define
 
@@ -13,7 +15,17 @@ An interface element that aims to encourage users to continue down the optimum p
 
 The effectiveness of a call to action (CTA) is often measured by calculating the conversion rate, which at its simplest would be the total number of times the call was successful divided by the number of times the CTA was seen.
 
+#### In Practice & Interviews
+
+* **Example:** Replacing a vague 'Submit' button on a SaaS landing page with 'Start 14-day free trial' paired with high visual contrast and clear microcopy.
+* **In an interview:** Explain that a great CTA communicates both the action and the immediate outcome, while visually standing out from secondary actions through hierarchy.
+
+#### Related Terms
+
+* [Visual Weight](/v/visual-weight)
+* [Affordance](/a/affordance)
+* [Tunnelling](/t/tunnelling)
+
 #### Resources
 
-* 📃 [Calling to Action: 3 key principles](http://blog.usabilla.com/call-to-action-key-principles/) - Usabilla
-* 📃 [Good call to action buttons](http://www.uxbooth.com/articles/good-call-to-action-buttons/) - UX Booth
+* 📃 [Call to action (marketing)](https://en.wikipedia.org/wiki/Call_to_action_(marketing)) - Wikipedia

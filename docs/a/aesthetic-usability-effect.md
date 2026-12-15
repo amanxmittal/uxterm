@@ -1,9 +1,11 @@
 ---
 id: aesthetic-usability-effect
 title: Aesthetic-Usability Effect
+tags:
+  - UX Laws & Psychology
+  - UI & Visual Design
+description: "A visually appealing design is perceived to be easier to use"
 ---
-
-<!-- [![docs-source](https://img.shields.io/badge/SRC-UX%20Companion-blue)](https://play.google.com/store/apps/details?id=com.cyberduck.uxcompanion) -->
 
 #### Define
 
@@ -15,7 +17,18 @@ Masaaki Kurosu and Kaori Kashimura, researchers at Hitachi in Tokyo, demonstrate
 
 This effect may influence user opinion more than expected, affecting the user's behaviour and their perception of the ease of use of a system. It can be witnessed in a wide range of design applications, from physical products to digital interfaces.
 
+#### In Practice & Interviews
+
+* **Example:** Users rate a clean, well-aligned meditation app as 'easier to use' than a cluttered clone even when both take the exact same number of taps to start a session.
+* **In an interview:** Note the caveat: visual polish buys user patience for minor friction, but it cannot rescue broken flows or missing core functionality during real task completion.
+
+#### Related Terms
+
+* [Usability](/u/usability)
+* [Visual Weight](/v/visual-weight)
+* [UX Versus UI](/u/ux-vs-ui)
+
 #### Resources
 
 * 📃 [Apparent Usability vs Inherent Usability. Experimental analysis on the determinants of the apparent usability](https://www.researchgate.net/publication/290957555_Apparent_usability_vs_inherent_usability_experimental_analysis_on_the_determinants_of_the_apparent_usability/) - M. Kurosu & K. Kashimura
-* 📃 [Emotion & Design: Attractive things work better](http://www.jnd.org/dn.mss/emotion_design_at.html) - Donald A. Norman
+* 📃 [The Aesthetic-Usability Effect](https://www.nngroup.com/articles/aesthetic-usability-effect/) - Nielsen Norman Group

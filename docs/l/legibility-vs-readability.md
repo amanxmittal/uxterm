@@ -1,9 +1,11 @@
 ---
 id: legibility-vs-readability
 title: Legibility vs Readability
+tags:
+  - UI & Visual Design
+  - Accessibility & Ethics
+description: "Related, but often confused, concepts which affect the user's ability to consume text content"
 ---
-
-<!-- [![docs-source](https://img.shields.io/badge/SRC-UX%20Companion-blue)](https://play.google.com/store/apps/details?id=com.cyberduck.uxcompanion) -->
 
 #### Define
 
@@ -13,8 +15,19 @@ Legibility concerns the recognition of text: the ease of identifying the shapes 
 
 Readability concerns the content behind the text: the words chosen and the concepts discussed, and how easily those are understood.
 
+#### In Practice & Interviews
+
+* **Example:** Choosing a typeface with open counters and distinct `1 / l / I` glyphs (Legibility), then setting `60–75ch` line length and clear subheadings (Readability).
+* **In an interview:** Define the difference cleanly: Legibility is at the character/typeface level; Readability is how effortlessly users scan and comprehend whole paragraphs and layouts.
+
+#### Related Terms
+
+* [Leading](/l/leading)
+* [Modular Scale](/m/modular-scale)
+* [Web Accessibility](/w/web-accessibility)
+
 #### Resources
 
-* 📃 [Legibility And Readability - Principles That Shouldn't Be Ignored When Designing](http://www.designyourway.net/drb/legibility-and-readability-principles-that-shouldnt-be-ignored-when-designing) - Design Your Way
+* 📃 [Legibility](https://en.wikipedia.org/wiki/Legibility) - Wikipedia
 * 📃 [Typography](https://en.wikipedia.org/wiki/Typography) - Wikipedia
-* 📃 [UI Design Principle 2: Legibility and Readability](http://www.agile-ux.com/2011/02/17/ui-design-principle-2-legibility-and-readability/) - Agile UX
+* 📃 [Readability](https://en.wikipedia.org/wiki/Readability) - Wikipedia

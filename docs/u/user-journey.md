@@ -1,9 +1,11 @@
 ---
 id: user-journey
 title: User Journey
+tags:
+  - User Research
+  - Information Architecture
+description: "An outline of the overall scenario and subsequent steps a user will take while Interacting with a product or service"
 ---
-
-<!-- [![docs-source](https://img.shields.io/badge/SRC-UX%20Companion-blue)](https://play.google.com/store/apps/details?id=com.cyberduck.uxcompanion) -->
 
 #### Define
 
@@ -27,8 +29,18 @@ The layout, complexity and content of user journeys will depend on the project a
 * User thoughts, feelings and emotions
 * System actions
 
+#### In Practice & Interviews
+
+* **Example:** Mapping a patient's end-to-end journey from symptom search → booking → waiting room → test results to uncover that the worst anxiety spike happens between lab draw and follow-up.
+* **In an interview:** Emphasize that journey maps track actions, thoughts, emotions, and pain points *across time and channels*—always highlight the opportunities/fixes uncovered.
+
+#### Related Terms
+
+* [User Experience](/u/user-experience)
+* [Omni-channel UX](/o/omni-channel-ux)
+* [Personas](/p/personas)
+
 #### Resources
 
-* 📃 [Experience Maps. User Journeys and More](http://www.ux-lady.com/experience-maps-user-journey-and-more-exp-map-layout/) - UX Lady
+* 📃 [Journey Mapping 101](https://www.nngroup.com/articles/journey-mapping-101/) - Nielsen Norman Group
 * 📃 [How to Create a Customer Journey Map](https://uxmastery.com/how-to-create-a-customer-journey-map/) - UX Mastery
-* 📃 [User Journeys - The Beginners Guide](http://theuxreview.co.uk/user-journeys-beginners-guide/) - The UX Review

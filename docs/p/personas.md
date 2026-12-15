@@ -1,9 +1,11 @@
 ---
 id: personas
 title: Personas
+tags:
+  - User Research
+  - Product Strategy
+description: "Example characters who represent the user groups of a site, brand, or product"
 ---
-
-<!-- [![docs-source](https://img.shields.io/badge/SRC-UX%20Companion-blue)](https://play.google.com/store/apps/details?id=com.cyberduck.uxcompanion) -->
 
 #### Define
 
@@ -13,9 +15,19 @@ Personas are created to better understand the goals, desires, and limitations of
 
 Personas are typically created from data collected from user interviews. This data can include user behaviour, aims. ambitions, abilities, and environment. Developers often use additional details to create a well-rounded character. More than one persona is usually created for each product or design to represent the key groups, but only the most relevant persona should be the primary focus.
 
+#### In Practice & Interviews
+
+* **Example:** Creating two research-backed personas—'First-Time Homebuyer' and 'Repeat Investor'—focused on goals, anxieties, and context rather than fictional hobbies or stock photos.
+* **In an interview:** Mention common persona pitfalls: avoid 'proto-personas' left unvalidated, and focus on behaviors, triggers, and pain points rather than irrelevant demographics.
+
+#### Related Terms
+
+* [Job Stories](/j/job-stories)
+* [User Stories](/u/user-stories)
+* [User Journey](/u/user-journey)
+
 #### Resources
 
 * 📃 [7 core ideas about personas and the user experience](https://measuringu.com/personas-ux/) - Measuring usability
-* 📃 [Introduction to user personas](http://www.ux-lady.com/introduction-to-user-personas/e) - LIX Ledy
 * 📃 [Personas (user experience)](https://en.wikipedia.org/wiki/Persona_(user_experience)) - Wikipedia
-* 📘 [undercover User Experience Design (Voices That Matter)](https://www.amazon.co.uk/Undercover-Experience-Design-Voices-Matter-ebook/dp/B0045JKJ7G) - Cennydd Bowles. James Box
+* 📘 [Undercover User Experience Design (Voices That Matter)](https://www.amazon.co.uk/Undercover-Experience-Design-Voices-Matter-ebook/dp/B0045JKJ7G) - Cennydd Bowles. James Box

@@ -1,9 +1,11 @@
 ---
 id: design-pattern
 title: Design Pattern
+tags:
+  - UI & Visual Design
+  - Information Architecture
+description: "A reusable solution to a frequently recurring design problem"
 ---
-
-<!-- [![docs-source](https://img.shields.io/badge/SRC-UX%20Companion-blue)](https://play.google.com/store/apps/details?id=com.cyberduck.uxcompanion) -->
 
 #### Define
 
@@ -22,7 +24,18 @@ It's important to note that design patterns are not a one- size-fits-all solutio
 
 Common responses that achieve the opposite (negative!) effect are named anti-patterns.
 
+#### In Practice & Interviews
+
+* **Example:** Using a standard breadcrumb trail (`Home > Electronics > Headphones`) on a deep e-commerce catalog so shoppers always know where they are and can jump up a level.
+* **In an interview:** Explain that design patterns leverage user familiarity (Jakob's Law): only invent a new interaction when an established pattern genuinely fails the user's goal.
+
+#### Related Terms
+
+* [Pattern Library](/p/pattern-library)
+* [Anti-Pattern](/a/anti-pattern)
+* [Recognition over Recall](/r/recognition-over-recall)
+
 #### Resources
 
-* 🧑‍💻 [Design Patterns](http://ui-patterns.com/patterns) - UI Patterns
-* 📃 [Why UX design patterns work and how to use them](http://www.creativebloq.com/web-design/ux-design-patterns-work-91516961) - Creative Bloq
+* 🧑‍💻 [Design Patterns](https://ui-patterns.com/patterns) - UI Patterns
+* 📃 [Why UX design patterns work and how to use them](https://www.creativebloq.com/web-design/ux-design-patterns-work-91516961) - Creative Bloq

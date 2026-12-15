@@ -1,9 +1,11 @@
 ---
 id: law-of-triviality
 title: Law of Triviality
+tags:
+  - Product Strategy
+  - UX Laws & Psychology
+description: "This principle refers to situations where trivial issues are given too much weight over more substantial ones"
 ---
-
-<!-- [![docs-source](https://img.shields.io/badge/SRC-UX%20Companion-blue)](https://play.google.com/store/apps/details?id=com.cyberduck.uxcompanion) -->
 
 #### Define
 
@@ -13,9 +15,9 @@ This principle states that the amount of discussion around an issue is often inv
 
 C. N. Parkinson was the first person to distill this principle. It's best explained by using the example of fictional committees who preferred spending more time discussing the refreshments or color of the bike shed, than considering the build of a nuclear reactor. This phenomenon is also known as the 'bike-shed effect' or 'bike- shedding' after the metaphor became popular in the 90s.
 
-There are several principle happens:
+There are several reasons this principle happens:
 
-* People can find it easier to focus on smaller problems than what's most significant. The consequences Of wrong decisions for trivial issues would have a smaller impact than bigger, complex problems.
+* People can find it easier to focus on smaller problems than what's most significant. The consequences of wrong decisions for trivial issues would have a smaller impact than bigger, complex problems.
 * Trivial issues are likely to engage more people in discussion. Everyone can relate to something they see and experience every day, so more people are likely to feel knowledgeable enough to share opinions. Naturally, this can end up creating very long debates.
 * A problem can be so simple that it puts extra stress on people. There are no logical criteria that can help make every decision. As they often come down to subjective elements, this can make people feel less confident. As a consequence, people spend more time considering than necessary, feeling overwhelmed by the amount of information to process.
 
@@ -25,8 +27,18 @@ This principle is useful to consider so the most important issues and ideas are 
 * If a decision does not have a big impact in the long term, it may be necessary to opt for one of the options and stop worrying about the others.
 * Sometimes there is no need to involve too many people in a discussion. Also, it's good practice to ask for others' opinions only when you are ready for the feedback.
 
+#### In Practice & Interviews
+
+* **Example:** A product review spending 45 minutes debating the shade of a secondary icon while rushing past whether the core onboarding flow solves the user's actual problem in 5 minutes.
+* **In an interview:** Show facilitation maturity: mention how you keep design critiques focused on user goals and structural hierarchy before diving into micro-polish.
+
+#### Related Terms
+
+* [Anti-Pattern](/a/anti-pattern)
+* [Ockham's Razor](/o/ockhams-razor)
+* [The KISS Principle](/t/the-kiss-principle)
+
 #### Resources
 
-* 📃 [A designer's guide to Parkinson's Law of Triviality](https://library.gv.com/a-designers-guide-to-parkinson-s-law-of-triviality-86484cb79526#.xu81h0da7) - Daniel Hurka
 * 📃 [Law of Triviality](https://en.wikipedia.org/wiki/Law_of_triviality) - Wikipedia
 * 📃 [The Bike Shed Effect](https://personalexcellence.co/blog/bike-shed-effect/) - Celestine Chua

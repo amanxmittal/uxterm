@@ -1,9 +1,11 @@
 ---
 id: rapid-prototyping
 title: Rapid Prototyping
+tags:
+  - Testing & Validation
+  - UI & Visual Design
+description: "The rapid development and iteration of interactive prototypes, for testing purposes"
 ---
-
-<!-- [![docs-source](https://img.shields.io/badge/SRC-UX%20Companion-blue)](https://play.google.com/store/apps/details?id=com.cyberduck.uxcompanion) -->
 
 #### Define
 
@@ -13,14 +15,25 @@ Rapid prototyping is a cyclical approach towards design that focuses on quickly 
 
 Rapid prototyping is an effective method for quickly communicating how a design might work. Though it cannot completely replace extended and more in-depth usability testing, it can help quickly identify major interaction, navigational, structural and presentation issues in a product.
 
-As prototypes are produced and subsequently iterated upon quickly they can often be developed With minimal costs. Risk can also be mitigated as it enables designers to identify and resolve major issues during the prototyping process early on, rather than after time, resources and other costs have been invested.
+As prototypes are produced and subsequently iterated upon quickly they can often be developed with minimal costs. Risk can also be mitigated as it enables designers to identify and resolve major issues during the prototyping process early on, rather than after time, resources and other costs have been invested.
 
 Despite this, a risk with rapid prototyping is that designers may not have sufficient time to properly consider the implications of their design and explore viable alternatives. Therefore it should not be seen as a silver bullet and should be employed when appropriate, particularly if there is a shortage of time and/or budget. 
+
+#### In Practice & Interviews
+
+* **Example:** Spending half a day building an interactive Figma prototype of a new navigation drawer to test with five target users the very next morning.
+* **In an interview:** Show judgment on fidelity: match prototype fidelity to the riskiest question—don't spend a week polishing micro-animations before testing if the core flow makes sense.
+
+#### Related Terms
+
+* [Paper Prototyping](/p/paper-prototyping)
+* [Iterative Design](/i/iterative-design)
+* [Wireframe](/w/wireframe)
 
 #### Resources
 
 * 🧑‍💻 [Axure](https://www.axure.com/) - Axure Software Solutions
 * 🧑‍💻 [Balsamiq](https://balsamiq.com/) - Balsamiq Studios
-* 🧑‍💻 [Pidoco](https://pidoco.com/ene) - Pidoco
+* 🧑‍💻 [Pidoco](https://pidoco.com/en/) - Pidoco
 * 🧑‍💻 [Proto.io](https://proto.io/) - Protoio
-* 📃 [Wireframes are dead, long live rapid prototyping](http://www.uxforthemasses.com/rapid-prototyping/) - UX tor the Masses
+* 📃 [Wireframes are dead, long live rapid prototyping](https://www.uxforthemasses.com/rapid-prototyping/) - UX for the Masses

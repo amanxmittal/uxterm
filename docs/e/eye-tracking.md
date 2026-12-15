@@ -1,9 +1,11 @@
 ---
 id: eye-tracking
 title: Eye Tracking
+tags:
+  - User Research
+  - Testing & Validation
+description: "Technology which calculates and records what users are looking at, for the evaluation of user interfaces"
 ---
-
-<!-- [![docs-source](https://img.shields.io/badge/SRC-UX%20Companion-blue)](https://play.google.com/store/apps/details?id=com.cyberduck.uxcompanion) -->
 
 #### Define
 
@@ -14,6 +16,17 @@ Eye tracking is a usability testing technology that tracks the direction of a us
 Typically, a test facilitator will be present to watch the user's performance in real time, but recording allows for review and in-depth analysis after the test has finished. Other user testing techniques like observation, interviews, and the think-aloud protocol are often combined with eye tracking to substantiate findings.
 
 Due to the high sample rate, it is possible to precisely calculate useful statistics like discovery time. Gaze plot and heatmap visualizations are common products of eye tracking analysis software, and are often used as evidence to demonstrate observations and back up suggestions.
+
+#### In Practice & Interviews
+
+* **Example:** Using gaze heatmaps on a pricing comparison table to verify whether visitors notice the highlighted annual discount toggle or skip right past it ('banner blindness').
+* **In an interview:** Be candid about limitations: eye tracking shows *where* people looked, not whether they understood or liked what they saw—pair it with think-aloud testing.
+
+#### Related Terms
+
+* [Think-Aloud Protocol](/t/think-aloud-protocol)
+* [Visual Weight](/v/visual-weight)
+* [The Fold](/t/the-fold)
 
 #### Resources
 

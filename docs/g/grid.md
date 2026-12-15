@@ -1,9 +1,10 @@
 ---
 id: grid
 title: Grid
+tags:
+  - UI & Visual Design
+description: "A two-dimensional structure of guide lines used to structure web pages"
 ---
-
-<!-- [![docs-source](https://img.shields.io/badge/SRC-UX%20Companion-blue)](https://play.google.com/store/apps/details?id=com.cyberduck.uxcompanion) -->
 
 #### Define
 
@@ -19,8 +20,19 @@ Responsive grids restructure the page to suit the size of the device used to vie
 
 Modern web grid systems are often packaged with code libraries (together known as 'frameworks') to simplify development of pages designed to fit the accompanying grid system.
 
+#### In Practice & Interviews
+
+* **Example:** Using a 12-column responsive grid on desktop that collapses cleanly to 8 columns on tablet and 4 columns on mobile with consistent `16px` gutters.
+* **In an interview:** Explain grids as visual rhythm and alignment systems—plus when to intentionally break the grid (e.g., full-bleed hero media) to create focal contrast.
+
+#### Related Terms
+
+* [Responsive Web Design (RWD)](/r/responsive-web-design)
+* [Gestalt Laws of Grouping](/g/gestalt-laws-of-grouping)
+* [Visual Weight](/v/visual-weight)
+
 #### Resources
 
-* 📃 [Designing With Grid-Based Approach](https://amanmittal.me) - Smashing Magazine
-* 📃 [Fixed vs Fluid vs Elastic Layout: What's The Right One For You?](https://amanmittal.me) - Smashing Magazine
-* 📃 [Grid](https://amanmittal.me) - Wikipedia
+* 📃 [Designing With Grid-Based Approach](https://www.smashingmagazine.com/2007/04/designing-with-grid-based-approach/) - Smashing Magazine
+* 📃 [Fixed vs Fluid vs Elastic Layout: What's The Right One For You?](https://www.smashingmagazine.com/2009/06/fixed-vs-fluid-vs-elastic-layout-whats-the-right-one-for-you/) - Smashing Magazine
+* 📃 [Grid](https://en.wikipedia.org/wiki/Grid_(graphic_design)) - Wikipedia

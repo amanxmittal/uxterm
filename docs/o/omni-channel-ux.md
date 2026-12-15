@@ -1,9 +1,11 @@
 ---
 id: omni-channel-ux
 title: Omni-channel UX
+tags:
+  - Product Strategy
+  - User Research
+description: "An experience including many touchpoints, with consistency and seamless movement between them"
 ---
-
-<!-- [![docs-source](https://img.shields.io/badge/SRC-UX%20Companion-blue)](https://play.google.com/store/apps/details?id=com.cyberduck.uxcompanion) -->
 
 #### Define
 
@@ -17,8 +19,18 @@ An ideal omni-channel experience will make the same information available on all
 
 It is important to consider not only the experience of each channel, but also how they hand off to each other, and how they track and make use of customer's goals and details, to demonstrate continuity.
 
+#### In Practice & Interviews
+
+* **Example:** A shopper adding shoes to their cart on mobile during a commute, picking up checkout seamlessly on desktop at home, and returning the wrong size in-store with the same receipt.
+* **In an interview:** Differentiate multi-channel (several touchpoints exist) from omni-channel (data, state, and tone stay synchronized across web, mobile, email, and physical touchpoints).
+
+#### Related Terms
+
+* [User Journey](/u/user-journey)
+* [Native, Web and Hybrid Apps](/n/native-web-hybrid-apps)
+* [Adaptive Web Design (AWD)](/a/adaptive-web-design)
+
 #### Resources
 
-* 📃 [Defining the difference between multichannel, cross-channel and omnichannel retailing](http://www.welcomdigital.com/multichannel-cross-channel-omnichannel-retailing-whats-difference) - WelcomDigital
 * 📃 [Omni-Channel Retailing](https://en.wikipedia.org/wiki/Omni-channel_Retailing) - Wikipedia
-* 📃 [The Omnichannel Shopper: Anytime, Anyplace, Anywhere](http://www.mytotalretail.com/article/the-omnichannel-shopper-anytime-anyplace-anywhere/) - Retail Online Integration
+* 📃 [The Omnichannel Shopper: Anytime, Anyplace, Anywhere](https://www.mytotalretail.com/article/the-omnichannel-shopper-anytime-anyplace-anywhere/) - Retail Online Integration

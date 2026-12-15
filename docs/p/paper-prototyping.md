@@ -1,9 +1,11 @@
 ---
 id: paper-prototyping
 title: Paper Prototyping
+tags:
+  - Testing & Validation
+  - User Research
+description: "Disposable interface mock-ups, sketched on paper for quick iteration and experimentation"
 ---
-
-<!-- [![docs-source](https://img.shields.io/badge/SRC-UX%20Companion-blue)](https://play.google.com/store/apps/details?id=com.cyberduck.uxcompanion) -->
 
 #### Define
 
@@ -13,8 +15,19 @@ Website design in its most crude form, this exercise encourages designers and st
 
 Paper prototyping can be an effective kick off exercise with clients, helping to surface requirements and expectations, and share vision for the project. Prototyping can be carried out as a group exercise, or participants can create sketches individually followed by group discussion to combine concepts for further exploration. The results of these sessions are useful reference points to take forward into wireframes or prototypes.
 
+#### In Practice & Interviews
+
+* **Example:** Sketching 5 checkout screens on index cards and sliding them across a table as a participant taps with their finger—catching a confusing shipping step in 30 minutes.
+* **In an interview:** Highlight the hidden benefit of paper prototypes: rough sketches invite honest critique because users don't worry about hurting the designer's feelings over polished pixels.
+
+#### Related Terms
+
+* [Rapid Prototyping](/r/rapid-prototyping)
+* [Wireframe](/w/wireframe)
+* [Iterative Design](/i/iterative-design)
+
 #### Resources
 
-* 📃 [7 myths about paper prototyping](http://www.userfocus.co.uk/articles/paperprototyping.html) - User Focus
+* 📃 [Paper Prototyping](https://www.nngroup.com/articles/paper-prototyping/) - Nielsen Norman Group
 * 📃 [Paper Prototyping](https://en.wikipedia.org/wiki/Paper_prototyping) - Wikipedia
 * 📃 [Paper Prototyping](https://alistapart.com/article/paperprototyping) - A List Apart

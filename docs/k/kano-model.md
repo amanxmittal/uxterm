@@ -1,9 +1,11 @@
 ---
 id: kano-model
 title: Kano Model
+tags:
+  - Product Strategy
+  - User Research
+description: "A product development theory that classifies features into five areas to aid prioritization"
 ---
-
-<!-- [![docs-source](https://img.shields.io/badge/SRC-UX%20Companion-blue)](https://play.google.com/store/apps/details?id=com.cyberduck.uxcompanion) -->
 
 #### Define
 
@@ -19,9 +21,18 @@ By classifying features into five categories, designers can meet basic needs and
 
 The model can also to be used to track the shift of features over time as innovative features become basic needs.
 
+#### In Practice & Interviews
+
+* **Example:** In a video call app, clear audio is a Basic Must-have, HD screen-sharing is a Performance feature, and real-time noise cancellation was a Delighter until competitors copied it.
+* **In an interview:** Explain that Kano categories shift over time—yesterday's Delighters become today's baseline expectations—making it ideal for roadmap prioritization.
+
+#### Related Terms
+
+* [Minimum Viable Product (MVP)](/m/minimum-viable-product)
+* [The 'Good Enough' Principle](/t/the-good-enough-principle)
+* [Data-Driven Design](/d/data-driven-design)
+
 #### Resources
 
 * 📃 [Kano Model](https://en.wikipedia.org/wiki/Kano_model) - Wikipedia
 * 📘 [The Customer-Driven Organization: Employing the Kano Model](https://www.amazon.co.uk/Customer-Driven-Organization-Employing-Kano-Model/dp/1482217104) - Lance Coleman
-* 📃 [Understanding the Kano Model - A Tool for Sophisticated Designers](https://articles.uie.com/kano_model/) - User Interface Engineering
-* 📃 [Using The Kano Model To Prioritize Product Development](https://www.mindtheproduct.com/2013/07/using-the-kano-model-to-prioritize-product-development/) - Mind the Product

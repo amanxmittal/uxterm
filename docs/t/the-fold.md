@@ -1,9 +1,11 @@
 ---
 id: the-fold
 title: The Fold
+tags:
+  - UI & Visual Design
+  - Testing & Validation
+description: "A theoretical horizontal line, below which the content of a web page is not visible without scrolling"
 ---
-
-<!-- [![docs-source](https://img.shields.io/badge/SRC-UX%20Companion-blue)](https://play.google.com/store/apps/details?id=com.cyberduck.uxcompanion) -->
 
 #### Define
 
@@ -14,6 +16,17 @@ This term is borrowed from the literal horizontal fold in the centre of broadshe
 On the web, the 'above the fold' area is seen as the page first loads, before the user has scrolled down. Due to the many varied display sizes used to browse the web today, the exact location of the fold will differ between devices.
 
 The importance of the concept of the fold on the web, and how content is arranged relative to it, is still debated.
+
+#### In Practice & Interviews
+
+* **Example:** Placing a crisp value proposition, primary CTA, and a peek of the next section's heading near the bottom of the initial viewport so visitors immediately know scrolling is worthwhile.
+* **In an interview:** Debunk the myth smartly: users DO scroll, so don't cram everything above the fold—just ensure the top viewport gives clear context and visual cues to scroll.
+
+#### Related Terms
+
+* [Visual Weight](/v/visual-weight)
+* [Eye Tracking](/e/eye-tracking)
+* [Responsive Web Design (RWD)](/r/responsive-web-design)
 
 #### Resources
 

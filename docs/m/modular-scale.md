@@ -1,9 +1,10 @@
 ---
 id: modular-scale
 title: Modular Scale
+tags:
+  - UI & Visual Design
+description: "A series of numbers used to create consistency and rhythm"
 ---
-
-<!-- [![docs-source](https://img.shields.io/badge/SRC-UX%20Companion-blue)](https://play.google.com/store/apps/details?id=com.cyberduck.uxcompanion) -->
 
 #### Define
 
@@ -18,9 +19,20 @@ For example (where body text size = 16px):
 25.888 * 1.618 = 41.887
 41.887 * 1.618 = 67.773
 
+#### In Practice & Interviews
+
+* **Example:** Using a `1.25` (Major Third) type scale (`16px`, `20px`, `25px`, `31px`, `39px`) so heading hierarchy feels naturally harmonious across breakpoints.
+* **In an interview:** Mention how typographic scales translate directly into Design System tokens (`--font-size-sm/md/lg/xl`), reducing arbitrary one-off pixel values.
+
+#### Related Terms
+
+* [Leading](/l/leading)
+* [Legibility vs Readability](/l/legibility-vs-readability)
+* [Grid](/g/grid)
+
 #### Resources
 
-* 🧑‍💻 [Modular Scale](http://www.modularscale.com) - Scott Kellum and Tim grown
+* 🧑‍💻 [Modular Scale](https://www.modularscale.com/) - Scott Kellum and Tim grown
 * 📃 [More Meaningful Typography](https://alistapart.com/article/more-meaningful-typography) - Tim Brown
 * 📘 [The Elements of Typographic style](https://www.amazon.co.uk/Elements-Typographic-Style-Robert-Bringhurst/dp/0881792063) - Robert Bringhurst
 

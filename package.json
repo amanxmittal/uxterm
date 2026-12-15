@@ -1,29 +1,28 @@
 {
-	"name": "@eightshift/docs",
-	"version": "1.0.0",
-	"description": "A documentation website for Eightshift open source projects.",
+	"name": "uxterm",
+	"version": "2.0.0",
+	"description": "A glossary of common User Experience (UX) design, UI, research, and writing terms.",
 	"author": {
-		"name": "Eightshift team",
-		"email": "team@eightshift.com",
-		"url": "https://eightshift.com/"
+		"name": "Aman Mittal",
+		"url": "https://amanmittal.me/"
 	},
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/infinum/eightshift-docs.git"
+		"url": "git+https://github.com/amanxmittal/uxterm.git"
 	},
 	"keywords": [
-		"frontend",
-		"scss",
-		"mixin",
-		"js",
-		"utility",
-		"module",
-		"WordPress"
+		"ux",
+		"ui",
+		"user-experience",
+		"ux-glossary",
+		"design-terms",
+		"docusaurus"
 	],
 	"bugs": {
-		"url": "https://github.com/infinum/eightshift-docs/issues"
+		"url": "https://github.com/amanxmittal/uxterm/issues"
 	},
 	"scripts": {
+		"dev": "docusaurus start",
 		"docusaurus": "docusaurus",
 		"start": "docusaurus start",
 		"build": "docusaurus build",
@@ -33,20 +32,14 @@
 		"clear": "docusaurus clear"
 	},
 	"dependencies": {
-		"@docusaurus/core": "^2.4.1",
-		"@docusaurus/preset-classic": "^2.4.1",
-		"@docusaurus/theme-search-algolia": "^2.4.1",
-		"@eightshift/frontend-libs": "^6.0.2",
-		"@fortawesome/fontawesome-svg-core": "^6.4.0",
-		"@fortawesome/free-brands-svg-icons": "^6.4.0",
-		"@fortawesome/free-regular-svg-icons": "^6.4.0",
-		"@fortawesome/free-solid-svg-icons": "^6.4.0",
-		"@fortawesome/react-fontawesome": "^0.2.0",
-		"@iconify/react": "^4.1.1",
-		"docusaurus-plugin-sass": "^0.2.2",
-		"react": "^17.0.2",
-		"react-dom": "^17.0.2",
-		"react-scripts": "^5.0.0"
+		"@docusaurus/core": "^3.10.2",
+		"@docusaurus/plugin-client-redirects": "^3.10.2",
+		"@docusaurus/preset-classic": "^3.10.2",
+		"@easyops-cn/docusaurus-search-local": "^0.55.3",
+		"docusaurus-plugin-sass": "^0.2.7",
+		"react": "^18.3.1",
+		"react-dom": "^18.3.1",
+		"sass": "^1.80.0"
 	},
 	"browserslist": {
 		"production": [

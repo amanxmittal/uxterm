@@ -1,9 +1,11 @@
 ---
 id: the-good-enough-principle
 title: The 'Good Enough' Principle
+tags:
+  - Product Strategy
+  - UX Laws & Psychology
+description: "This suggests that consumers will use a product that is 'good enough' for their needs, so it is unnecessary to strive for perfection with a design's first iteration"
 ---
-
-<!-- [![docs-source](https://img.shields.io/badge/SRC-UX%20Companion-blue)](https://play.google.com/store/apps/details?id=com.cyberduck.uxcompanion) -->
 
 #### Define
 
@@ -17,7 +19,18 @@ Once the basic new product has been released, designers can begin to harvest rea
 
 Google, Microsoft and Facebook 'good enough' approach in action: since their first iteration, these companies have consistently refined and improved their platforms based on consumer data and feedback.
 
+#### In Practice & Interviews
+
+* **Example:** Shipping a clean, accessible CSV export for beta customers in two days rather than delaying release six weeks to build a custom PDF report designer.
+* **In an interview:** Connect 'good enough' to Lean UX and MVP: differentiate core flows that demand high craft from edge features where shipping fast lets real feedback guide investment.
+
+#### Related Terms
+
+* [Minimum Viable Product (MVP)](/m/minimum-viable-product)
+* [Lean UX](/l/lean-ux)
+* [Satisficing](/s/satisficing)
+
 #### Resources
 
 * 📃 [Satisficing in UX Design: Fast Access to Good-Enough Stuff](https://www.nngroup.com/articles/satisficing/) - NN Group
-* 📃 [The 'good enough' principle really is...](http://www.bizcommunity.com/Article/196/542/122196.html) - BIZ Community
+* 📃 [The 'good enough' principle really is...](https://www.bizcommunity.com/Article/196/542/122196.html) - BIZ Community

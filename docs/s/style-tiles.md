@@ -1,9 +1,10 @@
 ---
 id: style-tiles
 title: Style Tiles
+tags:
+  - UI & Visual Design
+description: "A sample of fonts, colors and interface elements, deliberately separate from page layout, used to explore graphic design options"
 ---
-
-<!-- [![docs-source](https://img.shields.io/badge/SRC-UX%20Companion-blue)](https://play.google.com/store/apps/details?id=com.cyberduck.uxcompanion) -->
 
 #### Define
 
@@ -13,8 +14,18 @@ Somewhat like a textile swatch, a style tile is a small sample of a proposed gra
 
 Another similarity style tiles share with wireframes is their simplicity and low fidelity, allowing multiple directions to be pursued and iterated on rapidly, at the same time, before settling on one to develop further. 
 
+#### In Practice & Interviews
+
+* **Example:** Presenting two 1-page mood boards of typography, color swatches, button treatments, and imagery to align with stakeholders on visual tone before designing 20 screens.
+* **In an interview:** Explain Style Tiles as a fast middle ground between vague mood boards and expensive full-page mockups during early visual exploration.
+
+#### Related Terms
+
+* [Color Theory](/c/color-theory)
+* [Pattern Library](/p/pattern-library)
+* [Wireframe](/w/wireframe)
+
 #### Resources
 
-* 📃 [Style Tiles](https://cyberchimps.com/style-tiles/) - CyberChimps
-* 📃 [Style tiles as a web design process tool](http://badassideas.com/style-tiles-as-a-web-design-process-tool/) - Bad Ass ideas
-* 📃 [Style tiles: A visual web design process](http://styletil.es/) - Styletil.es
+* 📃 [Style Tiles: A Visual Web Design Process](https://styletil.es/) - Samantha Warren
+* 📃 [Style sheet (web development)](https://en.wikipedia.org/wiki/Style_sheet_(web_development)) - Wikipedia

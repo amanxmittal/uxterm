@@ -1,15 +1,17 @@
 ---
 id: tunnelling
 title: Tunnelling
+tags:
+  - UX Laws & Psychology
+  - UI & Visual Design
+description: "Guiding users through a sequence of activities, step by step, to encourage certain behaviours"
 ---
-
-<!-- [![docs-source](https://img.shields.io/badge/SRC-UX%20Companion-blue)](https://play.google.com/store/apps/details?id=com.cyberduck.uxcompanion) -->
 
 #### Define
 
 **Guiding users through a sequence of activities, step by step, to encourage certain behaviours**
 
-B.J. Fogg coined the term tunnelling as one of his seven tools of persuasion. Tunnelling, also known as Guided Persuasion, is when you lead users through a Of pre—defined steps.
+B.J. Fogg coined the term tunnelling as one of his seven tools of persuasion. Tunnelling, also known as Guided Persuasion, is when you lead users through a set of pre-defined steps.
 
 All navigation, content and functionality that could distract the user are eliminated, decreasing the user motivation required to complete a task and increasing the likelihood of task completion. For example, software installation wizards typically apply tunnelling techniques.
 
@@ -17,8 +19,18 @@ Tunnelling makes it easier for users to go through a process as the interface di
 
 In addition to helping users to complete tasks, tunnelling can also persuade users by exposing them to things they otherwise may not see. For instance, throughout software installations users are captive audiences, so may be presented with promotions for supplementary products.
 
+#### In Practice & Interviews
+
+* **Example:** Hiding the main site navigation and sidebar promos during an e-commerce checkout flow so shoppers focus cleanly on shipping and payment steps.
+* **In an interview:** Explain when tunnelling helps (complex onboarding, checkout, setup wizards) vs. when it hurts (trapping users without a clear back/exit path).
+
+#### Related Terms
+
+* [Persuasive Design](/p/persuasive-design)
+* [Call to Action](/c/call-to-action)
+* [Constraint](/c/constraint)
+
 #### Resources
 
-* 📃 [Designing for Behavioral Change in Health](http://www.uxbooth.com/articles/designing-for-behavioral-change-in-health/) - UX Booth
 * 📘 [Persuasive Technology: Using Computers to Change What We Think and Do](https://www.amazon.co.uk/Persuasive-Technology-Computers-Interactive-Technologies/dp/1558606432) - B.J. Fogg
-* 📃 [Tunneling](https://amanmittal.me) - http://ui-patterns.com/patterns/Tunnelling
+* 📃 [Tunneling](https://ui-patterns.com/patterns/Tunnelling) - UI Patterns

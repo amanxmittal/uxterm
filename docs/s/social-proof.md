@@ -1,15 +1,17 @@
 ---
 id: social-proof
 title: Social Proof
+tags:
+  - UX Laws & Psychology
+  - Product Strategy
+description: "A persuasive phenomenon where a person's decision is based upon the observations of a group"
 ---
-
-<!-- [![docs-source](https://img.shields.io/badge/SRC-UX%20Companion-blue)](https://play.google.com/store/apps/details?id=com.cyberduck.uxcompanion) -->
 
 #### Define
 
-**A persuasive phenomenon where a person's decision is based upon the the observations ot a group** 
+**A persuasive phenomenon where a person's decision is based upon the observations of a group** 
 
-This persuasive phenomenon describes how people can make decisions based on others' observations, Ultimately, this may mean they arrive at the same conclusion. The behaviour is fuelled by people's desire to act 'correctly' in any given situation. When unsure of the decision they should make, people often follow others who they perceive to have greater knowledge.
+This persuasive phenomenon describes how people can make decisions based on others' observations. Ultimately, this may mean they arrive at the same conclusion. The behaviour is fuelled by people's desire to act 'correctly' in any given situation. When unsure of the decision they should make, people often follow others who they perceive to have greater knowledge.
 
 In essence, social proof can help sway people's decisions. But this mentality is more likely to occur for recognised peers. For example, their boss may be less persuasive than a colleague.
 
@@ -32,8 +34,18 @@ Other examples include:
 * Social media sharing
 * Featured clients of the product/service
 
+#### In Practice & Interviews
+
+* **Example:** Showing verified buyer reviews with photos and '4.8 ★ from 1,240 reviews' next to a product's Add to Cart button to reduce purchase hesitation.
+* **In an interview:** Note authenticity: real, specific reviews (including balanced 3–4 star feedback) build more trust than generic testimonials or fake '20 people are viewing this' banners.
+
+#### Related Terms
+
+* [Persuasive Design](/p/persuasive-design)
+* [Dark Patterns](/d/dark-patterns)
+* [Cognitive Bias](/c/cognitive-bias)
+
 #### Resources
 
-* 📃 [Social Proof in the user Experience](https://www.nngroup.com/articles/social-proof-ux/) - Jennirer Cardellc
-* 📃 [Social Proof: Your Key to More Magnetic Marketing](https://blog.kissmetrics.com/social-proof/) - Barry Feldman
-* 📃 [The Science of Social Proof: 5 Types and the Psychology Behind Why They Work](https://blog.bufferapp.com/social-proof) - Ed Hallen
+* 📃 [Social Proof in the User Experience](https://www.nngroup.com/articles/social-proof-ux/) - Jennifer Cardello
+* 📃 [The Science of Social Proof: 5 Types and the Psychology Behind Why They Work](https://buffer.com/resources/social-proof/) - Ed Hallen

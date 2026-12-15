@@ -1,19 +1,32 @@
 ---
 id: wireframe
 title: Wireframe
+tags:
+  - UI & Visual Design
+  - Information Architecture
+description: "The framework of a design without textures, colours, typography or graphics"
 ---
-
-<!-- [![docs-source](https://img.shields.io/badge/SRC-UX%20Companion-blue)](https://play.google.com/store/apps/details?id=com.cyberduck.uxcompanion) -->
 
 #### Define
 
 **The framework of a design without textures, colours, typography or graphics**
 
-A typical wireframe defines the overall layout, key elements and navigation of a design. It shows what goes where, providing a visual overview Of how everything is organised and interlinked.
+A typical wireframe defines the overall layout, key elements and navigation of a design. It shows what goes where, providing a visual overview of how everything is organised and interlinked.
 
 Wireframes are particularly useful in helping to arrange design elements in the best way, making sure that the original reason to develop a site can be achieved within the creative and other design parameters.
 
 They come in many forms - anything from a simple pencil drawing to a detailed software-generated overview. What they typically have in common is their focus on functionality, behaviour and priority of content, taking into account any user research.
+
+#### In Practice & Interviews
+
+* **Example:** Sketching low-fidelity gray-box layouts of a dashboard to lock down navigation, content priority, and widget placement before picking brand colors or photography.
+* **In an interview:** Explain why low-fidelity wireframes save time: stakeholders critique layout and hierarchy instead of getting distracted by colors, fonts, or placeholder stock photos.
+
+#### Related Terms
+
+* [Rapid Prototyping](/r/rapid-prototyping)
+* [Paper Prototyping](/p/paper-prototyping)
+* [Sitemap](/s/sitemap)
 
 #### Resources
 

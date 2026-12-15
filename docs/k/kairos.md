@@ -1,9 +1,11 @@
 ---
 id: kairos
 title: Kairos
+tags:
+  - UX Laws & Psychology
+  - Product Strategy
+description: "The opportune moment when users are most susceptible to relevant, persuasive messages."
 ---
-
-<!-- [![docs-source](https://img.shields.io/badge/SRC-UX%20Companion-blue)](https://play.google.com/store/apps/details?id=com.cyberduck.uxcompanion) -->
 
 #### Define
 
@@ -15,9 +17,20 @@ In UX design, applying Kairos effectively means considering the context in which
 
 Considering the timing and context of information from the user's perspective is an essential element of creating effective user journeys that lead to successful outcomes. Understanding patterns of user behaviour is vital. Determining at what point in their journey, day or even lifetime that a user's choice is made can be valuable in UX design, favouring those decisive. influential moments through Kairos.
 
+#### In Practice & Interviews
+
+* **Example:** Prompting a customer to leave an app-store review right after they successfully finish a milestone (e.g., completing their 5th delivery) rather than on first app launch.
+* **In an interview:** Combine Kairos (the opportune moment) with Peak-End Rule and Fogg's Model to explain *timing* decisions for onboarding prompts, upsells, and feedback modals.
+
+#### Related Terms
+
+* [Fogg's Behaviour Model](/f/foggs-behaviour-model)
+* [Peak-end Rule](/p/peak-end-rule)
+* [Persuasive Design](/p/persuasive-design)
+
 #### Resources
 
-* 📃 [5 Concepts You Need to Understand to Communicate Persuasively: Ethos, Pathos, Logos, Kairos, Topos](http://thevisualcommunicationguy.com/2013/08/07/5-concepts-you-need-to-understand-to-communicate-persuasively) - Curtis Newbold
-* 📃 [Kairos](https://en.m.wikipedia.org/wiki/Kairos) - Wikipedia
-* 📃 [Kairos Design Pattern](http://ui-patterns.com/patterns/Kairos#fnr2) - UI-Patterns.com
+* 📃 [5 Concepts You Need to Understand to Communicate Persuasively: Ethos, Pathos, Logos, Kairos, Topos](https://thevisualcommunicationguy.com/2013/08/07/5-concepts-you-need-to-understand-to-communicate-persuasively/) - Curtis Newbold
+* 📃 [Kairos](https://en.wikipedia.org/wiki/Kairos) - Wikipedia
+* 📃 [Kairos Design Pattern](https://ui-patterns.com/patterns/Kairos#fnr2) - UI-Patterns.com
 * 📘 [Writing Arguments - A Rhetoric with Readings (8th Edition)](https://www.amazon.com/Writing-Arguments-Rhetoric-Readings-Johnson/dp/B008D8PEKM) - J.D. Ramage, J.C. Bean & J. Johnson

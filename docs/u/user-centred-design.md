@@ -1,9 +1,11 @@
 ---
 id: user-centred-design
 title: User Centred Design
+tags:
+  - User Research
+  - Product Strategy
+description: "An approach to design where user needs and desires are primary concerns"
 ---
-
-<!-- [![docs-source](https://img.shields.io/badge/SRC-UX%20Companion-blue)](https://play.google.com/store/apps/details?id=com.cyberduck.uxcompanion) -->
 
 #### Define
 
@@ -13,8 +15,19 @@ While user experience (UX) is an overarching title, User-Centred Design (UCD) is
 
 UCD was originally conceived by Donald Norman in his book Design of Everyday Things in 1986. He suggested that design should be based on the needs of the user, and slightly de-emphasized aesthetic concerns. When UCD is used in the most pure form, project stakeholders and target users are consulted via testing prototypes to identify issues early.
 
+#### In Practice & Interviews
+
+* **Example:** Starting a banking redesign by interviewing elderly branch customers and observing mobile-app drop-offs rather than copying a competitor's dark-mode layout.
+* **In an interview:** Explain UCD as an iterative loop (Understand context → Specify user requirements → Design solutions → Evaluate against real users) rather than a single research phase.
+
+#### Related Terms
+
+* [User Experience](/u/user-experience)
+* [Participatory Design](/p/participatory-design)
+* [Iterative Design](/i/iterative-design)
+
 #### Resources
 
-* 📘 [Design Of Everyday Things](http://www.jnd.org/books/design-of-everyday-things-revised.html) - Donald Norman
-* 📃 [Eight Golden Rules of Interface Design](http://faculty.washington.edu/jtenenbg/courses/360/f04/sessions/schneidermanGoldenRules.html) - Ben Shneiderman
+* 📘 [The Design of Everyday Things](https://www.amazon.co.uk/Design-Everyday-Things-Donald-Norman/dp/0262640376) - Donald Norman
+* 📃 [Eight Golden Rules of Interface Design](https://faculty.washington.edu/jtenenbg/courses/360/f04/sessions/schneidermanGoldenRules.html) - Ben Shneiderman
 * 📃 [User-centered Design](https://en.wikipedia.org/wiki/User-centered_design) - Wikipedia

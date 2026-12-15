@@ -1,9 +1,11 @@
 ---
 id: cooperative-principle
 title: Cooperative Principle
+tags:
+  - UX Laws & Psychology
+  - UI & Visual Design
+description: "Making the required contribution, at the appropriate time, as part of a normal exchange of information"
 ---
-
-<!-- [![docs-source](https://img.shields.io/badge/SRC-UX%20Companion-blue)](https://play.google.com/store/apps/details?id=com.cyberduck.uxcompanion) -->
 
 #### Define
 
@@ -15,8 +17,19 @@ In practice, this means being open and truthful, only using the appropriate leve
 
 The Cooperative Principle is particularly relevant to the design of forms.
 
+#### In Practice & Interviews
+
+* **Example:** An error message saying 'Your password needs at least 12 characters' (helpful, clear, exact) instead of 'Invalid input 400' (obscure and unhelpful).
+* **In an interview:** Use Grice's four maxims (Quantity, Quality, Relation, Manner) to critique microcopy, chatbots, and form validation in portfolio walkthroughs.
+
+#### Related Terms
+
+* [Content Strategy](/c/content-strategy)
+* [Usability](/u/usability)
+* [Learnability](/l/learnability)
+
 #### Resources
 
-* 📃 [Cooperative principle](https://amanmittal.me) - Wikipedia
-* 📃 [Grice's Maxims: Do the right thing](https://amanmittal.me) - Center for Machine Translation, Carnegie Mellon University
-* 📃 [UX design as a two way conversation](https://amanmittal.me) - UX magazine
+* 📃 [Cooperative principle](https://en.wikipedia.org/wiki/Cooperative_principle) - Wikipedia
+* 📃 [Grice's Maxims: Do the right thing](https://aclanthology.org/W96-0501/) - Center for Machine Translation, Carnegie Mellon University
+* 📃 [UX design as a two way conversation](https://uxmag.com/articles/ux-design-as-a-two-way-conversation) - UX Magazine

@@ -1,9 +1,11 @@
 ---
 id: user-testing
 title: User Testing
+tags:
+  - Testing & Validation
+  - User Research
+description: "Evaluating the usability of a product by observing user behaviour"
 ---
-
-<!-- [![docs-source](https://img.shields.io/badge/SRC-UX%20Companion-blue)](https://play.google.com/store/apps/details?id=com.cyberduck.uxcompanion) -->
 
 #### Define
 
@@ -27,12 +29,22 @@ Common user testing methods include:
 
 Ideal participants for usability studies are real users (or representative users) who have had no involvement in development and who are not knowledgeable about the system.
 
-User testing can be carried out as part of a bug testing or quality assurance (GA) phase. However, it is advisable to test with users early and often in the development process. In this way findings can be implemented directly without the need to revisit work which was thought to be completed.
+User testing can be carried out as part of a bug testing or quality assurance (QA) phase. However, it is advisable to test with users early and often in the development process. In this way findings can be implemented directly without the need to revisit work which was thought to be completed.
 
 User testing is also known as usability evaluation.
+
+#### In Practice & Interviews
+
+* **Example:** Running 5 moderated 30-minute usability sessions on a clickable prototype where participants attempt 3 realistic tasks while you note where they hesitate or fail.
+* **In an interview:** Know the difference between generative interviews (understanding needs) and evaluative usability testing (testing a solution), and why 5 users per segment uncovers most major flaws.
+
+#### Related Terms
+
+* [Think-Aloud Protocol](/t/think-aloud-protocol)
+* [Heuristic Evaluation](/h/heuristic-evaluation)
+* [A/B Testing](/a/ab-testing)
 
 #### Resources
 
 * 📃 [How Many Test Users in a Usability Study?](https://www.nngroup.com/articles/how-many-test-users/) - Jakob Nielsen
-* 📃 [The Art of Guerrilla Usability Testing](http://www.uxbooth.com/articles/the-art-of-guerrilla-usability-testing/) - UX Booth
 * 📃 [Usability Testing](https://en.wikipedia.org/wiki/Usability_testing) - Wikipedia

@@ -1,9 +1,11 @@
 ---
 id: job-stories
 title: Job Stories
+tags:
+  - User Research
+  - Product Strategy
+description: "Defining design problems based on user motivation and situation can facilitate team discussion about finding the best solution"
 ---
-
-<!-- [![docs-source](https://img.shields.io/badge/SRC-UX%20Companion-blue)](https://play.google.com/store/apps/details?id=com.cyberduck.uxcompanion) -->
 
 #### Define
 
@@ -25,8 +27,18 @@ Job stories are often presented as an alternative to user stories. But the two t
 
 Job Stories were first mentioned by Paul Adams on the Intercom blog.
 
+#### In Practice & Interviews
+
+* **Example:** 'When I'm commuting on an unstable train connection, I want my saved articles available offline, so I can keep reading without frustration.'
+* **In an interview:** Compare Job Stories (`When [situation], I want to [motivation], so I can [outcome]`) to User Stories: Job Stories emphasize context and causality over persona labels.
+
+#### Related Terms
+
+* [User Stories](/u/user-stories)
+* [Personas](/p/personas)
+* [User Journey](/u/user-journey)
+
 #### Resources
 
-* 📃 [5 Tips for Writing a Job Story](https://jtbd.info/5-tips-for-writing-a-job-story-7c9092911fc9#.95d2oqpmq) - Alan Klement
-* 📃 [Designing Features using Job Stories](https://blog.intercom.com/using-job-stories-design-features-ui-ux/) - Alan Klement
-* 📃 [The Dribbblisation of Design](https://blog.intercom.com/the-dribbblisation-of-design/) - Paul Adams
+* 📃 [Designing Features using Job Stories](https://www.intercom.com/blog/using-job-stories-design-features-ui-ux) - Alan Klement
+* 📃 [The Dribbblisation of Design](https://www.intercom.com/blog/the-dribbblisation-of-design) - Paul Adams

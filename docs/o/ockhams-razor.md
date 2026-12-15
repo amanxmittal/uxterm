@@ -1,9 +1,11 @@
 ---
 id: ockhams-razor
 title: Ockham's Razor
+tags:
+  - UX Laws & Psychology
+  - UI & Visual Design
+description: "When choosing between two equivalent options, the simplest should be selected"
 ---
-
-<!-- [![docs-source](https://img.shields.io/badge/SRC-UX%20Companion-blue)](https://play.google.com/store/apps/details?id=com.cyberduck.uxcompanion) -->
 
 #### Define
 
@@ -12,6 +14,17 @@ title: Ockham's Razor
 Ockham's Razor is a principle which argues that simplicity should always be preferred to complexity. When choosing between two designs with the same function. the option which is simplest should be selected. It may also be described as choosing the option which makes fewer assumptions.
 
 Like the 80/20 rule and signal-to- noise ratio, Ockham's Razor is often cited to argue for the removal of elements which are not immediately useful or relevant.
+
+#### In Practice & Interviews
+
+* **Example:** Removing decorative gauges, redundant labels, and secondary borders from a fitness card so pace, distance, and heart rate stand out cleanly.
+* **In an interview:** Use Ockham's Razor alongside Signal-to-Noise Ratio to justify visual simplification: every element on screen should earn its pixels.
+
+#### Related Terms
+
+* [The KISS Principle](/t/the-kiss-principle)
+* [Signal-to-Noise Ratio](/s/signal-to-noise-ratio)
+* [Progressive Disclosure](/p/progressive-disclosure)
 
 #### Resources
 

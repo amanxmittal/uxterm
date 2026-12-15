@@ -1,9 +1,10 @@
 ---
 id: sitemap
 title: Sitemap
+tags:
+  - Information Architecture
+description: "A hierarchical diagram which defines the number, nature, and structure of pages (or views) In a website or application"
 ---
-
-<!-- [![docs-source](https://img.shields.io/badge/SRC-UX%20Companion-blue)](https://play.google.com/store/apps/details?id=com.cyberduck.uxcompanion) -->
 
 #### Define
 
@@ -15,8 +16,18 @@ For websites or applications which are rich in information (and so probably comp
 
 Note that this planning document is separate and distinct from the sitemap web page used to users navigate a website, or the XML document intended to allow search engines to index it. 
 
+#### In Practice & Interviews
+
+* **Example:** Mapping out a 25-page SaaS website hierarchy in a visual tree diagram before wireframing to spot orphaned pages, duplicate sections, and overly deep paths.
+* **In an interview:** Clarify the two types of sitemaps: visual UX sitemaps (for planning IA with stakeholders) vs. XML sitemaps (for search engine crawlers).
+
+#### Related Terms
+
+* [Information Architecture](/i/information-architecture)
+* [Card Sorting](/c/card-sorting)
+* [URL-First Design](/u/url-first-design)
+
 #### Resources
 
-* 📃 [Is the site map losing its client facing steam?](http://uxmag.com/articles/is-the-sitemap-losing-its-client-facing-steam) - UX Magazine
+* 📃 [Is the site map losing its client facing steam?](https://uxmag.com/articles/is-the-sitemap-losing-its-client-facing-steam) - UX Magazine
 * 📃 [Site map](https://en.wikipedia.org/wiki/Site_map) - Wikipedia
-* 📃 [Sitemaps - the beginner's guide](http://theuxreview.co.uk/sitemaps-the-beginners-guide/) - UX Review

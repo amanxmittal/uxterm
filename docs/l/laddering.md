@@ -1,9 +1,10 @@
 ---
 id: laddering
 title: Laddering
+tags:
+  - User Research
+description: "A one-to-one interview technique to uncover the underlying reason behind a user's behaviour or decision"
 ---
-
-<!-- [![docs-source](https://img.shields.io/badge/SRC-UX%20Companion-blue)](https://play.google.com/store/apps/details?id=com.cyberduck.uxcompanion) -->
 
 #### Define
 
@@ -20,6 +21,17 @@ Answer: It was really simple.
 Question: Why is a simple pattern important to you?
 
 There are issues associated with this technique. As interviewers probe deeper, their questions can become more personal for the participant. If they are uncomfortable, participants could answer untruthfully to divert the focus elsewhere, or avoid the question completely. Alternatively, participants may genuinely not know the answer to a question.
+
+#### In Practice & Interviews
+
+* **Example:** When a user says 'I want dark mode', asking 'Why does that matter when you use the app?' → 'My eyes hurt at night' → 'I review reports in bed before sleep'—uncovering deeper context.
+* **In an interview:** Use Laddering to demonstrate strong interviewing skills: moving past surface feature requests ('means') to underlying motivations and emotional values ('ends').
+
+#### Related Terms
+
+* [Ethnography](/e/ethnography)
+* [Job Stories](/j/job-stories)
+* [User Testing](/u/user-testing)
 
 #### Resources
 

@@ -1,9 +1,10 @@
 ---
 id: responsive-web-design
 title: Responsive Web Design (RWD)
+tags:
+  - UI & Visual Design
+description: "Techniques and technologies for optimizing user experience on a wide range of devices"
 ---
-
-<!-- [![docs-source](https://img.shields.io/badge/SRC-UX%20Companion-blue)](https://play.google.com/store/apps/details?id=com.cyberduck.uxcompanion) -->
 
 #### Define
 
@@ -15,8 +16,19 @@ Through use of CSS media queries, many device properties can be detected. By ide
 
 It is important to note that responsive web design (RWD) only affects the layout and visual style of the page. Commonly confused with RWD is Adaptive design, a catch-all term which includes other techniques and technologies used to enhance the user experience to best suit the device. 
 
+#### In Practice & Interviews
+
+* **Example:** Using fluid CSS grids, flexible media, and breakpoints so a 3-column dashboard stacks cleanly into a single scrollable column on mobile without horizontal overflow.
+* **In an interview:** Explain RWD's three classic pillars (fluid grids, flexible images, media queries) and how modern CSS Grid/container queries make component-level responsiveness cleaner.
+
+#### Related Terms
+
+* [Mobile-First Design](/m/mobile-first-design)
+* [Adaptive Web Design (AWD)](/a/adaptive-web-design)
+* [Grid](/g/grid)
+
 #### Resources
 
-* 🧑‍💻 [Responsive Resources](http://bradfrost.github.io/this-is-responsive/resources.html) - Brad Frost
-* 📃 [Responsive Web Design](https://en.wikipedia.org/wiki/Responsive_web_designe) - Wikipedia
+* 🧑‍💻 [Responsive Resources](https://bradfrost.github.io/this-is-responsive/resources.html) - Brad Frost
+* 📃 [Responsive Web Design](https://en.wikipedia.org/wiki/Responsive_web_design) - Wikipedia
 * 📃 [Responsive Web Design](https://alistapart.com/article/responsive-web-design) - A List Apart

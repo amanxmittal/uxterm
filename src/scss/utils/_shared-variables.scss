@@ -25,20 +25,23 @@ https://github.com/infinum/eightshift-frontend-libs/blob/develop/styles/scss/_co
 
 	--global-gutter: 25px;
 
-	--global-colors-charade:  #282A36;
+	--global-colors-charade:  #1F2428;
 	--global-colors-elephant: #0C3636;
-	--global-colors-cape:     #4B5555;
-	--global-colors-nevada:   #656F6F;
-	--global-colors-pewter:   #999C9C;
-	--global-colors-mandy:    #E84E4E;
-	--global-colors-picton:   #44AEDE;
+	--global-colors-cape:     #3F4D4E;
+	--global-colors-nevada:   #637172;
+	--global-colors-pewter:   #8E9A9B;
+	--global-colors-mandy:    #C85100;
+	--global-colors-accent:   #F16B0C;
+	--global-colors-picton:   #1F84B5;
 	--global-colors-chamois:  #F5DD64;
-	--global-colors-egg:      #F7EFC7;
-	--global-colors-cararra:  #F4F3F0;
-	--global-colors-sapling:  #DADDE1;
-	--global-colors-white:    #FFFFFF;
+	--global-colors-egg:      #FBF4E4;
+	--global-colors-cararra:  #F3F1EC;
+	--global-colors-sapling:  #DDD9D0;
+	--global-colors-white:    #FCFBF9;
 
-	--global-shadow-elephant: rgba(0, 0, 0, 0.1);
+	--global-shadow-elephant: rgba(12, 54, 54, 0.06);
+	--global-surface-card: #FFFFFF;
+	--global-border-subtle: #E5E2DC;
 
 	--global-font-size-gigantic: 132px;
 	--global-font-size-enormous: 100px;
@@ -54,9 +57,9 @@ https://github.com/infinum/eightshift-frontend-libs/blob/develop/styles/scss/_co
 
 	--global-border-radius: 6px;
 	
-	--global-header-height: 80px;
-	--global-sidebar-width: 300px;
-	--global-docs-top-spacing: 30px;
+	--global-header-height: 68px;
+	--global-sidebar-width: 272px;
+	--global-docs-top-spacing: 36px;
 	--global-container-spacing-default: 60px;
 	
 	@include media(tablet up) {
