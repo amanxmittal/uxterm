@@ -670,21 +670,31 @@ In a UX Interview: Position heuristic evaluation as a fast, low-cost expert insp
 ## Hick's Law
 URL: https://uxterm.amanmittal.me/hicks-law
 Topics: UX Laws & Psychology, UI & Visual Design
-TL;DR: The time taken to make a decision increases as the number of options increases
+TL;DR: The more choices you give someone, the longer they take to choose
 
-Hick's Law is also known as the 'Hick-Hyman Law'. In situations where a decision is made between multiple equal options, the time taken is related to the number of options available. A decision between few options will take less time than a decision between many options.
+### Where it comes from
 
-In interface design, this principle is often quoted to argue for the elimination of distractions and a reduction in the number of options presented to the user. It is especially relevant for tasks where time is an issue.
+William Edmund Hick published the experiment in 1952, and Ray Hyman extended it in 1953. That is why you will also see it called the Hick-Hyman Law.
 
-Hick's Law does **not** apply when:
+### The formula
 
-* Options are spread between layers in a complex hierarchy
-* Options are presented on unequal terms
-* The user is highly familiar with the options available
-* Significant reading is required to understand each option
+`RT = a + b × log2(n + 1)`
 
-Real-world Example: Reducing a top navigation bar from 14 flat links to 5 clear categories with progressive submenus so first-time visitors choose a path faster.
-In a UX Interview: Add the crucial nuance: Hick's Law applies to *unfamiliar* or complex decision sets—don't blindly hide frequently used tools behind extra clicks just to shrink a count.
+RT is the time to react, and n is the number of equally likely options. The letters a and b are measured for each person and task. Because of the logarithm, going from 2 options to 4 slows people down more than going from 22 to 24.
+
+### When it does not fit
+
+* People have to read and compare each option. That time grows with every item.
+* Some options are far more likely or more eye-catching than others.
+* People know the screen so well that they act from habit. Extra options then cost them very little.
+
+### An example
+
+A shop has 14 links in its top menu. Grouping them into 5 clear categories helps a first-time visitor pick a direction faster, as long as the category names make sense.
+
+### In an interview
+
+Say what the law covers: quick choices between clear, equal options. Then add the limit. Fewer options is not always better, so don't hide tools people use every day just to make a menu shorter.
 
 ---
 

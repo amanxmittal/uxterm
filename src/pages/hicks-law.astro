@@ -1,0 +1,129 @@
+---
+import { render } from 'astro:content';
+import '@fontsource/rozha-one/latin-400.css';
+import '@fontsource/mukta/latin-400.css';
+import '@fontsource/mukta/latin-600.css';
+import '@fontsource/mukta/latin-700.css';
+import displayFont from '@fontsource/rozha-one/files/rozha-one-latin-400-normal.woff2?url';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import TermPager from '../components/TermPager.astro';
+import Plate from '../components/HicksCanteen/Plate.jsx';
+import OrderLunch from '../components/HicksCanteen/OrderLunch.jsx';
+import WaiterTrick from '../components/HicksCanteen/WaiterTrick.jsx';
+import CounterTest from '../components/HicksCanteen/CounterTest.jsx';
+import { DISHES } from '../components/HicksCanteen/dishes';
+import { DISCIPLINES } from '../data/disciplines';
+import { buildTermJsonLd, getTermPages } from '../lib/terms';
+import '../components/HicksCanteen/canteen.scss';
+
+const pages = await getTermPages();
+const { entry, prevTerm, nextTerm } = pages.find((page) => page.slug === '/hicks-law')!;
+const { Content } = await render(entry);
+const { title, slug, tags, description } = entry.data;
+const topic = tags[0];
+const thali = DISHES.find((dish) => dish.name === 'Veg thali');
+const formats = ['PDF', 'JPG', 'PNG', 'XML', 'DOCX', 'CSV', 'ZIP', 'TXT'];
+---
+
+<BaseLayout title={title} description={description} canonicalPath={slug} activeNav="glossary">
+  <Fragment slot="head">
+    <link rel="preload" href={displayFont} as="font" type="font/woff2" crossorigin />
+    <script is:inline type="application/ld+json" set:html={JSON.stringify(buildTermJsonLd(entry.data))} />
+  </Fragment>
+
+  <main class="canteen">
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero__copy">
+          <nav class="crumb" aria-label="Breadcrumb">
+            <a href="/">Glossary</a>
+            <span aria-hidden="true">/</span>
+            <a href={`/tags/${DISCIPLINES[topic].slug}`}>{topic}</a>
+          </nav>
+          <h1>Hick’s Law</h1>
+          <p class="hero__lede">The more choices you give someone, the longer they take to choose.</p>
+          <p class="hero__tip">
+            In design: show fewer options at once, group similar ones, and suggest a good default.
+          </p>
+        </div>
+        <div class="hero__art">
+          <div class="hero__plate settle"><Plate dish={thali} /></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="feel" id="feel">
+      <div class="wrap">
+        <h2>Feel it: order lunch in Delhi</h2>
+        <OrderLunch client:load />
+      </div>
+    </section>
+
+    <section class="why" id="why">
+      <div class="wrap">
+        <WaiterTrick client:visible>
+          <h2>Why it happens</h2>
+          <p>
+            With clear, equal options, we don’t weigh every one. We rule out groups. So doubling a
+            menu adds about one more step, instead of doubling the wait.
+          </p>
+        </WaiterTrick>
+      </div>
+    </section>
+
+    <section class="use" id="use">
+      <div class="wrap">
+        <div class="use__copy">
+          <h2>Use it in your designs</h2>
+          <p><strong>Do</strong> offer a good default, group similar choices, and put the common ones first.</p>
+          <p>
+            <strong>Don’t</strong> hide things people use every day just to shorten a menu, or split one
+            easy choice across five screens.
+          </p>
+          <p>
+            <strong>Watch out:</strong> the law is about quick choices between clear options. Reading a
+            long, unsorted list takes time for every item, so it feels much worse.
+          </p>
+        </div>
+        <div class="compare">
+          <figure>
+            <figcaption>Before: eight equal choices</figcaption>
+            <div class="mock-grid" role="img" aria-label="Eight equal download buttons">
+              {formats.map((format) => <div class="mock">{format}</div>)}
+            </div>
+          </figure>
+          <figure>
+            <figcaption>After: one clear default</figcaption>
+            <div role="img" aria-label="One Download PDF button, with other formats below">
+              <div class="mock mock--main">Download PDF</div>
+              <div class="mock-link">Other formats</div>
+            </div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="test" id="test">
+      <div class="wrap">
+        <CounterTest client:visible>
+          <h2>Curious? Try the 1952 test</h2>
+          <p>
+            Psychologist William Edmund Hick timed people as they matched up to ten lamps with keys.
+            Here, the lamps are canteen counters.
+          </p>
+        </CounterTest>
+      </div>
+    </section>
+
+    <section class="more" id="more">
+      <div class="wrap">
+        <h2>Go deeper</h2>
+        <div class="more__body"><Content /></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="hicks-pager">
+    <TermPager prevTerm={prevTerm} nextTerm={nextTerm} topic={topic} />
+  </div>
+</BaseLayout>

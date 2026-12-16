@@ -1,0 +1,125 @@
+---
+interface Props {
+  prevTerm: { title: string; slug: string };
+  nextTerm: { title: string; slug: string };
+  topic: string;
+}
+
+const { prevTerm, nextTerm, topic } = Astro.props;
+---
+
+<nav class="specimen-pager" aria-label="Concept Navigation">
+  <a href={prevTerm.slug} class="pager-btn" data-nav="prev">
+    <span class="pager-btn__dir">← Previous</span>
+    <span class="pager-btn__name">{prevTerm.title}</span>
+  </a>
+
+  <div class="pager-center">
+    <a href={`/practice?topic=${encodeURIComponent(topic)}`} class="pager-practice">
+      Practice {topic} →
+    </a>
+  </div>
+
+  <a href={nextTerm.slug} class="pager-btn pager-btn--right" data-nav="next">
+    <span class="pager-btn__dir">Next →</span>
+    <span class="pager-btn__name">{nextTerm.title}</span>
+  </a>
+</nav>
+
+<script is:inline>
+  (function () {
+    const bindArrowNav = () => {
+      if (window.__uxtermPagerBound) return;
+      window.__uxtermPagerBound = true;
+      window.addEventListener('keydown', (e) => {
+        if (e.metaKey || e.ctrlKey || e.altKey) return;
+        const tag = e.target?.tagName;
+        if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || e.target?.isContentEditable) {
+          return;
+        }
+        if (e.key === 'ArrowLeft') {
+          const prev = document.querySelector('a[data-nav="prev"]');
+          if (prev) window.location.href = prev.getAttribute('href');
+        } else if (e.key === 'ArrowRight') {
+          const next = document.querySelector('a[data-nav="next"]');
+          if (next) window.location.href = next.getAttribute('href');
+        }
+      });
+    };
+    bindArrowNav();
+    document.addEventListener('astro:page-load', bindArrowNav);
+  })();
+</script>
+
+<style lang="scss">
+  .specimen-pager {
+    margin-top: 56px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border-hairline);
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+    align-items: center;
+
+    @media (min-width: 720px) {
+      grid-template-columns: 1fr auto 1fr;
+    }
+  }
+
+  .pager-btn {
+    padding: 14px 16px;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-hairline);
+    background-color: var(--surface-elevated);
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    transition: border-color 0.15s ease;
+
+    &:hover {
+      border-color: var(--accent-fill);
+
+      .pager-btn__name {
+        color: var(--accent-text);
+      }
+    }
+  }
+
+  .pager-btn--right {
+    @media (min-width: 720px) {
+      text-align: right;
+    }
+  }
+
+  .pager-btn__dir {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: var(--ink-muted);
+  }
+
+  .pager-btn__name {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--ink-primary);
+  }
+
+  .pager-center {
+    display: flex;
+    justify-content: center;
+  }
+
+  .pager-practice {
+    padding: 10px 16px;
+    border-radius: var(--radius-md);
+    background-color: var(--ink-primary);
+    color: var(--surface-canvas);
+    text-decoration: none;
+    font-size: 13.5px;
+    font-weight: 600;
+
+    &:hover {
+      opacity: 0.9;
+    }
+  }
+</style>

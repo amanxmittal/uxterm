@@ -1,0 +1,751 @@
+// The canteen: one colour world for Hick's Law, with its own light and dark palette.
+.canteen {
+  --page: #ffc2d4;
+  --page-ink: #8f0c1c;
+  --band: #8f0c1c;
+  --band-ink: #ffe3ea;
+  --band-track: #6f0715;
+  --paper: #fff3f6;
+  --deep: #4d0410;
+  --deep-well: #2f0209;
+  --deep-track: #6f1522;
+  --glow: #ffc2d4;
+
+  // Roles that each section sets for the buttons and bars inside it.
+  --ink: var(--page-ink);
+  --on-ink: var(--paper);
+
+  --canteen-display: 'Rozha One', Georgia, serif;
+  --canteen-body: 'Mukta', 'Noto Sans', sans-serif;
+
+  display: block;
+  background-color: var(--page);
+  color: var(--ink);
+  font-family: var(--canteen-body);
+  font-size: 18px;
+  line-height: 1.5;
+
+  ::selection {
+    background-color: var(--ink);
+    color: var(--on-ink);
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--ink);
+    outline-offset: 3px;
+  }
+
+  [tabindex='-1']:focus {
+    outline: none;
+  }
+
+  h1,
+  h2,
+  h3,
+  p,
+  dl,
+  dd {
+    margin: 0;
+  }
+
+  h1,
+  h2 {
+    font-family: var(--canteen-display);
+    font-weight: 400;
+    text-wrap: balance;
+  }
+
+  h1 {
+    font-size: clamp(64px, 10.5vw, 132px);
+    line-height: 0.95;
+    letter-spacing: -0.02em;
+  }
+
+  h2 {
+    font-size: clamp(38px, 5vw, 58px);
+    line-height: 1.05;
+  }
+
+  a {
+    color: inherit;
+  }
+
+  button {
+    font-family: inherit;
+    cursor: pointer;
+  }
+}
+
+html[data-theme='dark'] .canteen {
+  --page: #2b060d;
+  --page-ink: #ffc2d4;
+  --band: #5c0a18;
+  --band-track: #35030c;
+  --paper: #1b0307;
+  --deep: #120104;
+  --deep-well: #2b060d;
+  --deep-track: #3d0a14;
+}
+
+.canteen section {
+  scroll-margin-top: var(--header-height);
+}
+
+.canteen .wrap {
+  max-width: 1248px;
+  margin: 0 auto;
+  padding: 72px 24px 80px;
+}
+
+.canteen .plate {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+// Buttons
+.canteen .btn {
+  min-height: 54px;
+  padding: 0 28px;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  background-color: transparent;
+  color: var(--ink);
+  font-size: 20px;
+  font-weight: 700;
+  transition: transform 0.2s cubic-bezier(0.2, 0.9, 0.2, 1);
+
+  &:hover {
+    transform: translateY(-2px);
+  }
+
+  &:active {
+    transform: scale(0.97);
+  }
+}
+
+.canteen .btn--solid {
+  background-color: var(--ink);
+  color: var(--on-ink);
+}
+
+.canteen .btn--small {
+  min-height: 48px;
+  padding: 0 18px;
+  font-size: 18px;
+}
+
+.canteen .btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.canteen .bar {
+  display: block;
+  height: 14px;
+  background-color: var(--track);
+
+  > span {
+    display: block;
+    height: 100%;
+    background-color: var(--glow);
+    transition: width 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+}
+
+// Opening
+.canteen .hero {
+  overflow: hidden;
+
+  .wrap {
+    display: grid;
+    gap: 24px 40px;
+    padding-top: 20px;
+    padding-bottom: 56px;
+
+    @media (min-width: 860px) {
+      grid-template-columns: 1.6fr 1fr;
+    }
+  }
+}
+
+.canteen .hero__copy {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+.canteen .crumb {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 10px;
+  font-weight: 600;
+  font-size: 17px;
+
+  a {
+    padding: 10px 0;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+  }
+
+  span {
+    padding: 10px 0;
+  }
+}
+
+.canteen .hero__lede {
+  max-width: 520px;
+  font-size: 25px;
+  line-height: 1.35;
+  font-weight: 600;
+}
+
+.canteen .hero__tip {
+  max-width: 520px;
+}
+
+.canteen .hero__art {
+  position: relative;
+  min-height: 300px;
+}
+
+.canteen .hero__plate {
+  position: absolute;
+  top: 0;
+  left: 4%;
+  width: 520px;
+}
+
+// Order lunch
+.canteen .feel {
+  background-color: var(--band);
+  --ink: var(--band-ink);
+  --on-ink: var(--band);
+  --track: var(--band-track);
+
+  .wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding-top: 52px;
+    padding-bottom: 60px;
+  }
+
+  h2 {
+    color: var(--band-ink);
+  }
+}
+
+// The stage is a light-DOM island, so spacing is set on its children too.
+.canteen .feel astro-island {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.canteen .stage {
+  --ink: var(--page-ink);
+  --on-ink: var(--paper);
+  scroll-margin-top: calc(var(--header-height) + 12px);
+  min-height: 480px;
+  padding: clamp(16px, 3vw, 32px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: var(--paper);
+  color: var(--ink);
+}
+
+.canteen .menu {
+  --plate: min(78px, 17vw);
+  --name: 17px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px 10px;
+
+  @media (max-width: 719px) {
+    &[data-size='3'] {
+      --plate: 116px;
+      --name: 27px;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 22px;
+
+      .dish {
+        flex-direction: row;
+        gap: 18px;
+        text-align: left;
+      }
+
+      .dish__plate {
+        flex: none;
+      }
+    }
+  }
+
+  @media (min-width: 720px) {
+    --name: 19px;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+
+    &[data-size='8'] {
+      --plate: 130px;
+      --name: 25px;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 24px 16px;
+    }
+
+    &[data-size='3'] {
+      --plate: min(230px, 24vw);
+      --name: 34px;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+  }
+
+  @media (min-width: 1060px) {
+    &[data-size='24'] {
+      grid-template-columns: repeat(8, minmax(0, 1fr));
+    }
+  }
+}
+
+.canteen .dish {
+  min-width: 0;
+  min-height: 44px;
+  padding: 4px;
+  border: 0;
+  border-radius: 12px;
+  background: transparent;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+
+  .plate {
+    transition: transform 0.35s cubic-bezier(0.2, 0.9, 0.2, 1);
+  }
+
+  &:hover .plate {
+    transform: rotate(-10deg) scale(1.06);
+  }
+}
+
+.canteen .dish__plate {
+  display: block;
+  width: var(--plate);
+}
+
+.canteen .dish__name {
+  display: block;
+  font-family: var(--canteen-display);
+  font-size: var(--name);
+  line-height: 1.1;
+}
+
+.canteen .dish__what {
+  display: block;
+  margin-top: 2px;
+  font-size: 15px;
+  line-height: 1.25;
+}
+
+.canteen .order {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+  text-align: center;
+}
+
+.canteen .order__plate {
+  width: 170px;
+}
+
+.canteen .order__headline {
+  max-width: 620px;
+  font-family: var(--canteen-display);
+  font-size: clamp(26px, 3.4vw, 40px);
+  line-height: 1.15;
+  text-wrap: balance;
+}
+
+.canteen .order__sub {
+  max-width: 480px;
+  text-wrap: balance;
+}
+
+.canteen .times {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+  gap: 20px 40px;
+  color: var(--band-ink);
+}
+
+.canteen .time {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px 12px;
+  font-weight: 600;
+
+  .bar {
+    grid-column: 1 / -1;
+  }
+}
+
+.canteen dd {
+  font-variant-numeric: tabular-nums;
+}
+
+// Why it happens
+.canteen .why .wrap,
+.canteen .why astro-island {
+  display: grid;
+  gap: 36px 64px;
+  align-items: center;
+
+  @media (min-width: 900px) {
+    grid-template-columns: 1fr 1.35fr;
+  }
+}
+
+.canteen .why astro-island {
+  grid-column: 1 / -1;
+}
+
+.canteen .why__copy {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+
+  astro-slot {
+    display: contents;
+  }
+}
+
+.canteen .why__question {
+  min-height: 94px;
+  margin-top: 8px;
+  font-size: 23px;
+  line-height: 1.35;
+  font-weight: 700;
+}
+
+.canteen .tiles {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.canteen .tile {
+  padding: 12px 4px 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+  border: 2px solid var(--ink);
+  border-radius: 10px;
+  transition:
+    transform 0.5s cubic-bezier(0.2, 0.9, 0.2, 1),
+    opacity 0.4s,
+    background-color 0.3s,
+    color 0.3s;
+
+  .plate {
+    width: 62%;
+  }
+
+  &[data-state='filled'],
+  &[data-state='found'] {
+    background-color: var(--ink);
+    color: var(--on-ink);
+  }
+
+  &[data-state='found'] {
+    transform: scale(1.12);
+  }
+
+  &[data-state='out'] {
+    opacity: 0.14;
+    transform: scale(0.8);
+  }
+}
+
+.canteen .tile__name {
+  min-height: 36px;
+  display: flex;
+  align-items: center;
+  font-size: clamp(14px, 1.35vw, 17px);
+  line-height: 1.1;
+  font-weight: 700;
+}
+
+// Use it
+.canteen .use {
+  background-color: var(--paper);
+
+  .wrap {
+    display: grid;
+    gap: 44px 72px;
+    align-items: center;
+
+    @media (min-width: 900px) {
+      grid-template-columns: 1fr 1.1fr;
+    }
+  }
+}
+
+.canteen .use__copy {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.canteen .compare {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr));
+  gap: 24px 36px;
+}
+
+.canteen .compare figure {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.canteen .compare figcaption {
+  font-weight: 700;
+}
+
+.canteen .mock-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.canteen .mock {
+  padding: 11px 6px;
+  border: 2px solid var(--ink);
+  border-radius: 8px;
+  text-align: center;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.canteen .mock--main {
+  padding: 18px 8px;
+  background-color: var(--ink);
+  color: var(--on-ink);
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.canteen .mock-link {
+  padding: 8px;
+  text-align: center;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+// 1952 test
+.canteen .test {
+  background-color: var(--deep);
+  color: var(--band-ink);
+  --ink: var(--glow);
+  --on-ink: var(--deep);
+  --track: var(--deep-track);
+
+  .wrap {
+    padding-top: 56px;
+    padding-bottom: 64px;
+  }
+
+  h2 {
+    margin-bottom: 10px;
+    font-size: clamp(30px, 3.6vw, 42px);
+    line-height: 1.1;
+  }
+}
+
+.canteen .test__intro {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px 48px;
+}
+
+.canteen .test__copy {
+  flex: 1 1 300px;
+  max-width: 640px;
+}
+
+.canteen .test__panel:not([hidden]) {
+  margin-top: 40px;
+  display: grid;
+  gap: 40px 72px;
+  align-items: center;
+
+  @media (min-width: 900px) {
+    grid-template-columns: 1fr 1.15fr;
+  }
+}
+
+.canteen .test__controls {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.canteen .test__how {
+  font-size: 21px;
+  font-weight: 600;
+}
+
+.canteen .speeds {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.canteen .speed {
+  display: grid;
+  grid-template-columns: 96px 1fr 76px;
+  gap: 14px;
+  align-items: center;
+
+  dt {
+    font-weight: 600;
+  }
+}
+
+.canteen .lamps {
+  position: relative;
+  justify-self: center;
+  width: 100%;
+  max-width: 520px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background-color: var(--deep-well);
+}
+
+.canteen .lamp {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: 15%;
+  min-width: 44px;
+  aspect-ratio: 1;
+  padding: 0;
+  border: 3px solid var(--glow);
+  border-radius: 50%;
+  background-color: var(--deep-well);
+  color: var(--glow);
+  font-size: 22px;
+  font-weight: 700;
+  touch-action: manipulation;
+
+  &[data-lit='true'] {
+    background-color: var(--glow);
+    color: var(--deep);
+  }
+}
+
+.canteen .lamps__centre {
+  position: absolute;
+  inset: 28% 25%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  text-align: center;
+  font-size: clamp(17px, 2vw, 22px);
+  line-height: 1.25;
+  font-weight: 600;
+}
+
+// Reading section, rendered from docs/h/hicks-law.md
+.canteen .more .wrap {
+  display: grid;
+  gap: 24px 64px;
+
+  @media (min-width: 900px) {
+    grid-template-columns: 1fr 2fr;
+  }
+}
+
+.canteen .more__body {
+  max-width: 66ch;
+
+  h3 {
+    margin: 32px 0 8px;
+    font-size: 21px;
+    line-height: 1.3;
+
+    &:first-child {
+      margin-top: 8px;
+    }
+  }
+
+  p,
+  ul {
+    margin: 0 0 14px;
+  }
+
+  ul {
+    padding-left: 22px;
+  }
+
+  li {
+    margin-bottom: 6px;
+  }
+
+  a {
+    font-weight: 600;
+    text-underline-offset: 4px;
+  }
+
+  code {
+    font-size: 0.9em;
+  }
+}
+
+.hicks-pager {
+  max-width: 1248px;
+  margin: 0 auto;
+  padding: 0 24px 64px;
+}
+
+@keyframes canteen-land {
+  from {
+    transform: translateY(-26px) rotate(-50deg) scale(1.25);
+  }
+}
+
+@keyframes canteen-settle {
+  from {
+    transform: rotate(-70deg);
+  }
+}
+
+.canteen .land {
+  animation: canteen-land 0.6s cubic-bezier(0.16, 1, 0.3, 1) backwards;
+}
+
+.canteen .settle {
+  animation: canteen-settle 1.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .canteen .land,
+  .canteen .settle {
+    animation: none;
+  }
+}

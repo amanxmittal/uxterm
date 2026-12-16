@@ -387,6 +387,31 @@ const fullTitle =
         }
       }
 
+      @media (max-width: 520px) {
+        .site-header__inner {
+          gap: 8px;
+        }
+
+        .site-header__left {
+          gap: 10px;
+        }
+
+        .site-logo img {
+          height: 24px;
+        }
+
+        .site-nav__link {
+          padding: 6px 8px;
+        }
+      }
+
+      // The logo already links to the glossary.
+      @media (max-width: 359px) {
+        .site-nav__link[href='/'] {
+          display: none;
+        }
+      }
+
       .site-footer {
         border-top: 1px solid var(--border-hairline);
         padding: 28px clamp(16px, 3vw, 32px);

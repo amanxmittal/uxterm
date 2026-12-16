@@ -284,7 +284,7 @@
   },
   "/hicks-law": {
     "example": "Reducing a top navigation bar from 14 flat links to 5 clear categories with progressive submenus so first-time visitors choose a path faster.",
-    "interview": "Add the crucial nuance: Hick's Law applies to *unfamiliar* or complex decision sets—don't blindly hide frequently used tools behind extra clicks just to shrink a count.",
+    "interview": "Say what the law covers: quick choices between clear, equal options. Then add the limit: fewer options is not always better, so don't hide tools people use every day just to make a menu shorter.",
     "tags": [
       "UX Laws & Psychology",
       "UI & Visual Design"

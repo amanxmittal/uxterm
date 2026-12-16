@@ -33,3 +33,9 @@ typography:
 - Reserve `IBMPlexMono` (`--font-mono`) strictly for code, `<kbd>`, plate numbers, counts, formulas, and `tabular-nums` metrics.
 - Declare elevation once (`1px` border or subtle lift, never stacked wide shadows + borders).
 - Avoid eyebrow kickers above headings, one-sided colored stripes on rounded boxes, and repetitive boilerplate footers on gallery cards.
+
+## Flagship Term Pages
+- Each flagship term gets its own visual world drawn from a real-life scene that explains the idea. Hick's Law is a Delhi canteen (`src/components/HicksCanteen/`): pink and maroon, Rozha One for display, Mukta for text, dishes drawn from simple shapes.
+- A world sets its own colour variables on its root class (`.canteen`) with a matching `html[data-theme='dark']` block. Shared chrome (header, footer, pager) keeps the semantic tokens above.
+- One main activity per page. Everything else must make sense without being played.
+- Fonts are self-hosted through `@fontsource` packages, Latin subset only.

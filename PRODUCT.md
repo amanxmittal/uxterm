@@ -10,6 +10,7 @@
 ## Core Surfaces
 1. **Poster Gallery (`/`)**: `src/pages/index.astro` + `src/components/PosterGallery/` — 7 discipline color worlds, `/` instant normalized search across definitions/examples/code specs, `Core 10` filter, Posters vs A–Z Index toggle.
 2. **Concept Specimen Sheets (`/<slug>`)**: `src/pages/[slug].astro` — full-bleed discipline hero banner, top-mounted Interactive Labs (`LabMount.jsx`), Engineering Reality (`In Code & Production` + `Common Pitfall` from `src/data/termSpecs.js`), calm 68ch reading column, and `←`/`→` keyboard pagination.
+   - **Flagship term pages** (`FLAGSHIP_SLUGS` in `src/lib/terms.js`) have their own file, e.g. `src/pages/hicks-law.astro`, and replace the specimen sheet. Order: answer first, one thing to do, why it happens, how to use it, optional extras closed, then the Markdown from `docs/`.
 3. **Practice & Flashcards (`/practice`)**: `src/pages/practice.astro` + `src/components/PracticeDeck/` — active-recall deck with interview cues, engineering specs, keyboard controls, and Quick Quiz.
 4. **Discipline Index (`/tags`, `/tags/<slug>`)**: SEO & deep-link topic collections across all 7 UX disciplines.
 5. **Global Search (`⌘K`)**: `src/components/CommandPalette/` mounted across every route via `src/layouts/BaseLayout.astro`.

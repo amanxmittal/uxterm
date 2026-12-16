@@ -1,33 +1,20 @@
 ---
-import { getCollection, render } from 'astro:content';
+import { render } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PosterArtwork from '../components/PosterArtwork/index.jsx';
 import LabMount from '../components/InteractiveDemos/LabMount.jsx';
+import TermPager from '../components/TermPager.astro';
 import { GLOSSARY_TERMS } from '../data/glossaryIndex';
 import { DISCIPLINES, getDisciplineTheme } from '../data/disciplines';
 import { TERM_SPECS } from '../data/termSpecs';
-import termInsights from '../data/termInsights.json';
+import { FLAGSHIP_SLUGS, buildTermJsonLd, getTermPages } from '../lib/terms';
 
 export async function getStaticPaths() {
-  const entries = await getCollection('terms');
-  const sorted = [...entries].sort((a, b) =>
-    a.data.title.localeCompare(b.data.title)
-  );
-
-  return sorted.map((entry, idx) => {
-    const slug = entry.data.slug.replace(/^\/+/, '');
-    const prev = sorted[(idx - 1 + sorted.length) % sorted.length];
-    const next = sorted[(idx + 1) % sorted.length];
-    return {
-      params: { slug },
-      props: {
-        entry,
-        plateNumber: String(idx + 1).padStart(3, '0'),
-        prevTerm: { title: prev.data.title, slug: prev.data.slug },
-        nextTerm: { title: next.data.title, slug: next.data.slug },
-      },
-    };
-  });
+  const pages = await getTermPages();
+  // Flagship terms have their own page file in src/pages.
+  return pages
+    .filter((page) => !FLAGSHIP_SLUGS.includes(page.slug))
+    .map(({ slug, ...props }) => ({ params: { slug: slug.slice(1) }, props }));
 }
 
 const { entry, plateNumber, prevTerm, nextTerm } = Astro.props;
@@ -37,77 +24,11 @@ const { id, slug, title, tags, description } = entry.data;
 const primaryTag = tags[0] || 'UI & Visual Design';
 const theme = getDisciplineTheme(primaryTag);
 const spec = TERM_SPECS[id] || null;
-const insight = termInsights[slug] || {};
-
-const siteUrl = 'https://uxterm.amanmittal.me';
-const canonicalUrl = `${siteUrl}${slug}`;
 const primaryTopicSlug = DISCIPLINES[primaryTag]?.slug;
-
-const faqEntries = [
-  {
-    '@type': 'Question',
-    name: `What is ${title} in UX design?`,
-    acceptedAnswer: { '@type': 'Answer', text: description },
-  },
-];
-if (insight.example) {
-  faqEntries.push({
-    '@type': 'Question',
-    name: `What is a real-world example of ${title}?`,
-    acceptedAnswer: { '@type': 'Answer', text: insight.example },
-  });
-}
-if (insight.interview) {
-  faqEntries.push({
-    '@type': 'Question',
-    name: `How do you explain ${title} in a UX interview?`,
-    acceptedAnswer: { '@type': 'Answer', text: insight.interview },
-  });
-}
-
-const breadcrumbItems = [
-  { '@type': 'ListItem', position: 1, name: 'Glossary', item: `${siteUrl}/` },
-];
-if (primaryTopicSlug) {
-  breadcrumbItems.push({
-    '@type': 'ListItem',
-    position: 2,
-    name: primaryTag,
-    item: `${siteUrl}/tags/${primaryTopicSlug}`,
-  });
-}
-breadcrumbItems.push({
-  '@type': 'ListItem',
-  position: breadcrumbItems.length + 1,
-  name: title,
-  item: canonicalUrl,
-});
-
-const jsonLd = {
-  '@context': 'https://schema.org',
-  '@graph': [
-    {
-      '@type': 'DefinedTerm',
-      '@id': `${canonicalUrl}#term`,
-      name: title,
-      description,
-      url: canonicalUrl,
-      termCode: id,
-      inDefinedTermSet: {
-        '@type': 'DefinedTermSet',
-        '@id': `${siteUrl}/#glossary`,
-        name: 'The Ultimate UX Design Glossary',
-        url: `${siteUrl}/`,
-      },
-    },
-    { '@type': 'BreadcrumbList', itemListElement: breadcrumbItems },
-    { '@type': 'FAQPage', mainEntity: faqEntries },
-  ],
-};
+const jsonLd = buildTermJsonLd(entry.data);
 
 const hasLab = [
   'fitts-law',
-  'hicks-law',
   'gestalt-laws-of-grouping',
   'web-accessibility',
   'inclusive-design',
@@ -117,8 +38,6 @@ const hasLab = [
   'progressive-disclosure',
   'leading',
 ].includes(id);
-
-const practiceTopicHref = `/practice?topic=${encodeURIComponent(primaryTag)}`;
 ---
 
 <BaseLayout
@@ -225,49 +144,8 @@ const practiceTopicHref = `/practice?topic=${encodeURIComponent(primaryTag)}`;
       <Content />
     </article>
 
-    <nav class="specimen-pager" aria-label="Concept Navigation">
-      <a href={prevTerm.slug} class="pager-btn" data-nav="prev">
-        <span class="pager-btn__dir">← Previous</span>
-        <span class="pager-btn__name">{prevTerm.title}</span>
-      </a>
-
-      <div class="pager-center">
-        <a href={practiceTopicHref} class="pager-practice">
-          Practice {primaryTag} →
-        </a>
-      </div>
-
-      <a href={nextTerm.slug} class="pager-btn pager-btn--right" data-nav="next">
-        <span class="pager-btn__dir">Next →</span>
-        <span class="pager-btn__name">{nextTerm.title}</span>
-      </a>
-    </nav>
+    <TermPager prevTerm={prevTerm} nextTerm={nextTerm} topic={primaryTag} />
   </main>
-
-  <script is:inline>
-    (function () {
-      const bindArrowNav = () => {
-        if (window.__uxtermPagerBound) return;
-        window.__uxtermPagerBound = true;
-        window.addEventListener('keydown', (e) => {
-          if (e.metaKey || e.ctrlKey || e.altKey) return;
-          const tag = e.target?.tagName;
-          if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || e.target?.isContentEditable) {
-            return;
-          }
-          if (e.key === 'ArrowLeft') {
-            const prev = document.querySelector('a[data-nav="prev"]');
-            if (prev) window.location.href = prev.getAttribute('href');
-          } else if (e.key === 'ArrowRight') {
-            const next = document.querySelector('a[data-nav="next"]');
-            if (next) window.location.href = next.getAttribute('href');
-          }
-        });
-      };
-      bindArrowNav();
-      document.addEventListener('astro:page-load', bindArrowNav);
-    })();
-  </script>
 </BaseLayout>
 
 <style lang="scss">
@@ -499,77 +377,6 @@ const practiceTopicHref = `/practice?topic=${encodeURIComponent(primaryTag)}`;
       border-radius: 4px;
       background-color: var(--surface-subtle);
       color: var(--ink-primary);
-    }
-  }
-
-  .specimen-pager {
-    margin-top: 56px;
-    padding-top: 24px;
-    border-top: 1px solid var(--border-hairline);
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 12px;
-    align-items: center;
-
-    @media (min-width: 720px) {
-      grid-template-columns: 1fr auto 1fr;
-    }
-  }
-
-  .pager-btn {
-    padding: 14px 16px;
-    border-radius: var(--radius-md);
-    border: 1px solid var(--border-hairline);
-    background-color: var(--surface-elevated);
-    text-decoration: none;
-    display: flex;
-    flex-direction: column;
-    gap: 3px;
-    transition: border-color 0.15s ease;
-
-    &:hover {
-      border-color: var(--accent-fill);
-
-      .pager-btn__name {
-        color: var(--accent-text);
-      }
-    }
-  }
-
-  .pager-btn--right {
-    @media (min-width: 720px) {
-      text-align: right;
-    }
-  }
-
-  .pager-btn__dir {
-    font-family: var(--font-mono);
-    font-size: 11px;
-    color: var(--ink-muted);
-  }
-
-  .pager-btn__name {
-    font-size: 15px;
-    font-weight: 600;
-    color: var(--ink-primary);
-  }
-
-  .pager-center {
-    display: flex;
-    justify-content: center;
-  }
-
-  .pager-practice {
-    padding: 10px 16px;
-    border-radius: var(--radius-md);
-    background-color: var(--ink-primary);
-    color: var(--surface-canvas);
-    text-decoration: none;
-    font-size: 13.5px;
-    font-weight: 600;
-
-    &:hover {
-      opacity: 0.9;
     }
   }
 </style>

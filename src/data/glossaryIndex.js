@@ -396,7 +396,7 @@ export const GLOSSARY_TERMS = [
     "title": "Hick's Law",
     "slug": "/hicks-law",
     "letter": "H",
-    "summary": "The time taken to make a decision increases as the number of options increases",
+    "summary": "The more choices you give someone, the longer they take to choose",
     "tags": [
       "UX Laws & Psychology",
       "UI & Visual Design"

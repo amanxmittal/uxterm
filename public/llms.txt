@@ -54,7 +54,7 @@ Interactive Flashcards & Quiz: https://uxterm.amanmittal.me/practice
 - [Graceful Degradation](https://uxterm.amanmittal.me/graceful-degradation): Building an application for modern browsers while ensuring it remains functional in older browsers [UI & Visual Design, Accessibility & Ethics]
 - [Grid](https://uxterm.amanmittal.me/grid): A two-dimensional structure of guide lines used to structure web pages [UI & Visual Design]
 - [Heuristic Evaluation](https://uxterm.amanmittal.me/heuristic-evaluation): A method used to identify usability problems, by judging adherence to established usability principles [Testing & Validation, User Research]
-- [Hick's Law](https://uxterm.amanmittal.me/hicks-law): The time taken to make a decision increases as the number of options increases [UX Laws & Psychology, UI & Visual Design]
+- [Hick's Law](https://uxterm.amanmittal.me/hicks-law): The more choices you give someone, the longer they take to choose [UX Laws & Psychology, UI & Visual Design]
 - [Hook Model](https://uxterm.amanmittal.me/hook-model): A four-phase process that companies use to design habit-forming products and services [UX Laws & Psychology, Product Strategy]
 - [Inclusive Design & WCAG 2.2](https://uxterm.amanmittal.me/inclusive-design): Designing products usable by the widest possible range of people across permanent, temporary, and situational disabilities under WCAG 2.2. [Accessibility & Ethics, UI & Visual Design]
 - [Information Architecture](https://uxterm.amanmittal.me/information-architecture): The organisation of a set of information to maximise the ease of locating each piece of information [Information Architecture]
