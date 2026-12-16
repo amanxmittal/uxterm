@@ -6,6 +6,11 @@ tags:
   - Accessibility & Ethics
   - UI & Visual Design
 description: "The degree to which websites and web applications are available and usable by people, regardless of ability"
+situations:
+  - "Make it work for blind people"
+  - "Screen readers and keyboard use"
+  - "Is my text contrast high enough"
+  - "Colour blind users"
 ---
 
 #### Define

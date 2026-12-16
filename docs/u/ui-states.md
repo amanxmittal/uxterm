@@ -7,6 +7,12 @@ description: Designing all interface states—empty, loading/skeleton, partial, 
 tags:
   - UI & Visual Design
   - Testing & Validation
+situations:
+  - "The app feels slow while loading"
+  - "What to show while people wait"
+  - "What to show when there is no data"
+  - "Loading spinner or skeleton"
+  - "What to show when something goes wrong"
 ---
 
 #### Define

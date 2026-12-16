@@ -6,6 +6,9 @@ tags:
   - UI & Visual Design
   - Information Architecture
 description: "The framework of a design without textures, colours, typography or graphics"
+situations:
+  - "Plan a page layout before the visuals"
+  - "Draw a simple skeleton of the screen"
 ---
 
 #### Define

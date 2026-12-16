@@ -1,0 +1,28 @@
+---
+// The path a hand takes to a target: one fast arc, plus corrections when the target is small.
+interface Props {
+  small?: boolean;
+}
+const { small = false } = Astro.props;
+const line = { fill: 'none', stroke: 'currentColor', 'stroke-width': 7, 'stroke-linecap': 'round' as const };
+---
+
+<svg viewBox="0 0 400 210" aria-hidden="true" focusable="false">
+  <circle cx="30" cy="180" r="13" fill="currentColor" />
+  {
+    small ? (
+      <>
+        <circle cx="350" cy="96" r="17" fill="var(--hoop)" />
+        <path d="M44 164C110 46 220 10 312 48" {...line} stroke-dasharray="1 17" />
+        <path d="M312 48l62 18-46 22 22 8" {...line} stroke-linejoin="round" />
+        <circle cx="350" cy="96" r="7" fill="currentColor" />
+      </>
+    ) : (
+      <>
+        <circle cx="322" cy="112" r="66" fill="var(--hoop)" />
+        <path d="M44 164C110 46 220 18 304 86" {...line} stroke-dasharray="1 17" />
+        <circle cx="304" cy="88" r="11" fill="currentColor" />
+      </>
+    )
+  }
+</svg>

@@ -1,0 +1,30 @@
+// Colours of the bazaar street, used by the homepage and the Topics signpost.
+html[data-world='street'] {
+  --surface-canvas: #ffd028;
+  --surface-subtle: #ffe894;
+  --surface-elevated: #fff8ea;
+  --ink-primary: #0b3434;
+  --ink-secondary: #0b3434;
+  --ink-muted: #3d5a52;
+  --border-hairline: #e0ae00;
+  --border-strong: #0b3434;
+  --accent-fill: #0b3434;
+  --accent-text: #0b3434;
+  --foot-bg: #0b3434;
+  --foot-ink: #fff8ea;
+  --foot-glow: #ffd028;
+}
+
+html[data-theme='dark'][data-world='street'] {
+  --surface-canvas: #062325;
+  --surface-subtle: #13494a;
+  --surface-elevated: #0c3436;
+  --ink-primary: #ffe085;
+  --ink-secondary: #ffe085;
+  --ink-muted: #d8c384;
+  --border-hairline: #1f5555;
+  --border-strong: #ffe085;
+  --accent-fill: #ffe085;
+  --accent-text: #ffe085;
+  --foot-bg: #031517;
+}

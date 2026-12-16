@@ -6,6 +6,9 @@ tags:
   - Product Strategy
   - Testing & Validation
 description: "A design practice which focuses on the end-goal and the elimination of unnecessary tasks"
+situations:
+  - "Design with less documentation"
+  - "Learn fast with small experiments"
 ---
 
 #### Define

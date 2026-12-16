@@ -6,6 +6,10 @@ tags:
   - UI & Visual Design
   - Accessibility & Ethics
 description: "A collection of guidelines and laws used to evoke emotion, set moods, and manage user attention through the application of color"
+situations:
+  - "Which colours go together"
+  - "Pick a colour palette"
+  - "What mood do colours give"
 ---
 
 #### Define

@@ -5,6 +5,10 @@ title: Grid
 tags:
   - UI & Visual Design
 description: "A two-dimensional structure of guide lines used to structure web pages"
+situations:
+  - "Line things up"
+  - "The layout looks messy"
+  - "How many columns to use"
 ---
 
 #### Define

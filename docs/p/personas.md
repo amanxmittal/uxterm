@@ -6,6 +6,10 @@ tags:
   - User Research
   - Product Strategy
 description: "Example characters who represent the user groups of a site, brand, or product"
+situations:
+  - "Who are we designing for"
+  - "Describe a typical user"
+  - "The team disagrees about who the user is"
 ---
 
 #### Define

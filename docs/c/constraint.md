@@ -6,6 +6,10 @@ tags:
   - UI & Visual Design
   - UX Laws & Psychology
 description: "The practice of limiting user actions on a system in order to make it easier to use"
+situations:
+  - "Stop people making mistakes"
+  - "Prevent wrong input in a form"
+  - "Disable options that don't apply"
 ---
 
 #### Define

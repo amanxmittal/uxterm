@@ -6,6 +6,9 @@ tags:
   - Product Strategy
   - User Research
 description: "A product development theory that classifies features into five areas to aid prioritization"
+situations:
+  - "Which features should we build first"
+  - "What features delight customers"
 ---
 
 #### Define

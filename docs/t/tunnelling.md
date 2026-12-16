@@ -6,6 +6,10 @@ tags:
   - UX Laws & Psychology
   - UI & Visual Design
 description: "Guiding users through a sequence of activities, step by step, to encourage certain behaviours"
+situations:
+  - "People give up halfway through checkout"
+  - "Guide people step by step"
+  - "Design a checkout or setup wizard"
 ---
 
 #### Define

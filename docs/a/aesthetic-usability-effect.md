@@ -6,6 +6,10 @@ tags:
   - UX Laws & Psychology
   - UI & Visual Design
 description: "A visually appealing design is perceived to be easier to use"
+situations:
+  - "Does it matter if it looks nice"
+  - "People forgive problems because it looks beautiful"
+  - "Ugly design feels harder to use"
 ---
 
 #### Define

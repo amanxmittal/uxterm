@@ -6,6 +6,10 @@ tags:
   - Product Strategy
   - UX Laws & Psychology
 description: "This principle refers to situations where trivial issues are given too much weight over more substantial ones"
+situations:
+  - "Meetings waste time on small details"
+  - "Everyone argues about the button colour"
+  - "Bikeshedding"
 ---
 
 #### Define

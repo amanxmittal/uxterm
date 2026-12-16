@@ -6,6 +6,10 @@ tags:
   - Testing & Validation
   - User Research
 description: "A method used to identify usability problems, by judging adherence to established usability principles"
+situations:
+  - "Review a design without users"
+  - "Expert review"
+  - "Find usability problems quickly on a small budget"
 ---
 
 #### Define

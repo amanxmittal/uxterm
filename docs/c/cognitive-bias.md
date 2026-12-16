@@ -6,6 +6,9 @@ tags:
   - UX Laws & Psychology
   - Accessibility & Ethics
 description: "The inherent thinking errors that people make when processing information"
+situations:
+  - "Why do people make irrational decisions"
+  - "My own opinions affect the research"
 ---
 
 #### Define

@@ -5,35 +5,46 @@ title: Anchoring
 tags:
   - UX Laws & Psychology
   - Product Strategy
-description: "A cognitive bias describing the tendency of users to rely too heavily on the first piece of information offered"
+summary: "The first number you see pulls your judgment toward it"
+description: "Anchoring is a bias where the first number or fact you see pulls your judgment toward it. In design, the first price, amount or default you show sets what people call normal."
+situations:
+  - "What price to show first"
+  - "People pick the middle price"
+  - "Show a discount or crossed-out price"
+  - "Suggested donation amounts"
 ---
 
-#### Define
+### Where it comes from
 
-**A cognitive bias describing the tendency of users to rely too heavily on the first piece of information offered**
+Amos Tversky and Daniel Kahneman described anchoring in 1974, in a paper on the shortcuts people use when they are unsure. The effect has been tested many times since. In 2014, a project shared between many labs repeated several anchoring questions and found it again.
 
-Anchoring (or focalism) bias is the common human tendency to rely too heavily on the first piece of information available (the 'anchor') when making decisions. Once set, an anchor acts as a reference point against which all subsequent information is assessed.
+### Experts are pulled too
 
-The design implications of anchoring are huge as it significantly impacts user decisions.
+In a 1987 study, students and real estate agents visited the same house and judged its value. Each person was given one of several asking prices. Both groups followed the asking price, and the agents said it had not influenced them.
 
-For example:
-* Pricing - In sales, the initial price (or RRP) is the anchor, making the sales price look like a good bargain.
-* Item Order - If you display donation amounts on a charity website with higher figures first (the anchor) you're likely to get higher donations than by listing lower amounts first.
-* Defaults - If you set a price package on a website as the default it often becomes the anchor.
+### When it is weaker
 
-#### In Practice & Interviews
+Even a random number can pull a guess, but two things help.
 
-* **Example:** Displaying a '$99/mo Pro' tier next to a '$29/mo Plus' tier makes the $29 tier feel significantly more affordable than showing it alone.
-* **In an interview:** Discuss anchoring responsibly: show how default selections and pricing order shape choices, and contrast helpful defaults with manipulative dark patterns.
+* People already know the answer well, such as the price of milk they buy every week.
+* People stop and think of reasons the first number could be wrong.
 
-#### Related Terms
+### An example
+
+A pricing page lists its ₹2,999 plan before its ₹999 plan. After seeing the first price, ₹999 feels cheap. If the page opened with a ₹299 plan, the same ₹999 could feel expensive.
+
+### In an interview
+
+Say what anchoring is, then show that you know it can be misused. Explain how you would pick an honest first number, such as a typical amount, and how you would test whether a default helps people or only raises the total.
+
+### Related terms
 
 * [Cognitive Bias](/cognitive-bias)
 * [Persuasive Design](/persuasive-design)
 * [Dark Patterns](/dark-patterns)
 
-#### Resources
+### Resources
 
-* 📃 [Anchoring](https://en.wikipedia.org/wiki/Anchoring) - Wikipedia
-* 📃 [Anchoring](https://ui-patterns.com/patterns/Anchoring) - UI Patterns
-* 📃 [How Anchoring, Ordering, Framing, and Loss Aversion Affect Decision Making](https://www.uxmatters.com/mt/archives/2011/03/how-anchoring-ordering-framing-and-loss-aversion-affect-decision-making.php#sthash.nyZucSfA.dpuf) - UX Matters
+* [The Anchoring Principle](https://www.nngroup.com/articles/anchoring-principle/), Nielsen Norman Group
+* [Judgment under Uncertainty: Heuristics and Biases](https://doi.org/10.1126/science.185.4157.1124), Science, 1974
+* [Anchoring effect](https://en.wikipedia.org/wiki/Anchoring_effect), Wikipedia

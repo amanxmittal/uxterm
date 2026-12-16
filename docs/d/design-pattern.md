@@ -6,6 +6,9 @@ tags:
   - UI & Visual Design
   - Information Architecture
 description: "A reusable solution to a frequently recurring design problem"
+situations:
+  - "Has someone already solved this design problem"
+  - "Standard solution for a common problem"
 ---
 
 #### Define

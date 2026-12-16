@@ -6,6 +6,9 @@ tags:
   - Testing & Validation
   - UI & Visual Design
 description: "The rapid development and iteration of interactive prototypes, for testing purposes"
+situations:
+  - "Build a quick clickable version"
+  - "Test an idea before coding"
 ---
 
 #### Define

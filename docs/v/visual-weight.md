@@ -5,6 +5,11 @@ title: Visual Weight
 tags:
   - UI & Visual Design
 description: "The ability of a region or element in a composition to draw attention, often through contrast or color"
+situations:
+  - "Make it pop"
+  - "Make something stand out"
+  - "Draw attention to one thing"
+  - "What do people see first"
 ---
 
 #### Define

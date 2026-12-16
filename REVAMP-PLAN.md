@@ -25,10 +25,14 @@ Rules that keep it clear:
 | Part | State |
 |---|---|
 | Hick's Law page | Built |
+| Fitts's Law page | Built |
+| Anchoring page | Built |
+| Card Sorting page | Built |
+| Design Systems page | Built |
+| Homepage street, search and A to Z | Built |
+| Topics signpost, seven lanes and Practice | Built |
 | Header, footer, search dialog | Built, recolours per page |
-| Standard term page (99 terms) | Built, one colour per topic |
-| Homepage | Old design: a wall of 100 cards, with about 14 controls before the first one |
-| Topics, Practice | Old design |
+| Standard term page (95 terms) | Built, one colour per topic |
 | Text | Most long paragraphs are still word for word from UX Companion |
 | Live site | Still the March 2025 version |
 
@@ -44,32 +48,32 @@ Everything later depends on this.
 
 **Done when** all 100 pages use the new standard page and MarkPro is gone.
 
-## Phase 2: Four more worlds
+## Phase 2: Four more worlds (built, not yet tried with people)
 
 Each one uses a different kind of action, to prove the system isn't one trick repeated.
 
 | Term | Place | What you do | What it proves |
 |---|---|---|---|
-| Fitts's Law | Ring toss at a village fair | Hit near and far, big and small targets | Small, distant targets take longer |
-| Anchoring | Bargaining at a street market | Guess a fair price after hearing the seller's first price | The first number pulls your guess |
-| Card Sorting | A corner grocery shop | Put products on shelves your way | People group the same things differently |
-| Design Systems | A block-printing workshop | Change one carved block and watch the whole cloth change | One source updates everything |
+| Fitts's Law (built) | Ring toss at a village fair | Hit near and far, big and small targets | Small, distant targets take longer |
+| Anchoring (built) | Bargaining at a street market | Guess a fair price after hearing the seller's first price | The first number pulls your guess |
+| Card Sorting (built) | A corner grocery shop | Put products on shelves your way | People group the same things differently |
+| Design Systems (built) | A block-printing workshop | Change one carved block and watch the whole cloth change | One source updates everything |
 
 **Done when** five people who don't work in UX can each explain the term after using its page.
 
-## Phase 3: Homepage
+## Phase 3: Homepage (built, not yet timed with a first-time visitor)
 
-- [ ] Open on the street, with the finished worlds as shops you can enter. New shops open as worlds are added.
-- [ ] One main control: search. Let people describe a situation as well as type a name, for example "people pick the middle price". This needs a short list of everyday phrases for each term.
-- [ ] A simple A to Z below for people who know what they want.
-- [ ] Remove the filter pills, poster/index switch, "Surprise me" and card badges.
+- [x] Open on the street, with the finished worlds as shops you can enter. New shops open as worlds are added.
+- [x] One main control: search. Let people describe a situation as well as type a name, for example "people pick the middle price". This needs a short list of everyday phrases for each term.
+- [x] A simple A to Z below for people who know what they want.
+- [x] Remove the filter pills, poster/index switch, "Surprise me" and card badges.
 
 **Done when** a first-time visitor can find a named term in under 10 seconds on a phone.
 
-## Phase 4: Topics and Practice
+## Phase 4: Topics and Practice (built)
 
-- [ ] Topics: seven lanes off the same street. Each lists its terms with one-line answers and says where to start.
-- [ ] Practice: ask with situations ("Which idea explains this?") instead of reciting definitions. One button to start.
+- [x] Topics: seven lanes off the same street. Each lists its terms with one-line answers and says where to start.
+- [x] Practice: ask with situations ("Which idea explains this?") instead of reciting definitions. One button to start.
 
 ## Phase 5: Content
 

@@ -6,6 +6,9 @@ tags:
   - Product Strategy
   - UI & Visual Design
 description: "Different approaches used to deliver mobile apps"
+situations:
+  - "Should I build an app or a website"
+  - "iOS and Android or web"
 ---
 
 #### Define

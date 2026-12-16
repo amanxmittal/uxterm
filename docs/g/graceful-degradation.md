@@ -6,6 +6,9 @@ tags:
   - UI & Visual Design
   - Accessibility & Ethics
 description: "Building an application for modern browsers while ensuring it remains functional in older browsers"
+situations:
+  - "Support old browsers"
+  - "What happens when a feature is not supported"
 ---
 
 #### Define

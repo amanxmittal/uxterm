@@ -6,6 +6,10 @@ tags:
   - Information Architecture
   - UI & Visual Design
 description: "If an item has high searchability, users can easily locate information from an unknown location, either Internally or externally"
+situations:
+  - "Site search gives bad results"
+  - "Show up on Google"
+  - "Make content easy to search"
 ---
 
 #### Define

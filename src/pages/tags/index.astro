@@ -1,175 +1,173 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getTerms } from '../../lib/terms';
-import { DISCIPLINES, DISCIPLINE_ORDER } from '../../data/disciplines';
+import { DISCIPLINES } from '../../data/disciplines';
+import '../../styles/topics.scss';
+import '../../styles/street-world.scss';
 
-const counts = {};
-for (const term of await getTerms()) {
-  for (const tag of term.tags) {
-    counts[tag] = (counts[tag] || 0) + 1;
-  }
-}
+const terms = await getTerms();
+const lanes = Object.entries(DISCIPLINES).map(([name, { slug, question }]) => ({
+  name,
+  slug,
+  question,
+  count: terms.filter((term) => term.tags.includes(name)).length,
+}));
 ---
 
 <BaseLayout
-  title="Explore by UX Discipline"
-  description="Browse all 100 UX design, UI engineering, research, and accessibility terms organized into seven core disciplines."
+  title="UX Topics"
+  description={`All ${terms.length} UX terms in seven topics: psychology, research, information architecture, visual design, testing, product strategy and accessibility.`}
   canonicalPath="/tags"
   activeNav="topics"
+  world="street"
 >
-  <main class="tags-page">
-    <header class="tags-header">
-      <h1 class="tags-title">Explore by UX Discipline</h1>
-      <p class="tags-subtitle">
-        Seven core UX disciplines spanning 100 laws, research methods, and engineering patterns.
-      </p>
-    </header>
+  <main class="crossing">
+    <div class="crossing__intro">
+      <h1>Seven lanes. Which way?</h1>
+      <p>Every UX term lives in one of these topics, and some live in two or three. Follow the question you have.</p>
+    </div>
 
-    <section class="tags-grid" aria-label="UX Disciplines">
-      {DISCIPLINE_ORDER.map((label) => {
-        const meta = DISCIPLINES[label];
-        const count = counts[label] || 0;
-        return (
-          <article class="tag-card">
-            <a
-              href={`/tags/${meta.slug}`}
-              class="tag-card__banner"
-              style={`background-color: ${meta.posterBg}; color: ${meta.posterInk};`}
-            >
-              <span class="tag-card__count">{count} PLATES</span>
-              <h2 class="tag-card__title">{label}</h2>
-            </a>
-            <div class="tag-card__body">
-              <p class="tag-card__desc">{meta.description}</p>
-              <div class="tag-card__footer">
-                <a href={`/tags/${meta.slug}`} class="tag-card__link">
-                  View posters →
-                </a>
-                <a
-                  href={`/practice?topic=${encodeURIComponent(label)}`}
-                  class="tag-card__study"
-                >
-                  Study deck
-                </a>
-              </div>
-            </div>
-          </article>
-        );
-      })}
-    </section>
+    <ul class="signpost">
+      {lanes.map(({ name, slug, question, count }) => (
+        <li>
+          <a href={`/tags/${slug}`} data-paint={slug}>
+            <span class="board">
+              <strong>{question}</strong>
+              <span>{name}, {count} terms</span>
+            </span>
+          </a>
+        </li>
+      ))}
+    </ul>
   </main>
 </BaseLayout>
 
 <style lang="scss">
-  .tags-page {
-    max-width: 1200px;
+  .crossing {
+    max-width: 1320px;
     margin: 0 auto;
-    padding: 36px clamp(16px, 3vw, 32px) 80px;
-  }
-
-  .tags-header {
-    max-width: 68ch;
-    margin-bottom: 28px;
-  }
-
-  .tags-title {
-    margin: 0 0 8px;
-    font-family: var(--font-display);
-    font-size: clamp(2rem, 4vw, 2.85rem);
-    line-height: 1.1;
-    letter-spacing: -0.025em;
-    color: var(--ink-primary);
-  }
-
-  .tags-subtitle {
-    margin: 0;
-    font-size: 16.5px;
-    color: var(--ink-secondary);
-  }
-
-  .tags-grid {
+    padding: clamp(16px, 2.4vw, 32px) clamp(16px, 3vw, 32px) 0;
     display: grid;
-    grid-template-columns: 1fr;
-    gap: 20px;
+    gap: 32px 64px;
+    font-size: 18px;
+    line-height: 1.45;
 
-    @media (min-width: 640px) {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    @media (min-width: 980px) {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
+    @media (min-width: 960px) {
+      grid-template-columns: 1fr 1.9fr;
     }
   }
 
-  .tag-card {
-    display: flex;
-    flex-direction: column;
-    border-radius: var(--radius-poster);
-    border: 1px solid var(--border-hairline);
-    background-color: var(--surface-elevated);
-    overflow: hidden;
+  .crossing__intro {
+    h1 {
+      margin: 0;
+      font-size: clamp(42px, 5.2vw, 76px);
+      line-height: 0.98;
+      font-weight: 800;
+      font-stretch: 88%;
+      letter-spacing: -0.025em;
+      text-wrap: balance;
+    }
+
+    p {
+      max-width: 34ch;
+      margin: 18px 0 0;
+      font-size: clamp(19px, 1.7vw, 22px);
+      line-height: 1.35;
+      font-weight: 500;
+    }
   }
 
-  .tag-card__banner {
-    padding: 22px;
-    text-decoration: none;
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-  }
-
-  .tag-card__count {
-    font-family: var(--font-sans);
-    font-size: 11px;
-    letter-spacing: 0.05em;
-    opacity: 0.8;
-  }
-
-  .tag-card__title {
+  // Boards nailed to one pole, pointing left and right in turn.
+  .signpost {
+    --tip: clamp(26px, 4vw, 52px);
+    --nudge: clamp(0px, 4vw, 56px);
+    position: relative;
     margin: 0;
-    font-family: var(--font-display);
-    font-size: 21px;
-    line-height: 1.2;
-    color: inherit;
+    padding: 18px 0 40px;
+    list-style: none;
+    display: grid;
+    gap: 9px;
+
+    &::before {
+      content: '';
+      position: absolute;
+      inset: 0 auto 0 50%;
+      width: 26px;
+      margin-left: -13px;
+      border-radius: 13px 13px 0 0;
+      background-color: #a3561f;
+    }
+
+    li {
+      position: relative;
+      padding-left: var(--nudge);
+
+      &:nth-child(even) {
+        padding: 0 var(--nudge) 0 0;
+      }
+    }
+
+    a {
+      --shape: polygon(0 0, calc(100% - var(--tip)) 0, 100% 50%, calc(100% - var(--tip)) 100%, 0 100%);
+      display: block;
+      padding: 4px;
+      background-color: #0b3434;
+      clip-path: var(--shape);
+      color: var(--paint-ink);
+      text-decoration: none;
+      transition: transform 0.35s cubic-bezier(0.2, 0.9, 0.2, 1);
+
+      &:hover {
+        transform: rotate(-1.2deg) translateX(8px);
+
+        strong {
+          font-stretch: 104%;
+        }
+      }
+
+      &:focus-visible {
+        outline: none;
+
+        .board {
+          background-color: var(--paint-ink);
+          color: var(--paint);
+        }
+      }
+    }
+
+    li:nth-child(even) a {
+      --shape: polygon(var(--tip) 0, 100% 0, 100% 100%, var(--tip) 100%, 0 50%);
+
+      &:hover {
+        transform: rotate(1.2deg) translateX(-8px);
+      }
+
+      .board {
+        padding-right: 24px;
+        padding-left: calc(var(--tip) + 16px);
+      }
+    }
+
+    strong {
+      font-size: clamp(23px, 2.8vw, 35px);
+      line-height: 1.05;
+      font-weight: 800;
+      font-stretch: 88%;
+      letter-spacing: -0.015em;
+      transition: font-stretch 0.45s cubic-bezier(0.2, 0.9, 0.2, 1);
+    }
   }
 
-  .tag-card__body {
-    padding: 18px 22px 20px;
+  .board {
+    padding: 9px calc(var(--tip) + 16px) 8px 24px;
+    clip-path: var(--shape);
+    background-color: var(--paint);
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
-    flex: 1;
-    gap: 18px;
-  }
 
-  .tag-card__desc {
-    margin: 0;
-    font-size: 14.5px;
-    line-height: 1.55;
-    color: var(--ink-secondary);
-  }
-
-  .tag-card__footer {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding-top: 12px;
-    border-top: 1px solid var(--border-hairline);
-    font-size: 13.5px;
-    font-weight: 600;
-  }
-
-  .tag-card__link {
-    color: var(--accent-text);
-    text-decoration: none;
-  }
-
-  .tag-card__study {
-    color: var(--ink-muted);
-    text-decoration: none;
-
-    &:hover {
-      color: var(--ink-primary);
+    > span {
+      line-height: 1.3;
+      font-weight: 600;
     }
   }
 </style>

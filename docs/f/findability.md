@@ -6,6 +6,10 @@ tags:
   - Information Architecture
   - User Research
 description: "How easy it is to find information in an expected location"
+situations:
+  - "People can't find things"
+  - "Users get lost on the site"
+  - "Nobody finds the page"
 ---
 
 #### Define

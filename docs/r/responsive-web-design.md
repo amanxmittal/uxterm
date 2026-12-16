@@ -5,6 +5,9 @@ title: Responsive Web Design (RWD)
 tags:
   - UI & Visual Design
 description: "Techniques and technologies for optimizing user experience on a wide range of devices"
+situations:
+  - "Make a website fit every screen size"
+  - "The site looks broken on mobile"
 ---
 
 #### Define

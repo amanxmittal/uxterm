@@ -6,6 +6,9 @@ tags:
   - Product Strategy
   - Testing & Validation
 description: "In a bid to improve quality and functionality, this approach involves a cyclic process of prototyping, testing and refining a product"
+situations:
+  - "Improve a design step by step"
+  - "The first version is never right"
 ---
 
 #### Define

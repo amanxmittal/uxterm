@@ -1,0 +1,116 @@
+---
+import { render } from 'astro:content';
+import '@fontsource/modak/latin-400.css';
+import displayFont from '@fontsource/modak/files/modak-latin-400-normal.woff2?url';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import TermPager from '../components/TermPager.astro';
+import Shop from '../components/SortingShop/Shop.jsx';
+import AgreementGrid from '../components/SortingShop/AgreementGrid.jsx';
+import Grocery from '../components/SortingShop/Grocery.jsx';
+import { DISCIPLINES } from '../data/disciplines';
+import { buildTermJsonLd, getTermPages } from '../lib/terms';
+import '../components/SortingShop/shop.scss';
+
+const pages = await getTermPages();
+const { entry, prevTerm, nextTerm } = pages.find((page) => page.slug === '/card-sorting')!;
+const { Content } = await render(entry);
+const { title, slug, tags, description } = entry.data;
+const topic = tags[0];
+const reasons = ['It’s a fruit', 'It’s for dessert', 'It’s in season', 'It goes in the fridge'];
+const menus = [
+  { caption: 'Before: the bank’s departments', links: ['Retail banking', 'Asset products', 'Channel services'] },
+  { caption: 'After: the customers’ groups', links: ['Cards', 'Loans', 'Send money'] },
+];
+---
+
+<BaseLayout title={title} description={description} canonicalPath={slug} world="grocer">
+  <Fragment slot="head">
+    <link rel="preload" href={displayFont} as="font" type="font/woff2" crossorigin />
+    <script is:inline type="application/ld+json" set:html={JSON.stringify(buildTermJsonLd(entry))} />
+  </Fragment>
+
+  <main class="place grocer">
+    <section class="hero">
+      <div class="wrap">
+        <nav class="crumb" aria-label="Breadcrumb">
+          <a href="/">Glossary</a>
+          <span aria-hidden="true">/</span>
+          <a href={`/tags/${DISCIPLINES[topic].slug}`}>{topic}</a>
+        </nav>
+        <h1>Card Sorting</h1>
+        <p class="hero__lede">Ask people to group things their own way, and learn where they expect to find them.</p>
+        <Shop client:load />
+      </div>
+    </section>
+
+    <section class="why" id="why">
+      <div class="wrap">
+        <div class="copy">
+          <h2>Why people sort differently</h2>
+          <p>
+            One mango, four good reasons, four different shelves. People group things by what they plan to
+            do, what they already know and what they’re used to.
+          </p>
+          <p>
+            You know your product too well to guess their reasons. A card sort lets you see them.
+          </p>
+        </div>
+        <div class="reasons">
+          <Grocery name="mango" />
+          <ul>
+            {reasons.map((reason) => <li>{reason}</li>)}
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="use" id="use">
+      <div class="wrap">
+        <div class="copy">
+          <h2>Use it in your designs</h2>
+          <p><strong>Do</strong> run one before you design a menu. Write one thing per card, in words people really use.</p>
+          <p>
+            <strong>Don’t</strong> repeat a word across cards. People will pile up “card limit”, “card
+            block” and “card fees” just because they match.
+          </p>
+          <p>
+            <strong>Watch out:</strong> a card sort shows how people group things, not whether they can find
+            them. Check the finished menu with a tree test.
+          </p>
+        </div>
+        <div class="compare">
+          {
+            menus.map(({ caption, links }) => (
+              <figure>
+                <figcaption>{caption}</figcaption>
+                <ul class="menu" aria-label={`Menu: ${links.join(', ')}`}>
+                  {links.map((link) => <li>{link}</li>)}
+                </ul>
+              </figure>
+            ))
+          }
+        </div>
+      </div>
+    </section>
+
+    <section class="test" id="test">
+      <div class="wrap">
+        <AgreementGrid client:visible>
+          <h2>Curious? See who agrees</h2>
+          <p>Researchers turn everyone’s piles into a grid, to see which things most people keep together.</p>
+        </AgreementGrid>
+      </div>
+    </section>
+
+    <section class="more" id="more">
+      <div class="wrap">
+        <h2>Go deeper</h2>
+        <div class="more__body"><Content /></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="place-pager">
+    <TermPager prevTerm={prevTerm} nextTerm={nextTerm} topic={topic} />
+  </div>
+</BaseLayout>

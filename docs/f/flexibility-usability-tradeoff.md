@@ -6,6 +6,9 @@ tags:
   - UX Laws & Psychology
   - UI & Visual Design
 description: "As flexibility is increased, usability decreases"
+situations:
+  - "Adding features makes it harder to use"
+  - "One tool that does everything"
 ---
 
 #### Define

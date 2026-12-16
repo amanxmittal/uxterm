@@ -6,6 +6,10 @@ tags:
   - UI & Visual Design
   - UX Laws & Psychology
 description: "The properties of an object which allow its function"
+situations:
+  - "People don't know they can click it"
+  - "It doesn't look like a button"
+  - "Users can't tell what is tappable"
 ---
 
 #### Define

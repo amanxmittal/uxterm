@@ -1,0 +1,26 @@
+---
+// A guess starts at the first price, hops toward the usual price and stops too soon.
+interface Props {
+  low?: boolean;
+}
+const { low = false } = Astro.props;
+const flip = low ? 'translate(400 0) scale(-1 1)' : undefined;
+---
+
+<svg viewBox="0 0 400 190" aria-hidden="true" focusable="false">
+  <path d="M10 140h380" stroke="currentColor" stroke-width="5" stroke-linecap="round"></path>
+  <path d="M200 112v56" stroke="currentColor" stroke-width="5" stroke-linecap="round"></path>
+  <g transform={flip}>
+    <path
+      d="M368 122q-28-70-58-2q-18-48-38-2"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="7"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      stroke-dasharray="1 15"
+    ></path>
+    <rect x="356" y="127" width="26" height="26" rx="4" fill="var(--ask)"></rect>
+    <circle cx="272" cy="140" r="16" fill="var(--you)"></circle>
+  </g>
+</svg>

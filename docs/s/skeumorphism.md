@@ -5,6 +5,9 @@ title: Skeumorphism
 tags:
   - UI & Visual Design
 description: "The use of elements from an older design in a place where they are no longer necessary"
+situations:
+  - "Make an icon look like a real object"
+  - "Digital things that copy physical ones"
 ---
 
 #### Define

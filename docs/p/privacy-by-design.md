@@ -6,6 +6,10 @@ tags:
   - Accessibility & Ethics
   - Product Strategy
 description: "This encourages developers, designers and system engineers to consider the privacy of personal data throughout the design process"
+situations:
+  - "Collect less personal data"
+  - "Ask for permission and consent"
+  - "Keep user data safe"
 ---
 
 #### Define

@@ -6,6 +6,10 @@ tags:
   - UX Laws & Psychology
   - Information Architecture
 description: "The observation that the average human can hold around seven objects in working memory"
+situations:
+  - "How many items can people remember"
+  - "Seven items in a menu"
+  - "Short-term memory limit"
 ---
 
 #### Define

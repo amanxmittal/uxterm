@@ -6,6 +6,9 @@ tags:
   - UX Laws & Psychology
   - UI & Visual Design
 description: "Making the required contribution, at the appropriate time, as part of a normal exchange of information"
+situations:
+  - "Say only what is needed"
+  - "Make a conversation or chatbot feel natural"
 ---
 
 #### Define

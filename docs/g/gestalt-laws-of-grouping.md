@@ -6,6 +6,10 @@ tags:
   - UX Laws & Psychology
   - UI & Visual Design
 description: "A set of principles which describe how humans perceive patterns in objects"
+situations:
+  - "Make things look related"
+  - "Which items belong together visually"
+  - "Use spacing to group things"
 ---
 
 #### Define

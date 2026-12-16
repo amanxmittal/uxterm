@@ -6,6 +6,9 @@ tags:
   - UI & Visual Design
   - Information Architecture
 description: "A collection of user interface (UI) design patterns"
+situations:
+  - "Collect our reusable interface parts"
+  - "Where to keep shared UI patterns"
 ---
 
 #### Define

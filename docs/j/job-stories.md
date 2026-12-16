@@ -6,6 +6,9 @@ tags:
   - User Research
   - Product Strategy
 description: "Defining design problems based on user motivation and situation can facilitate team discussion about finding the best solution"
+situations:
+  - "Why do people use this product"
+  - "Describe the situation and motivation behind a need"
 ---
 
 #### Define

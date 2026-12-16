@@ -6,6 +6,9 @@ tags:
   - User Research
   - Testing & Validation
 description: "A method of gathering verbal data during usability testing"
+situations:
+  - "Ask people to say what they are thinking"
+  - "What is the user thinking during a test"
 ---
 
 #### Define

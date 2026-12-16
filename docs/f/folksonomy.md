@@ -5,6 +5,9 @@ title: Folksonomy
 tags:
   - Information Architecture
 description: "A system of user-defined content classification, where content Is tagged' with phrases they feel reflect the subject"
+situations:
+  - "Let users add their own tags"
+  - "Hashtags"
 ---
 
 #### Define

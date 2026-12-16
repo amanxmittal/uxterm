@@ -6,6 +6,9 @@ tags:
   - User Research
   - Testing & Validation
 description: "Technology which calculates and records what users are looking at, for the evaluation of user interfaces"
+situations:
+  - "Where do people look on the page"
+  - "Do users notice the banner"
 ---
 
 #### Define

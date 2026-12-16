@@ -6,6 +6,11 @@ tags:
   - UX Laws & Psychology
   - UI & Visual Design
 description: "Recognising familiar things is easier than recalling them from memory"
+situations:
+  - "People forget their password"
+  - "People forget how to use it"
+  - "Users have to remember things from another screen"
+  - "Show recent searches"
 ---
 
 #### Define

@@ -6,6 +6,11 @@ tags:
   - Accessibility & Ethics
   - UX Laws & Psychology
 description: "Interfaces designed to trick users into taking actions they may not choose otherwise"
+situations:
+  - "The site tricked me"
+  - "Hard to cancel a subscription"
+  - "Hidden fees at checkout"
+  - "Is this design manipulative"
 ---
 
 #### Define

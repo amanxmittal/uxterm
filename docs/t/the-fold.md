@@ -6,6 +6,9 @@ tags:
   - UI & Visual Design
   - Testing & Validation
 description: "A theoretical horizontal line, below which the content of a web page is not visible without scrolling"
+situations:
+  - "Do people scroll"
+  - "What to put at the top of the page"
 ---
 
 #### Define

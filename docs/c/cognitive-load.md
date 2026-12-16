@@ -6,6 +6,10 @@ tags:
   - UX Laws & Psychology
   - UI & Visual Design
 description: "The burden on a person's short-term memory during complex tasks"
+situations:
+  - "The screen is overwhelming"
+  - "Users feel confused or tired"
+  - "Too much to think about at once"
 ---
 
 #### Define

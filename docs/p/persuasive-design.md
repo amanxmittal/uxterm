@@ -6,6 +6,9 @@ tags:
   - UX Laws & Psychology
   - Accessibility & Ethics
 description: "Designing interactions to influence the behaviour and decisions of users"
+situations:
+  - "Influence what people do"
+  - "Encourage people to buy or donate"
 ---
 
 #### Define

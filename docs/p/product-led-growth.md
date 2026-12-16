@@ -7,6 +7,10 @@ description: A business and UX strategy where the product itself—through self-
 tags:
   - Product Strategy
   - User Research
+situations:
+  - "Free trial or freemium"
+  - "Let the product sell itself"
+  - "Turn free users into paying customers"
 ---
 
 #### Define

@@ -6,6 +6,9 @@ tags:
   - UI & Visual Design
   - Accessibility & Ethics
 description: "A design and development technique which delivers essential features regardless of browser capability, and advanced features where supported"
+situations:
+  - "Make it work without JavaScript"
+  - "Start with a basic version that works everywhere"
 ---
 
 #### Define

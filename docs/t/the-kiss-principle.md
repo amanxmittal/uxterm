@@ -6,6 +6,10 @@ tags:
   - UI & Visual Design
   - UX Laws & Psychology
 description: "This principle states that simplicity should be a core aspect of any design, with complexity kept to a minimum"
+situations:
+  - "Simplify a complicated screen"
+  - "Keep it simple"
+  - "The design is too complicated"
 ---
 
 #### Define

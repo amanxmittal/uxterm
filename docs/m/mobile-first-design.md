@@ -6,6 +6,9 @@ tags:
   - UI & Visual Design
   - Product Strategy
 description: "The practice of designing for the smallest expected screen size, then enhancing on larger screen sizes"
+situations:
+  - "Design for phones first"
+  - "Most visitors use a small screen"
 ---
 
 #### Define

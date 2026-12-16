@@ -6,6 +6,10 @@ tags:
   - UX Laws & Psychology
   - UI & Visual Design
 description: "Refers to the ease with which the use of a product can be picked up and understood by users."
+situations:
+  - "New users struggle at first"
+  - "How quickly can someone learn the app"
+  - "Onboarding beginners"
 ---
 
 #### Define

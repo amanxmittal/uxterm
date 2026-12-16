@@ -1,16 +1,38 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import PracticeDeck from '../components/PracticeDeck/index.jsx';
+import ParrotCards from '../components/ParrotCards/ParrotCards.jsx';
+import { PRACTICE_CARDS } from '../data/practiceCards';
+import { DISCIPLINES } from '../data/disciplines';
 import { getTerms } from '../lib/terms';
+import '../components/ParrotCards/parrot.scss';
 
 const terms = await getTerms();
+const find = (slug: string) => {
+  const term = terms.find((t) => t.slug === `/${slug}`);
+  if (!term) throw new Error(`Practice card names an unknown term: ${slug}`);
+  return term;
+};
+
+const cards = PRACTICE_CARDS.map((card) => ({
+  ...card,
+  topics: find(card.answer).tags.map((tag) => DISCIPLINES[tag].slug),
+}));
+const names = Object.fromEntries(
+  PRACTICE_CARDS.flatMap(({ answer, wrong }) => [answer, ...wrong]).map((slug) => [slug, find(slug).title])
+);
+const topics = Object.entries(DISCIPLINES).map(([name, { slug }]) => ({ name, slug }));
 ---
 
 <BaseLayout
-  title="UX Practice: Flashcards & Quiz"
-  description="Test your UX design terminology, interview readiness, and engineering fundamentals with interactive flashcards and multiple-choice prompts."
+  title="UX Quiz: Which Idea Explains This?"
+  description={`Practise UX terms with ${cards.length} everyday situations. Read what happened, pick the idea that explains it, and learn why. Good practice for UX interviews.`}
   canonicalPath="/practice"
   activeNav="practice"
+  world="parrot"
 >
-  <PracticeDeck terms={terms} client:load />
+  <main class="practice">
+    <ParrotCards cards={cards} names={names} topics={topics} client:load>
+      <h1>Which idea explains this?</h1>
+    </ParrotCards>
+  </main>
 </BaseLayout>

@@ -6,6 +6,10 @@ tags:
   - User Research
   - Information Architecture
 description: "An outline of the overall scenario and subsequent steps a user will take while Interacting with a product or service"
+situations:
+  - "People abandon the checkout or cart"
+  - "Map every step a customer takes"
+  - "Where do people drop off"
 ---
 
 #### Define

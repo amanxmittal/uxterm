@@ -6,6 +6,9 @@ tags:
   - User Research
   - Accessibility & Ethics
 description: "Including the widest range of stakeholders throughout the design process"
+situations:
+  - "Design together with users"
+  - "Invite customers into the design process"
 ---
 
 #### Define

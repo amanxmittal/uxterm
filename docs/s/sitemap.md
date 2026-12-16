@@ -5,6 +5,9 @@ title: Sitemap
 tags:
   - Information Architecture
 description: "A hierarchical diagram which defines the number, nature, and structure of pages (or views) In a website or application"
+situations:
+  - "List all the pages of a website"
+  - "Plan the pages before designing"
 ---
 
 #### Define

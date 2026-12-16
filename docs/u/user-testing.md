@@ -6,6 +6,11 @@ tags:
   - Testing & Validation
   - User Research
 description: "Evaluating the usability of a product by observing user behaviour"
+situations:
+  - "How many users do I need for a test"
+  - "Watch people use my design"
+  - "How many people should I test with"
+  - "Find out why users fail"
 ---
 
 #### Define

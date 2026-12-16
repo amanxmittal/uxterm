@@ -1,23 +1,24 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import PosterGallery from '../components/PosterGallery/index.jsx';
-import { getTerms } from '../lib/terms';
+import Street from '../components/Street/Street.astro';
+import HomeSearch from '../components/TermSearch/HomeSearch.jsx';
+import { SITE_URL, getTerms } from '../lib/terms';
+import '../components/Street/street.scss';
 
 const terms = await getTerms();
+const letters = [...new Set(terms.map((term) => term.letter))].sort();
 
-const siteUrl = 'https://uxterm.amanmittal.me';
-const tagline =
-  '100 UX laws, research patterns, and front-end engineering realities crafted for product designers, builders, and interviews.';
+const description = `${terms.length} UX terms explained in plain words, with examples and interview answers. Describe your problem to find the right one, or learn by playing.`;
 
 const structuredData = {
   '@context': 'https://schema.org',
   '@graph': [
     {
       '@type': 'WebSite',
-      '@id': `${siteUrl}/#website`,
+      '@id': `${SITE_URL}/#website`,
       name: 'UX Terms',
-      url: `${siteUrl}/`,
-      description: tagline,
+      url: `${SITE_URL}/`,
+      description,
       inLanguage: 'en',
       author: {
         '@type': 'Person',
@@ -27,17 +28,17 @@ const structuredData = {
     },
     {
       '@type': 'DefinedTermSet',
-      '@id': `${siteUrl}/#glossary`,
-      name: 'The Ultimate UX Design Glossary',
-      description: tagline,
-      url: `${siteUrl}/`,
+      '@id': `${SITE_URL}/#glossary`,
+      name: 'UX Terms',
+      description,
+      url: `${SITE_URL}/`,
       inLanguage: 'en',
       hasDefinedTerm: terms.map((term) => ({
         '@type': 'DefinedTerm',
         name: term.title,
         description: term.summary,
-        url: `${siteUrl}${term.slug}`,
-        inDefinedTermSet: `${siteUrl}/#glossary`,
+        url: `${SITE_URL}${term.slug}`,
+        inDefinedTermSet: `${SITE_URL}/#glossary`,
       })),
     },
   ],
@@ -45,99 +46,54 @@ const structuredData = {
 ---
 
 <BaseLayout
-  title="The Ultimate UX Design Glossary"
-  description={tagline}
+  title={`UX Glossary: ${terms.length} Terms in Plain Words`}
+  description={description}
   canonicalPath="/"
+  world="street"
 >
   <script
     slot="head"
+    is:inline
     type="application/ld+json"
     set:html={JSON.stringify(structuredData)}
   />
 
-  <main class="home-page">
-    <header class="home-hero">
-      <div class="home-hero__text">
-        <h1 class="home-hero__title">The Ultimate UX Design Glossary</h1>
-        <p class="home-hero__lead">
-          100 UX laws, research patterns, and front-end engineering realities crafted for designers and builders.
-        </p>
+  <main class="home">
+    <section class="home__top">
+      <div class="home__intro">
+        <div>
+          <h1>The UX glossary you can play with</h1>
+          <p class="home__lede">{terms.length} terms in plain words. Search for one, or walk into a shop.</p>
+        </div>
+        <HomeSearch client:load />
       </div>
-    </header>
+      <h2 class="sr-only">Learn by playing</h2>
+      <Street />
+    </section>
 
-    <PosterGallery terms={terms} client:load />
+    <section class="index" aria-labelledby="index-title">
+      <h2 id="index-title">All {terms.length} terms</h2>
+      <div class="index__groups">
+        {letters.map((letter) => (
+          <div class="index__group">
+            <h3>{letter}</h3>
+            <ul>
+              {terms.filter((term) => term.letter === letter).map((term) => (
+                <li><a href={term.slug}>{term.title}</a></li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+    </section>
 
-    <section class="author-colophon" aria-label="About the Author">
-      <h2 class="author-colophon__heading">About this guide</h2>
-      <p class="author-colophon__copy">
-        Built by{' '}
-        <a href="https://amanmittal.me" target="_blank" rel="noopener noreferrer">
-          Aman Mittal
-        </a>
-        , a User Experience Designer with a Computer Science foundation working on national-scale digital public infrastructure including DigiLocker, API-Setu, and National Academic Depository at Digital India Corporation. Every entry bridges design intuition with how interfaces behave in real code and high-stakes interviews.
-      </p>
-      <p class="author-colophon__copy">
-        Many definitions are adapted from UX Companion, a UX glossary app by Cyber-Duck.
+    <section class="about">
+      <h2>Who makes this</h2>
+      <p>
+        <a href="https://amanmittal.me" target="_blank" rel="noopener noreferrer">Aman Mittal</a>, a UX designer with
+        a computer science background who works on public digital services in India, including DigiLocker. Many of the
+        definitions are adapted from UX Companion, a glossary app by Cyber-Duck.
       </p>
     </section>
   </main>
 </BaseLayout>
-
-<style lang="scss">
-  .home-page {
-    max-width: 1320px;
-    margin: 0 auto;
-    padding: 32px clamp(16px, 3vw, 32px) 72px;
-  }
-
-  .home-hero {
-    margin-bottom: 22px;
-  }
-
-  .home-hero__text {
-    max-width: 68ch;
-  }
-
-  .home-hero__title {
-    margin: 0 0 8px;
-    font-family: var(--font-display);
-    font-size: clamp(2rem, 4vw, 3.1rem);
-    line-height: 1.08;
-    letter-spacing: -0.03em;
-    font-weight: 700;
-    color: var(--ink-primary);
-  }
-
-  .home-hero__lead {
-    margin: 0;
-    font-size: 16.5px;
-    line-height: 1.55;
-    color: var(--ink-secondary);
-  }
-
-  .author-colophon {
-    margin-top: 56px;
-    padding-top: 28px;
-    border-top: 1px solid var(--border-hairline);
-    max-width: 70ch;
-  }
-
-  .author-colophon__heading {
-    margin: 0 0 10px;
-    font-family: var(--font-display);
-    font-size: 19px;
-    font-weight: 700;
-    color: var(--ink-primary);
-  }
-
-  .author-colophon__copy {
-    margin: 0;
-    font-size: 15px;
-    line-height: 1.65;
-    color: var(--ink-secondary);
-
-    a {
-      font-weight: 600;
-    }
-  }
-</style>

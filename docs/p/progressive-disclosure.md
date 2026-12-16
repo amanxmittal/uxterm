@@ -6,6 +6,11 @@ tags:
   - UI & Visual Design
   - UX Laws & Psychology
 description: "A method for reducing complexity by showing only necessary or requested Information"
+situations:
+  - "Accordion or show more link"
+  - "Hide advanced settings"
+  - "Show details only when needed"
+  - "The form is too long"
 ---
 
 #### Define

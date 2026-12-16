@@ -6,6 +6,9 @@ tags:
   - Product Strategy
   - User Research
 description: "In an Agile environment, this tool is used to describe a feature from the end user's perspective, in simple language"
+situations:
+  - "Write requirements for developers"
+  - "As a user I want to"
 ---
 
 #### Define

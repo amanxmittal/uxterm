@@ -5,6 +5,10 @@ title: Minimum Viable Product (MVP)
 tags:
   - Product Strategy
 description: "The most basic version of a product that early adopters will use or buy"
+situations:
+  - "What is the smallest thing we can launch"
+  - "Test a business idea cheaply"
+  - "What to build first"
 ---
 
 #### Define

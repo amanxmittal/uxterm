@@ -6,6 +6,9 @@ tags:
   - UI & Visual Design
   - Accessibility & Ethics
 description: "A common response to a repeated issue, which can be ineffective"
+situations:
+  - "A common solution that makes things worse"
+  - "We keep repeating the same bad fix"
 ---
 
 #### Define

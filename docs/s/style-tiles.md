@@ -5,6 +5,9 @@ title: Style Tiles
 tags:
   - UI & Visual Design
 description: "A sample of fonts, colors and interface elements, deliberately separate from page layout, used to explore graphic design options"
+situations:
+  - "Agree on the look before designing pages"
+  - "Show a client different visual styles"
 ---
 
 #### Define

@@ -6,6 +6,10 @@ tags:
   - UX Laws & Psychology
   - Information Architecture
 description: "Combining units of information into fewer units, to aid browsing and learning"
+situations:
+  - "Too much text on the page"
+  - "Make long numbers easier to read"
+  - "Break content into smaller pieces"
 ---
 
 #### Define

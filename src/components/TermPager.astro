@@ -1,4 +1,6 @@
 ---
+import { DISCIPLINES } from '../data/disciplines';
+
 interface Props {
   prevTerm: { title: string; slug: string };
   nextTerm: { title: string; slug: string };
@@ -6,6 +8,7 @@ interface Props {
 }
 
 const { prevTerm, nextTerm, topic } = Astro.props;
+const topicSlug = DISCIPLINES[topic].slug;
 ---
 
 <nav class="specimen-pager" aria-label="Concept Navigation">
@@ -15,8 +18,8 @@ const { prevTerm, nextTerm, topic } = Astro.props;
   </a>
 
   <div class="pager-center">
-    <a href={`/practice?topic=${encodeURIComponent(topic)}`} class="pager-practice">
-      Practice this topic
+    <a href={`/practice?topic=${topicSlug}`} class="pager-practice">
+      Practise this topic
     </a>
   </div>
 

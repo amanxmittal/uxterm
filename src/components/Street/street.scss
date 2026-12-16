@@ -1,0 +1,564 @@
+// The homepage: a bazaar street. At night the sky goes dark and the shops stay lit.
+@use '../../styles/street-world.scss';
+
+// Each file holds only the letters on that shop's sign.
+$signs: canteen, fair, market, grocer, workshop;
+@each $sign in $signs {
+  @font-face {
+    font-family: 'Sign #{$sign}';
+    src: url('/fonts/signs/#{$sign}.woff2') format('woff2');
+    font-display: swap;
+  }
+
+  .shop--#{$sign} {
+    --sign-font: 'Sign #{$sign}', var(--font-site);
+  }
+}
+
+.home {
+  background-color: var(--surface-canvas);
+  color: var(--ink-primary);
+  font-family: var(--font-site);
+  font-size: 18px;
+  line-height: 1.45;
+
+  ::selection {
+    background-color: var(--ink-primary);
+    color: var(--surface-canvas);
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--ink-primary);
+    outline-offset: 3px;
+  }
+
+  h1,
+  h2,
+  h3,
+  p,
+  ul {
+    margin: 0;
+    padding: 0;
+  }
+
+  ul {
+    list-style: none;
+  }
+
+  a {
+    color: inherit;
+  }
+
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
+
+.home__intro {
+  position: relative;
+  z-index: 2;
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: clamp(16px, 2.4vw, 32px) clamp(16px, 3vw, 32px) 28px;
+  display: grid;
+  gap: 28px 64px;
+  align-items: end;
+
+  @media (min-width: 900px) {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  h1 {
+    font-size: clamp(42px, 5.2vw, 76px);
+    line-height: 0.98;
+    font-weight: 800;
+    font-stretch: 88%;
+    letter-spacing: -0.025em;
+    text-wrap: balance;
+  }
+}
+
+.home__lede {
+  margin-top: 16px !important;
+  font-size: clamp(19px, 1.7vw, 22px);
+  line-height: 1.35;
+  font-weight: 500;
+}
+
+// Search
+.home-search {
+  label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: clamp(22px, 2vw, 26px);
+    line-height: 1.2;
+    font-weight: 700;
+  }
+
+  input {
+    width: 100%;
+    height: 68px;
+    padding: 0 24px;
+    border: 3px solid var(--ink-primary);
+    border-radius: 18px;
+    background-color: var(--surface-elevated);
+    color: inherit;
+    caret-color: currentcolor;
+    font: 600 clamp(20px, 2vw, 24px) / 1 var(--font-site);
+
+    &::placeholder {
+      color: var(--ink-muted);
+      font-weight: 500;
+      opacity: 1;
+    }
+  }
+}
+
+.home-search__box {
+  position: relative;
+}
+
+.home-search__results {
+  position: absolute;
+  z-index: 5;
+  inset: calc(100% + 8px) 0 auto;
+  max-height: min(440px, 60vh);
+  overflow-y: auto;
+  border: 3px solid var(--ink-primary);
+  border-radius: 18px;
+  background-color: var(--surface-elevated);
+
+  .term-results {
+    padding-top: 12px;
+  }
+}
+
+.home-search__examples {
+  margin-top: 6px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 20px;
+
+  button {
+    min-height: 44px;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: inherit;
+    font: inherit;
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 5px;
+    cursor: pointer;
+
+    &:hover {
+      text-decoration-thickness: 4px;
+    }
+  }
+}
+
+// The street
+.street {
+  // The pavement runs the full width of the page behind the steps.
+  --step: 150px;
+  --beam: #0b3434; // poles and roof edges drawn against the sky
+  padding: 0 max(0px, (100vw - 1480px) / 2) !important;
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(244px, 1fr);
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+  scrollbar-width: none;
+  // Keeps awnings and price tags below the open search results.
+  isolation: isolate;
+  background: linear-gradient(#0b3434 0 0) bottom / 100% var(--step) no-repeat;
+
+  // A mouse needs something to drag when the street is wider than the window.
+  @media (hover: hover) {
+    scrollbar-width: thin;
+    scrollbar-color: #ffd028 #0b3434;
+  }
+
+  @media (max-width: 700px) {
+    grid-auto-columns: 78vw;
+  }
+
+  li {
+    display: flex;
+    scroll-snap-align: start;
+  }
+}
+
+html[data-theme='dark'] .street {
+  --beam: #5fa39b;
+  background-image: linear-gradient(#031517 0 0);
+}
+
+.shop {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  text-decoration: none;
+
+  &:focus-visible {
+    outline-offset: -5px !important;
+  }
+}
+
+.shop__roof {
+  display: block;
+  width: 100%;
+  // Closes the hairline gap between the roof and the sign.
+  margin-bottom: -1px;
+}
+
+.shop__sign {
+  height: 72px;
+  display: grid;
+  place-items: center;
+  background-color: var(--board);
+  color: var(--letters);
+  font-family: var(--sign-font);
+  font-size: var(--sign-size);
+  line-height: 1;
+  font-weight: 400;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.shop__window {
+  position: relative;
+  height: 196px;
+  overflow: hidden;
+  background-color: var(--inside);
+  border: solid var(--wall);
+  border-width: 0 12px;
+}
+
+.shop__awning {
+  position: absolute;
+  z-index: 2;
+  inset: 0 -12px auto;
+  height: 40px;
+  background: repeating-linear-gradient(90deg, var(--stripe) 0 24px, #fff8ea 24px 48px);
+  mask:
+    linear-gradient(#000 0 0) top / 100% 28px no-repeat,
+    radial-gradient(circle 12px at 12px 28px, #000 97%, transparent) 0 0 / 24px 100%;
+}
+
+.shop__goods {
+  position: absolute;
+  inset: 50px 10px 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 8px;
+
+  svg {
+    display: block;
+    flex: 0 1 auto;
+    min-width: 0;
+  }
+}
+
+// Shutters roll up one shop after another when the page opens.
+.shop__shutter {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  background: repeating-linear-gradient(#9fb0b3 0 10px, #7f9296 10px 13px);
+  transform: translateY(-101%);
+  animation: shutter-up 0.9s cubic-bezier(0.6, 0, 0.2, 1) backwards;
+}
+
+@for $i from 1 through 5 {
+  .street li:nth-child(#{$i}) .shop__shutter {
+    animation-delay: #{0.15 + $i * 0.14}s;
+  }
+}
+
+.shop__step {
+  height: var(--step);
+  padding: 18px 18px 0;
+  border-top: 10px solid var(--wall);
+  color: #fff8ea;
+
+  strong {
+    display: block;
+    margin-bottom: 2px;
+    font-size: 21px;
+    line-height: 1.25;
+    text-decoration: underline;
+    text-decoration-color: var(--wall);
+    text-decoration-thickness: 3px;
+    text-underline-offset: 5px;
+  }
+
+  span {
+    display: block;
+    margin-top: 8px;
+    font-size: 16px;
+    line-height: 1.35;
+  }
+}
+
+// One set of paints per shop, taken from its own page.
+.shop--canteen {
+  --wall: #ff8fb0;
+  --board: #8f0c1c;
+  --letters: #ffc2d4;
+  --stripe: #8f0c1c;
+  --inside: #ffe9c7;
+  --sign-size: 41px;
+
+  .plate {
+    width: 36%;
+  }
+
+  .shop__goods {
+    align-items: center;
+    gap: 0;
+  }
+
+  .plate:nth-child(2) {
+    width: 42%;
+    margin: 0 -5%;
+    z-index: 1;
+  }
+}
+
+.shop--fair {
+  --wall: #5ecbf5;
+  --board: #10133f;
+  --letters: #ffc53a;
+  --stripe: #e23b2e;
+  --inside: #2d3bb0;
+  --sign-size: 39px;
+  --hoop: #ffc53a;
+  --hoop-stripe: #e23b2e;
+
+  .prize {
+    width: 29%;
+  }
+
+  .ringed {
+    position: relative;
+    width: 37%;
+
+    .prize {
+      width: 100%;
+    }
+
+    .ring {
+      position: absolute;
+      left: -10%;
+      width: 120%;
+      top: -22%;
+    }
+  }
+}
+
+.shop--market {
+  --wall: #ff9a2e;
+  --board: #2e0a3c;
+  --letters: #ffb45c;
+  --stripe: #f2417e;
+  --inside: #5a1a6e;
+  --sign-size: 45px;
+
+  .goods {
+    width: 46%;
+  }
+
+  .price {
+    position: absolute;
+    z-index: 1;
+    top: 8px;
+    right: 0;
+    padding: 5px 12px;
+    border-radius: 6px;
+    background-color: #fff0dc;
+    color: #2e0a3c;
+    font-size: 18px;
+    line-height: 1.2;
+    font-weight: 800;
+    transform: rotate(5deg);
+
+    s {
+      font-weight: 500;
+    }
+  }
+}
+
+.shop--grocer {
+  --wall: #2fa65a;
+  --board: #062818;
+  --letters: #ffe27a;
+  --stripe: #2fa65a;
+  --inside: #0f5a37;
+  --sign-size: 38px;
+
+  .shop__goods {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0 18px;
+    padding: 0 14px;
+    align-items: end;
+    justify-items: center;
+    // Two shelves
+    background:
+      linear-gradient(#c98a4b 0 0) 0 50% / 100% 6px no-repeat,
+      linear-gradient(#c98a4b 0 0) bottom / 100% 6px no-repeat;
+    inset-inline: 0;
+  }
+
+  .grocery {
+    width: 54px;
+    margin-bottom: 4px;
+  }
+}
+
+.shop--workshop {
+  --wall: #9468e8;
+  --board: #21104d;
+  --letters: #d9c5ff;
+  --stripe: #9468e8;
+  --inside: #c4a5ff;
+  --sign-size: 26px;
+
+  .product {
+    width: 32%;
+  }
+
+  .shop__goods {
+    align-items: flex-start;
+    gap: 2px;
+    border-top: 3px solid #21104d;
+  }
+}
+
+@media (hover: hover) {
+  .shop:hover .shop__goods svg {
+    animation: goods-hop 0.5s cubic-bezier(0.3, 0, 0.4, 1);
+
+    &:nth-child(2n) {
+      animation-delay: 0.08s;
+    }
+
+    &:nth-child(3n) {
+      animation-delay: 0.16s;
+    }
+  }
+
+  .shop:hover strong {
+    text-decoration-thickness: 5px;
+  }
+}
+
+.shop:hover .steam,
+.shop:hover .flag {
+  animation: roof-wave 0.8s ease-in-out infinite alternate;
+  transform-origin: 122px 10px;
+}
+
+@keyframes shutter-up {
+  from {
+    transform: none;
+  }
+}
+
+@keyframes goods-hop {
+  45% {
+    transform: translateY(-9px) rotate(-3deg);
+  }
+}
+
+@keyframes roof-wave {
+  to {
+    transform: skewY(8deg);
+  }
+}
+
+// Every term
+.index {
+  background-color: var(--surface-elevated);
+
+  h2,
+  .index__groups {
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 0 clamp(16px, 3vw, 32px);
+  }
+
+  h2 {
+    padding-top: clamp(48px, 6vw, 80px);
+    padding-bottom: 32px;
+    font-size: clamp(34px, 4.4vw, 56px);
+    line-height: 1.05;
+    font-weight: 800;
+    font-stretch: 88%;
+    letter-spacing: -0.02em;
+  }
+}
+
+.index__groups {
+  padding-bottom: clamp(40px, 5vw, 72px) !important;
+  columns: 4 250px;
+  column-gap: 40px;
+}
+
+.index__group {
+  margin-bottom: 28px;
+
+  h3 {
+    font-size: 46px;
+    line-height: 1;
+    font-weight: 800;
+    font-stretch: 125%;
+    break-after: avoid;
+  }
+
+  a {
+    display: block;
+    padding: 9px 0;
+    font-size: 19px;
+    line-height: 1.3;
+    font-weight: 600;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+      text-decoration-thickness: 2px;
+      text-underline-offset: 5px;
+    }
+  }
+
+  li {
+    break-inside: avoid;
+  }
+}
+
+.about {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: clamp(40px, 5vw, 64px) clamp(16px, 3vw, 32px);
+
+  h2 {
+    margin-bottom: 10px;
+    font-size: 28px;
+    line-height: 1.15;
+    font-weight: 700;
+  }
+
+  p {
+    max-width: 66ch;
+  }
+}

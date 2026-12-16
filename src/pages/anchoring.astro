@@ -1,0 +1,132 @@
+---
+import { render } from 'astro:content';
+import '@fontsource/rakkas/latin-400.css';
+import displayFont from '@fontsource/rakkas/files/rakkas-latin-400-normal.woff2?url';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import TermPager from '../components/TermPager.astro';
+import Bargain from '../components/AnchorMarket/Bargain.jsx';
+import WheelTest from '../components/AnchorMarket/WheelTest.jsx';
+import PullPath from '../components/AnchorMarket/PullPath.astro';
+import { DISCIPLINES } from '../data/disciplines';
+import { buildTermJsonLd, getTermPages } from '../lib/terms';
+import '../components/AnchorMarket/market.scss';
+
+const pages = await getTermPages();
+const { entry, prevTerm, nextTerm } = pages.find((page) => page.slug === '/anchoring')!;
+const { Content } = await render(entry);
+const { title, slug, tags, description } = entry.data;
+const topic = tags[0];
+const forms = [
+  { caption: 'Starts low', amounts: ['₹100', '₹250', '₹500'] },
+  { caption: 'Starts high', amounts: ['₹5,000', '₹2,500', '₹1,000'] },
+];
+---
+
+<BaseLayout title={title} description={description} canonicalPath={slug} world="market">
+  <Fragment slot="head">
+    <link rel="preload" href={displayFont} as="font" type="font/woff2" crossorigin />
+    <script is:inline type="application/ld+json" set:html={JSON.stringify(buildTermJsonLd(entry))} />
+  </Fragment>
+
+  <main class="place market">
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero__copy">
+          <nav class="crumb" aria-label="Breadcrumb">
+            <a href="/">Glossary</a>
+            <span aria-hidden="true">/</span>
+            <a href={`/tags/${DISCIPLINES[topic].slug}`}>{topic}</a>
+          </nav>
+          <h1>Anchoring</h1>
+        </div>
+        <div class="hero__say">
+          <p class="hero__lede">The first number you see pulls your judgment toward it.</p>
+          <p class="hero__tip">
+            In design: the first price, amount or default you show sets what people call normal. Choose it
+            honestly.
+          </p>
+        </div>
+        <Bargain client:load />
+      </div>
+    </section>
+
+    <section class="why" id="why">
+      <div class="wrap">
+        <div class="copy">
+          <h2>Why it happens</h2>
+          <p>
+            Your mind starts at the first number and moves away from it, but often stops too soon.
+          </p>
+          <p>
+            The number also changes what you notice. A high price sends you looking for fine stitching. A
+            low one sends you looking for loose threads.
+          </p>
+        </div>
+        <div class="paths">
+          <figure>
+            <PullPath low />
+            <figcaption>Low first price: your guess stops below the usual price</figcaption>
+          </figure>
+          <figure>
+            <PullPath />
+            <figcaption>High first price: your guess stops above it</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="use" id="use">
+      <div class="wrap">
+        <div class="copy">
+          <h2>Use it in your designs</h2>
+          <p><strong>Do</strong> give people a true reference point, such as what most customers pay.</p>
+          <p>
+            <strong>Don’t</strong> invent a crossed-out “was” price. It misleads people, and in many
+            places it breaks the law.
+          </p>
+          <p>
+            <strong>Watch out:</strong> you set anchors without meaning to. A prefilled amount, the first
+            plan in a list or a sample answer can all do it.
+          </p>
+        </div>
+        <div class="compare">
+          {
+            forms.map(({ caption, amounts }) => (
+              <figure>
+                <figcaption>{caption}</figcaption>
+                <div class="gift" role="img" aria-label={`A donation form offering ${amounts.join(', ')}`}>
+                  <span class="gift__title">Give to the school library</span>
+                  {amounts.map((amount) => <span class="gift__amount">{amount}</span>)}
+                </div>
+              </figure>
+            ))
+          }
+          <p class="compare__note">Same cause, same form. The first amount changes what feels like a normal gift.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="test" id="test">
+      <div class="wrap">
+        <WheelTest client:visible>
+          <h2>Curious? Try the 1974 wheel</h2>
+          <p>
+            Psychologists Amos Tversky and Daniel Kahneman spun a wheel of fortune, then asked a question
+            that had nothing to do with it.
+          </p>
+        </WheelTest>
+      </div>
+    </section>
+
+    <section class="more" id="more">
+      <div class="wrap">
+        <h2>Go deeper</h2>
+        <div class="more__body"><Content /></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="place-pager">
+    <TermPager prevTerm={prevTerm} nextTerm={nextTerm} topic={topic} />
+  </div>
+</BaseLayout>

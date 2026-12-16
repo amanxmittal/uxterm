@@ -5,7 +5,7 @@ import { TERM_SPECS } from '../data/termSpecs';
 export const SITE_URL = 'https://uxterm.amanmittal.me';
 
 // Terms with a hand-made page in src/pages/<slug>.astro.
-export const FLAGSHIP_SLUGS = ['/hicks-law'];
+export const FLAGSHIP_SLUGS = ['/hicks-law', '/fitts-law', '/anchoring', '/card-sorting', '/design-systems'];
 
 // Markdown to plain text, for search data, structured data and llms files.
 const plain = (text) =>
@@ -32,6 +32,7 @@ function toTerm({ data, body }) {
     letter: /\d/.test(first) ? '#' : first,
     summary: data.summary ?? data.description,
     tags: data.tags,
+    situations: data.situations,
     example: findNote(body, 'Example', 'An example'),
     interview: findNote(body, 'In an interview', 'In an interview'),
     spec: TERM_SPECS[data.id] ?? null,
@@ -119,7 +120,7 @@ export function buildTermJsonLd({ data, body }) {
         inDefinedTermSet: {
           '@type': 'DefinedTermSet',
           '@id': `${SITE_URL}/#glossary`,
-          name: 'The Ultimate UX Design Glossary',
+          name: 'UX Terms',
           url: `${SITE_URL}/`,
         },
       },

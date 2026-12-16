@@ -1,0 +1,394 @@
+// Practice: a parrot picks cards at the bazaar. Vermilion by day, deep wine at night.
+html[data-world='parrot'] {
+  --surface-canvas: #ff6a4d;
+  --surface-subtle: #ffc9b8;
+  --surface-elevated: #fff8ea;
+  --ink-primary: #2a0712;
+  --ink-secondary: #2a0712;
+  --ink-muted: #6b3a3c;
+  --border-hairline: #d94c31;
+  --border-strong: #2a0712;
+  --accent-fill: #2a0712;
+  --accent-text: #2a0712;
+  --foot-bg: #2a0712;
+  --foot-ink: #fff8ea;
+  --foot-glow: #ff8d75;
+}
+
+html[data-theme='dark'][data-world='parrot'] {
+  --surface-canvas: #2a0712;
+  --surface-subtle: #6a1a28;
+  --surface-elevated: #4a0f1d;
+  --ink-primary: #ffd3c4;
+  --ink-secondary: #ffd3c4;
+  --ink-muted: #e0ac9e;
+  --border-hairline: #6a1a28;
+  --border-strong: #ffd3c4;
+  --accent-fill: #ffd3c4;
+  --accent-text: #ffd3c4;
+  --foot-bg: #18030a;
+}
+
+.practice {
+  max-width: 1320px;
+  min-height: calc(100svh - var(--header-height));
+  margin: 0 auto;
+  padding: clamp(16px, 2.4vw, 32px) clamp(16px, 3vw, 32px) 64px;
+  color: var(--ink-primary);
+  font-size: 18px;
+  line-height: 1.45;
+
+  astro-island {
+    display: grid;
+    gap: 24px 64px;
+    align-items: start;
+
+    @media (min-width: 900px) {
+      grid-template-columns: 1fr 1.35fr;
+    }
+  }
+
+  astro-slot {
+    display: contents;
+  }
+
+  h1,
+  h2,
+  p,
+  ul {
+    margin: 0;
+    padding: 0;
+  }
+
+  h1 {
+    font-size: clamp(42px, 5.2vw, 76px);
+    line-height: 0.98;
+    font-weight: 800;
+    font-stretch: 88%;
+    letter-spacing: -0.025em;
+    text-wrap: balance;
+  }
+
+  a {
+    color: inherit;
+    font-weight: 700;
+    text-underline-offset: 4px;
+  }
+
+  button,
+  select {
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--ink-primary);
+    outline-offset: 3px;
+  }
+
+  [tabindex='-1']:focus {
+    outline: none;
+  }
+
+  ::selection {
+    background-color: var(--ink-primary);
+    color: var(--surface-canvas);
+  }
+}
+
+// The parrot
+.parrot {
+  display: block;
+  width: min(100%, 400px);
+  margin-top: 20px;
+
+  @media (max-width: 899px) {
+    width: 170px;
+    margin: 0 0 -24px auto;
+  }
+}
+
+.stand {
+  @media (max-width: 899px) {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: end;
+  }
+}
+
+.parrot__bird,
+.parrot__head,
+.parrot__wing,
+.parrot__eye {
+  transform-box: view-box;
+}
+
+.parrot__bird {
+  transform-origin: 130px 206px;
+}
+
+.parrot__head {
+  transform-origin: 130px 100px;
+}
+
+.parrot__wing {
+  transform-origin: 84px 100px;
+}
+
+.parrot__eye {
+  transform-origin: 148px 54px;
+  animation: parrot-blink 5s infinite;
+}
+
+.parrot[data-mood='pick-a'] .parrot__bird {
+  animation: parrot-pick-a 0.7s cubic-bezier(0.4, 0, 0.3, 1);
+}
+
+.parrot[data-mood='pick-b'] .parrot__bird {
+  animation: parrot-pick-b 0.7s cubic-bezier(0.4, 0, 0.3, 1);
+}
+
+.parrot[data-mood='happy'] {
+  .parrot__bird {
+    animation: parrot-hop 0.35s ease-out 2 alternate;
+  }
+
+  .parrot__wing {
+    animation: parrot-flap 0.18s ease-in-out 4 alternate;
+  }
+}
+
+.parrot__head {
+  transition: transform 0.35s cubic-bezier(0.2, 0.9, 0.2, 1);
+}
+
+.parrot[data-mood='puzzled'] .parrot__head {
+  transform: rotate(-17deg);
+}
+
+@keyframes parrot-pick-a {
+  45% {
+    transform: rotate(24deg);
+  }
+}
+
+@keyframes parrot-pick-b {
+  45% {
+    transform: rotate(24deg);
+  }
+}
+
+@keyframes parrot-hop {
+  to {
+    transform: translateY(-16px);
+  }
+}
+
+@keyframes parrot-flap {
+  to {
+    transform: rotate(32deg);
+  }
+}
+
+@keyframes parrot-blink {
+  0%,
+  95%,
+  100% {
+    transform: none;
+  }
+  97.5% {
+    transform: scaleY(0.1);
+  }
+}
+
+// The cards
+.deal {
+  position: relative;
+  z-index: 1;
+}
+
+.card {
+  position: relative;
+  min-height: 420px;
+  padding: clamp(24px, 3.4vw, 44px);
+  border-radius: 22px;
+  background-color: var(--surface-elevated);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+  animation: card-arrive 0.55s cubic-bezier(0.2, 0.9, 0.2, 1) 0.18s backwards;
+
+  // The rest of the deck, peeking out below
+  &::before {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset: 12px 14px -12px;
+    border-radius: 22px;
+    background-color: var(--surface-subtle);
+    transform: rotate(-1deg);
+  }
+
+  h2 {
+    max-width: 24em;
+    font-size: clamp(25px, 2.7vw, 36px);
+    line-height: 1.2;
+    font-weight: 700;
+    letter-spacing: -0.012em;
+    text-wrap: pretty;
+  }
+}
+
+.card--start {
+  animation: none;
+
+  > p {
+    max-width: 18em;
+    font-size: clamp(25px, 2.7vw, 36px);
+    line-height: 1.2;
+    font-weight: 700;
+    letter-spacing: -0.012em;
+    text-wrap: pretty;
+  }
+}
+
+.card__count {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.practice .card__go {
+  min-height: 56px;
+  padding: 0 30px;
+  border: 0;
+  border-radius: 999px;
+  background-color: var(--ink-primary);
+  color: var(--surface-elevated);
+  font-size: 20px;
+  font-weight: 700;
+  transition: transform 0.2s cubic-bezier(0.2, 0.9, 0.2, 1);
+
+  &:hover {
+    transform: translateY(-2px);
+  }
+
+  &:active {
+    transform: scale(0.97);
+  }
+}
+
+.card--start .card__go {
+  margin-top: auto;
+}
+
+.deal__topic {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 14px;
+  font-weight: 600;
+
+  select {
+    height: 50px;
+    max-width: 100%;
+    padding: 0 16px;
+    border: 2px solid var(--ink-primary);
+    border-radius: 12px;
+    background-color: var(--surface-elevated);
+    font-weight: 600;
+  }
+}
+
+.card__options {
+  width: 100%;
+  display: grid;
+  gap: 10px;
+
+  button {
+    min-height: 60px;
+    padding: 10px 20px;
+    border: 2px solid var(--ink-primary);
+    border-radius: 14px;
+    background: none;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0 16px;
+    font-size: 21px;
+    line-height: 1.2;
+    font-weight: 700;
+    text-align: left;
+
+    &:hover:not([data-state]) {
+      background-color: var(--surface-subtle);
+    }
+
+    span {
+      font-size: 16px;
+      font-weight: 600;
+    }
+  }
+
+  [data-state] {
+    cursor: default;
+  }
+
+  [data-state='right'] {
+    border-color: #0c7a43;
+    background-color: #0c7a43;
+    color: #fff;
+  }
+
+  [data-state='wrong'] {
+    border-style: dashed;
+  }
+
+  [data-state='rest'] {
+    border-color: transparent;
+    font-weight: 500;
+  }
+}
+
+.card__answer {
+  width: 100%;
+  scroll-margin-bottom: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+
+  p {
+    font-size: 20px;
+    line-height: 1.4;
+  }
+
+  a {
+    white-space: nowrap;
+  }
+}
+
+.practice .card__missed {
+  list-style: none;
+  display: grid;
+  gap: 14px;
+
+  a {
+    display: inline-block;
+    padding: 2px 0;
+    font-size: 21px;
+  }
+
+  span {
+    display: block;
+  }
+}
+
+@keyframes card-arrive {
+  from {
+    transform: translate(-32%, 20%) rotate(-12deg) scale(0.6);
+    opacity: 0;
+  }
+}

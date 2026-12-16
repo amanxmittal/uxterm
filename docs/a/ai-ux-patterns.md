@@ -7,6 +7,10 @@ description: Interaction patterns for generative AI and machine learning product
 tags:
   - UI & Visual Design
   - Accessibility & Ethics
+situations:
+  - "Design a chatbot or AI assistant"
+  - "Users don't trust AI answers"
+  - "The AI gets things wrong"
 ---
 
 #### Define

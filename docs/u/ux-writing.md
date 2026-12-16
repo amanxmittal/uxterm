@@ -7,6 +7,11 @@ description: Crafting clear, human, action-oriented interface copy—labels, but
 tags:
   - Information Architecture
   - UI & Visual Design
+situations:
+  - "What should an error message say"
+  - "Write a better error message"
+  - "What words to put on a button"
+  - "The text in the app is confusing"
 ---
 
 #### Define

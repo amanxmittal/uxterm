@@ -5,6 +5,9 @@ title: Ethnography
 tags:
   - User Research
 description: "A qualitative research method where behaviour is observed in its natural setting"
+situations:
+  - "Watch people in their real home or workplace"
+  - "See how people really behave, not what they say"
 ---
 
 #### Define

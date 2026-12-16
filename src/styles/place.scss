@@ -1,0 +1,320 @@
+// Shared structure for hand-made term pages. Each page adds its own colours,
+// --display font and activity on top. Load it with @use from the page's own file,
+// so the page's rules always come after these.
+.place {
+  --ink: var(--ink-primary);
+  --on-ink: var(--surface-canvas);
+  --track: var(--surface-subtle);
+  --fill: var(--ink);
+
+  display: block;
+  background-color: var(--surface-canvas);
+  color: var(--ink);
+  font-family: var(--font-site);
+  font-size: 18px;
+  line-height: 1.5;
+
+  ::selection {
+    background-color: var(--ink);
+    color: var(--on-ink);
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--ink);
+    outline-offset: 3px;
+  }
+
+  [tabindex='-1']:focus {
+    outline: none;
+  }
+
+  h1,
+  h2,
+  p,
+  dl,
+  dd,
+  figure {
+    margin: 0;
+  }
+
+  h1,
+  h2 {
+    font-family: var(--display);
+    font-weight: 400;
+    text-wrap: balance;
+  }
+
+  h2 {
+    font-size: clamp(34px, 4.4vw, 54px);
+    line-height: 1.08;
+  }
+
+  a {
+    color: inherit;
+  }
+
+  button {
+    font-family: inherit;
+    color: inherit;
+    cursor: pointer;
+  }
+
+  section {
+    scroll-margin-top: var(--header-height);
+  }
+
+  .wrap {
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 72px clamp(16px, 3vw, 32px) 80px;
+  }
+}
+
+// Buttons, bars and text
+.place .btn {
+  min-height: 50px;
+  padding: 0 26px;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  background-color: transparent;
+  color: var(--ink);
+  font-size: 18px;
+  font-weight: 700;
+  transition: transform 0.2s cubic-bezier(0.2, 0.9, 0.2, 1);
+
+  &:hover {
+    transform: translateY(-2px);
+  }
+
+  &:active {
+    transform: scale(0.97);
+  }
+}
+
+.place .btn--solid {
+  background-color: var(--ink);
+  color: var(--on-ink);
+}
+
+.place .btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.place .bars {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  > div {
+    display: grid;
+    grid-template-columns: 124px 1fr 68px;
+    gap: 14px;
+    align-items: center;
+  }
+
+  dt {
+    font-weight: 600;
+  }
+
+  dd {
+    font-variant-numeric: tabular-nums;
+    text-align: right;
+  }
+}
+
+.place .bar {
+  display: block;
+  height: 14px;
+  background-color: var(--track);
+
+  > span {
+    display: block;
+    height: 100%;
+    background-color: var(--fill);
+    transition: width 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+}
+
+.place .copy {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+// Opening
+.place .hero__copy {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.place .hero astro-island {
+  display: block;
+  min-width: 0;
+}
+
+.place .crumb {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 10px;
+  font-weight: 600;
+  font-size: 17px;
+
+  a,
+  span {
+    padding: 10px 0;
+  }
+
+  a {
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+  }
+}
+
+.place .hero__lede {
+  max-width: 520px;
+  font-size: clamp(21px, 2vw, 25px);
+  line-height: 1.3;
+  font-weight: 700;
+  text-wrap: balance;
+}
+
+.place .hero__tip {
+  max-width: 520px;
+}
+
+// Read aloud by screen readers, never shown
+.place .sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+// Two-column sections
+.place .why .wrap,
+.place .use .wrap {
+  display: grid;
+  gap: 40px 72px;
+  align-items: center;
+
+  @media (min-width: 900px) {
+    grid-template-columns: 1fr 1.35fr;
+  }
+}
+
+.place .paths {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+  gap: 28px 40px;
+
+  svg {
+    display: block;
+    width: 100%;
+  }
+
+  figcaption {
+    margin-top: 12px;
+    font-weight: 700;
+  }
+}
+
+// Optional test
+.place .test__intro {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px 48px;
+}
+
+.place .test__copy {
+  flex: 1 1 300px;
+  max-width: 640px;
+}
+
+.place .test__panel:not([hidden]) {
+  margin-top: 40px;
+  display: grid;
+  gap: 40px 72px;
+  align-items: center;
+
+  @media (min-width: 900px) {
+    grid-template-columns: 1fr 1.25fr;
+  }
+}
+
+.place .test__controls {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.place .test__how {
+  font-size: 21px;
+  line-height: 1.35;
+  font-weight: 600;
+}
+
+// Reading section, rendered from the term's markdown
+.place .more .wrap {
+  display: grid;
+  gap: 24px 64px;
+
+  @media (min-width: 900px) {
+    grid-template-columns: 1fr 2fr;
+  }
+}
+
+.place .more__body {
+  min-width: 0;
+  max-width: 66ch;
+
+  h3 {
+    margin: 32px 0 8px;
+    font-size: 21px;
+    line-height: 1.3;
+
+    &:first-child {
+      margin-top: 8px;
+    }
+  }
+
+  p,
+  ul {
+    margin: 0 0 14px;
+  }
+
+  ul {
+    padding-left: 22px;
+  }
+
+  li {
+    margin-bottom: 6px;
+  }
+
+  a {
+    font-weight: 600;
+    text-underline-offset: 4px;
+  }
+
+  code {
+    font-size: 0.9em;
+  }
+}
+
+.place-pager {
+  width: 100%;
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 clamp(16px, 3vw, 32px) 64px;
+}

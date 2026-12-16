@@ -5,6 +5,9 @@ title: Laddering
 tags:
   - User Research
 description: "A one-to-one interview technique to uncover the underlying reason behind a user's behaviour or decision"
+situations:
+  - "Find the real reason behind an answer"
+  - "Keep asking why in an interview"
 ---
 
 #### Define

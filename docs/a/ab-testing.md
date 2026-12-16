@@ -6,6 +6,10 @@ tags:
   - Testing & Validation
   - Product Strategy
 description: "Testing two targeted variations of a single page to analyse which one performs better"
+situations:
+  - "Which version works better"
+  - "I can't decide between two designs"
+  - "Prove a change improved sales or sign-ups"
 ---
 
 #### Define

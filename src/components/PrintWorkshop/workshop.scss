@@ -1,0 +1,457 @@
+// The block-printing workshop: the colour world for Design Systems. Lilac by day, violet at night.
+@use '../../styles/place.scss';
+
+html[data-world='workshop'] {
+  --surface-canvas: #c4a5ff;
+  --surface-subtle: #d7c2ff;
+  --surface-elevated: #fff8ea;
+  --ink-primary: #21104d;
+  --ink-secondary: #21104d;
+  --ink-muted: #21104d;
+  --border-hairline: #9d78e0;
+  --border-strong: #21104d;
+  --accent-fill: #21104d;
+  --accent-text: #21104d;
+  --foot-bg: #21104d;
+  --foot-ink: #fff8ea;
+  --foot-glow: #c4a5ff;
+}
+
+html[data-theme='dark'][data-world='workshop'] {
+  --surface-canvas: #21104d;
+  --surface-subtle: #35207a;
+  --surface-elevated: #120730;
+  --ink-primary: #d9c5ff;
+  --ink-secondary: #d9c5ff;
+  --ink-muted: #c5aef0;
+  --border-hairline: #4a3391;
+  --border-strong: #d9c5ff;
+  --accent-fill: #d9c5ff;
+  --accent-text: #d9c5ff;
+  --foot-bg: #120730;
+}
+
+.workshop {
+  --display: 'Gajraj One', Georgia, serif;
+  --cloth: #fff8ea;
+  --wood: #b87333;
+  --carved: #4a240a;
+
+  h1 {
+    font-size: clamp(52px, 7.4vw, 104px);
+    line-height: 0.95;
+  }
+}
+
+.motif {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+// Opening: the clothesline across the top, the name and the printing bench below it.
+.workshop .hero .wrap {
+  padding-top: 20px;
+  padding-bottom: 60px;
+}
+
+.workshop .line {
+  position: relative;
+  margin: 6px calc(-1 * clamp(16px, 3vw, 32px)) 0;
+  padding: 0 clamp(8px, 3vw, 32px);
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  justify-items: center;
+  gap: clamp(2px, 2vw, 28px);
+
+  // The rope
+  &::before {
+    content: '';
+    position: absolute;
+    top: 13px;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background-color: var(--ink);
+  }
+}
+
+.workshop .line__item {
+  position: relative;
+  width: 100%;
+  max-width: 250px;
+  padding-top: 9px;
+  transform-origin: 50% 12px;
+
+  // Pegs
+  &::before,
+  &::after {
+    content: '';
+    position: absolute;
+    z-index: 1;
+    top: 0;
+    left: 36%;
+    width: clamp(6px, 0.8vw, 10px);
+    height: clamp(22px, 2.4vw, 32px);
+    border-radius: 3px;
+    background-color: var(--wood);
+  }
+
+  &::after {
+    left: auto;
+    right: 36%;
+  }
+
+  // The bag hangs by its handle.
+  &:last-child::before {
+    left: calc(50% - 4px);
+  }
+
+  &:last-child::after {
+    display: none;
+  }
+
+  &[data-behind='true'] {
+    animation: workshop-sway 0.9s ease-in-out;
+  }
+}
+
+.workshop .product {
+  display: block;
+  width: 100%;
+}
+
+.workshop .product__print {
+  animation: workshop-print 0.6s cubic-bezier(0.3, 0.7, 0.3, 1);
+}
+
+.workshop .line__item:nth-child(2) .product__print {
+  animation-delay: 0.12s;
+  animation-fill-mode: backwards;
+}
+
+.workshop .line__item:nth-child(3) .product__print {
+  animation-delay: 0.24s;
+  animation-fill-mode: backwards;
+}
+
+.workshop .bench {
+  margin-top: 28px;
+  display: grid;
+  gap: 28px 56px;
+  align-items: start;
+
+  @media (min-width: 900px) {
+    grid-template-columns: 1fr 1.15fr;
+  }
+}
+
+.workshop .bench__copy {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+
+  astro-slot {
+    display: contents;
+  }
+}
+
+.workshop .bench__tools {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr));
+  gap: 20px 32px;
+
+  fieldset {
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+
+  legend {
+    margin-bottom: 8px;
+    padding: 0;
+    font-size: 20px;
+    font-weight: 700;
+  }
+}
+
+.workshop .blocks,
+.workshop .dyes {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.workshop .block,
+.workshop .dye {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  text-align: center;
+  cursor: pointer;
+}
+
+.workshop .block__wood,
+.workshop .dye__pot {
+  display: block;
+  width: 100%;
+  max-width: 76px;
+  aspect-ratio: 1;
+  transition: transform 0.2s cubic-bezier(0.2, 0.9, 0.2, 1);
+}
+
+.workshop .block__wood {
+  padding: 13%;
+  border-radius: 8px;
+  background-color: var(--wood);
+  color: var(--carved);
+}
+
+.workshop .dye__pot {
+  border: 7px solid #e9dcc3;
+  border-radius: 50%;
+}
+
+.workshop label:hover > span {
+  transform: translateY(-3px);
+}
+
+.workshop input:checked + span {
+  outline: 4px solid var(--ink);
+  outline-offset: 3px;
+}
+
+.workshop input:focus-visible + span {
+  outline: 4px dashed var(--ink);
+  outline-offset: 5px;
+}
+
+.workshop .bench__note {
+  grid-column: 1 / -1;
+  min-height: 112px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+
+  p {
+    font-size: clamp(19px, 1.8vw, 22px);
+    line-height: 1.35;
+    font-weight: 700;
+    text-wrap: balance;
+  }
+}
+
+// What's inside one
+.workshop .why {
+  --ink: #fff8ea;
+  background-color: #2b2f9e;
+  color: var(--ink);
+
+  .wrap {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+html[data-theme='dark'] .workshop .why {
+  background-color: #35207a;
+}
+
+.workshop .parts {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr));
+  gap: 36px 48px;
+
+  h3 {
+    margin: 18px 0 6px;
+    font-size: 24px;
+    line-height: 1.2;
+  }
+}
+
+.workshop .parts__art {
+  height: 112px;
+  display: flex;
+  align-items: center;
+
+  .block__wood {
+    width: 108px;
+    max-width: none;
+    padding: 14px;
+  }
+}
+
+.workshop .parts__dye {
+  width: 108px;
+  height: 108px;
+  border: 10px solid #e9dcc3;
+  border-radius: 50%;
+  background-color: #c22f27;
+}
+
+.workshop .parts__art--row {
+  gap: 24px;
+  color: #ffc53a;
+
+  .motif {
+    width: 64px;
+  }
+}
+
+// Use it
+.workshop .use {
+  background-color: var(--surface-elevated);
+}
+
+.workshop .compare {
+  display: grid;
+  gap: 28px;
+
+  figcaption {
+    margin-bottom: 12px;
+    font-weight: 700;
+  }
+}
+
+.workshop .shelf-of-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+}
+
+.workshop .odd {
+  min-height: 50px;
+  padding: 0 24px;
+  display: inline-flex;
+  align-items: center;
+  border-radius: 10px;
+  background-color: #2b2f9e;
+  color: #fff8ea;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.workshop .odd--1 {
+  border-radius: 0;
+  background-color: #c22f27;
+}
+
+.workshop .odd--2 {
+  min-height: 38px;
+  padding: 0 14px;
+  border-radius: 999px;
+  background-color: #1b7547;
+  font-size: 16px;
+}
+
+.workshop .odd--3 {
+  min-height: 60px;
+  border-radius: 22px;
+  background-color: #ffc53a;
+  color: #21104d;
+  font-size: 21px;
+}
+
+.workshop .odd--4 {
+  background-color: transparent;
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  font-weight: 500;
+}
+
+// By-hand test
+.workshop .test {
+  --ink: #fff8ea;
+  --on-ink: #21104d;
+  background-color: #21104d;
+  color: var(--ink);
+
+  .wrap {
+    padding-top: 56px;
+    padding-bottom: 64px;
+  }
+
+  h2 {
+    margin-bottom: 10px;
+    font-size: clamp(32px, 3.8vw, 48px);
+  }
+}
+
+html[data-theme='dark'] .workshop .test {
+  background-color: #120730;
+}
+
+.workshop .test__controls {
+  min-height: 220px;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 16px;
+}
+
+.workshop .hand__left {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.workshop .sheet {
+  padding: clamp(10px, 2vw, 24px);
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(4px, 1vw, 12px);
+  background-color: var(--cloth);
+
+  :focus-visible {
+    outline-color: #21104d;
+  }
+}
+
+.workshop .sheet__print {
+  aspect-ratio: 1;
+  padding: 10%;
+  border: 0;
+  background: none;
+  color: #c22f27;
+  touch-action: manipulation;
+  transition: color 0.2s;
+
+  &[data-indigo='true'] {
+    color: #2b2f9e;
+  }
+
+  &:disabled {
+    cursor: default;
+  }
+}
+
+@keyframes workshop-print {
+  from {
+    clip-path: inset(0 0 100% 0);
+  }
+  to {
+    clip-path: inset(0);
+  }
+}
+
+@keyframes workshop-sway {
+  25% {
+    transform: rotate(6deg);
+  }
+  60% {
+    transform: rotate(-4deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .workshop * {
+    animation: none;
+  }
+}

@@ -5,6 +5,9 @@ title: URL-First Design
 tags:
   - Information Architecture
 description: "URLs should be designed in the early stages of website development, as users must be able to read, guess and edit them, and it helps designers to define site structure"
+situations:
+  - "What should the web address look like"
+  - "Readable links"
 ---
 
 #### Define

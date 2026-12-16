@@ -5,6 +5,9 @@ title: Modular Scale
 tags:
   - UI & Visual Design
 description: "A series of numbers used to create consistency and rhythm"
+situations:
+  - "Choose font sizes that go together"
+  - "Heading sizes"
 ---
 
 #### Define

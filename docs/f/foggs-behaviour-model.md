@@ -6,6 +6,10 @@ tags:
   - UX Laws & Psychology
   - Product Strategy
 description: "Motivation, ability and a successful trigger are all necessary, in a single moment, before an action will be carried out"
+situations:
+  - "People don't take action"
+  - "How to get users to build a habit"
+  - "Users want to but never do it"
 ---
 
 #### Define

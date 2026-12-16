@@ -6,6 +6,10 @@ tags:
   - UX Laws & Psychology
   - Product Strategy
 description: "A persuasive phenomenon where a person's decision is based upon the observations of a group"
+situations:
+  - "Show reviews and ratings"
+  - "Customers don't trust a new shop"
+  - "Use testimonials"
 ---
 
 #### Define

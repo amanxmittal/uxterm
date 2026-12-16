@@ -6,6 +6,10 @@ tags:
   - Product Strategy
   - UX Laws & Psychology
 description: "This suggests that consumers will use a product that is 'good enough' for their needs, so it is unnecessary to strive for perfection with a design's first iteration"
+situations:
+  - "When to stop polishing"
+  - "Is it ready to launch"
+  - "Perfectionism"
 ---
 
 #### Define

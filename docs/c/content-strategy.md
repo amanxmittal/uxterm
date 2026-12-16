@@ -6,6 +6,10 @@ tags:
   - Information Architecture
   - Product Strategy
 description: "The planning, creation, and management of content"
+situations:
+  - "Who writes and updates the content"
+  - "Our content is messy and out of date"
+  - "Plan what to publish"
 ---
 
 #### Define

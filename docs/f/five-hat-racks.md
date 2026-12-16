@@ -5,6 +5,9 @@ title: Five Hat Racks
 tags:
   - Information Architecture
 description: "Information can be organised in five ways: by category, time, location, alphabet, and continuum"
+situations:
+  - "Ways to sort or order a list"
+  - "Should I sort by date, name or category"
 ---
 
 #### Define

@@ -6,6 +6,9 @@ tags:
   - UI & Visual Design
   - Accessibility & Ethics
 description: "The space between each line of text"
+situations:
+  - "Lines of text are too close together"
+  - "How much line spacing"
 ---
 
 #### Define

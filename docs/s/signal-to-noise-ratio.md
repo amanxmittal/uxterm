@@ -6,6 +6,10 @@ tags:
   - UI & Visual Design
   - UX Laws & Psychology
 description: "The ratio of relevant to irrelevant information visible in a display"
+situations:
+  - "Too much clutter"
+  - "Important things get lost on the page"
+  - "Remove distractions"
 ---
 
 #### Define

@@ -6,6 +6,10 @@ tags:
   - Product Strategy
   - User Research
 description: "An experience including many touchpoints, with consistency and seamless movement between them"
+situations:
+  - "Start on the phone and finish on the laptop"
+  - "Shop and app should feel the same"
+  - "Same experience in store and online"
 ---
 
 #### Define

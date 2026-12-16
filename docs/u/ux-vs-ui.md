@@ -6,6 +6,9 @@ tags:
   - UI & Visual Design
   - User Research
 description: "UX refers to the whole User Experience, whereas User Interface (UI) is one element of this experience"
+situations:
+  - "What is the difference between UX and UI"
+  - "Do I need a UX or a UI designer"
 ---
 
 #### Define

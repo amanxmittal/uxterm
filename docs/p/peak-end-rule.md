@@ -5,6 +5,10 @@ title: Peak-end Rule
 tags:
   - UX Laws & Psychology
 description: "A psychological heuristic that gauges judgment of experiences by evaluating users' feelings at their peak intensity and final moments"
+situations:
+  - "Make people remember it well"
+  - "How should the experience end"
+  - "Bad last step ruins everything"
 ---
 
 #### Define

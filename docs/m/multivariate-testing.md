@@ -6,6 +6,9 @@ tags:
   - Testing & Validation
   - Product Strategy
 description: "Comparing complex multi-variable systems, especially for understanding market perceptions"
+situations:
+  - "Test many changes at the same time"
+  - "Test combinations of headline and image"
 ---
 
 #### Define

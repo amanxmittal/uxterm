@@ -6,6 +6,11 @@ tags:
   - UI & Visual Design
   - Product Strategy
 description: "An element that prompts a user to carry out a desired activity"
+situations:
+  - "Nobody signs up"
+  - "Nobody clicks the button"
+  - "What should the button say"
+  - "Get more sign-ups"
 ---
 
 #### Define

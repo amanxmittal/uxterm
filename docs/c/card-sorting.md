@@ -5,32 +5,55 @@ title: Card Sorting
 tags:
   - Information Architecture
   - User Research
-description: "A low-tech collaborative exercise used to categorise objects, plan workflows, or define system structure"
+summary: "Ask people to group things their own way, and learn where they expect to find them"
+description: "Card sorting is a research method where people group topics in a way that makes sense to them. Designers use the groups to plan menus, categories and labels."
+situations:
+  - "How should I organise my menu"
+  - "What should I name the categories"
+  - "People look in the wrong section"
 ---
 
-#### Define
+### Open, closed or hybrid
 
-**A low-tech collaborative exercise used to categorise objects, plan workflows, or define system structure**
+* **Open:** people make their own groups and name them. Use it early, when you want ideas for categories and labels.
+* **Closed:** you give the group names and people fill them. Use it to check categories you already have.
+* **Hybrid:** you give some group names and people can add more.
 
-This technique is often used to generate or evaluate website navigation, categorisation structures (i.e. taxonomies) and user journeys. It can be utilised on projects of any scale, from high-level structure to page-level prioritization of content.
+### How to run one
 
-First, content or functionality is broken down into the smallest appropriate units and listed on Post-it notes or index cards. Related units are grouped together and these categories are given titles to build hierarchies. Categories and units are ordered to demonstrate routes through the system. Elements can easily be added, removed and rearranged until the optimal structure is found, at which point the result can be recorded with photography for later digitization or further work.
+1. Pick 30 to 50 things from your site or app and write each one on a card.
+2. Shuffle the cards and ask one person to group what belongs together.
+3. Ask them to name each group, and to tell you why as they go.
+4. Repeat with more people, then look for groups that many of them made.
 
-Due to its simplicity, a single facilitator can guide an inexperienced group with no knowledge of the technique. The inclusion of clients, users and domain experts allows everyone to contribute and builds a sense of shared effort and involvement.
+You can use paper cards, sticky notes or an online tool.
 
-#### In Practice & Interviews
+### How many people
 
-* **Example:** Asking 15 university applicants to group 40 degree-program pages into piles and name each pile before designing the university website's top navigation.
-* **In an interview:** Know when to use Open vs. Closed card sorting: open reveals users' natural mental models and labels; closed validates an existing taxonomy.
+Jakob Nielsen recommends about 15. The study he based that on suggests 20 to 30. If you have different kinds of users, plan enough people from each kind.
 
-#### Related Terms
+### When it does not fit
+
+* You want to know if people can find things in a menu. Use a tree test.
+* You have only a handful of items. There is little to group.
+* People don't know the subject well enough to understand the cards.
+
+### An example
+
+A university has 40 pages about its courses. It asks 15 applicants to group them and name each pile. Most group by subject, not by department, so the site's menu follows the subjects.
+
+### In an interview
+
+Explain the choice between open and closed. Open sorting helps you discover groups and names. Closed sorting checks groups you already have. Then say what you would do next: draft the menu and run a tree test on it.
+
+### Related terms
 
 * [Information Architecture](/information-architecture)
 * [Findability](/findability)
 * [Mental/Conceptual Model](/mental-conceptual-model)
 
-#### Resources
+### Resources
 
-* 📃 [Card Sorting](https://en.wikipedia.org/wiki/Card_sorting) - Wikipedia
-* 📃 [Card Sorting](https://digital.gov/topics/usability/) - Digital.gov
-* 📃 [Card Sorting - A Definitive Guide](https://boxesandarrows.com/card-sorting-a-definitive-guide/) - Boxes & Arrows
+* [Card Sorting: Uncover Users' Mental Models](https://www.nngroup.com/articles/card-sorting-definition/), Nielsen Norman Group
+* [Card Sorting: How Many Users to Test](https://www.nngroup.com/articles/card-sorting-how-many-users-to-test/), Nielsen Norman Group
+* [Card Sorting: A Definitive Guide](https://boxesandarrows.com/card-sorting-a-definitive-guide/), Boxes and Arrows

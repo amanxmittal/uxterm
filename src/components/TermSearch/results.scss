@@ -1,0 +1,42 @@
+.term-results {
+  margin: 0;
+  padding: 0 12px;
+  list-style: none;
+  overflow-y: auto;
+
+  li:last-child {
+    padding-bottom: 14px;
+  }
+
+  a {
+    display: block;
+    padding: 10px 16px;
+    border-radius: 12px;
+    color: inherit;
+    text-decoration: none;
+  }
+
+  [aria-selected='true'] a {
+    background-color: var(--surface-subtle);
+  }
+
+  strong {
+    display: block;
+    font-size: 20px;
+    line-height: 1.25;
+  }
+
+  span {
+    display: block;
+    font-size: 16px;
+    line-height: 1.35;
+    color: var(--ink-secondary);
+  }
+}
+
+.term-results__note {
+  margin: 0;
+  padding: 14px 28px 28px;
+  font-size: 18px;
+  line-height: 1.4;
+}

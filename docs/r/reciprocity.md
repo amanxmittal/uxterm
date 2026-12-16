@@ -6,6 +6,9 @@ tags:
   - UX Laws & Psychology
   - Product Strategy
 description: "Encouraging users to carry out an action by offering an incentive"
+situations:
+  - "Give something free to get an email address"
+  - "Offer a gift before asking"
 ---
 
 #### Define

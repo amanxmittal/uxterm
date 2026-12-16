@@ -6,6 +6,9 @@ tags:
   - UI & Visual Design
   - Accessibility & Ethics
 description: "Adapting web pages for the capabilities of the device or browser used to view them"
+situations:
+  - "Serve a different layout to each device"
+  - "My site needs separate layouts for phone and desktop"
 ---
 
 #### Define

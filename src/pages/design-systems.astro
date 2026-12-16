@@ -1,0 +1,121 @@
+---
+import { render } from 'astro:content';
+import '@fontsource/gajraj-one/latin-400.css';
+import displayFont from '@fontsource/gajraj-one/files/gajraj-one-latin-400-normal.woff2?url';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import TermPager from '../components/TermPager.astro';
+import Workshop from '../components/PrintWorkshop/Workshop.jsx';
+import HandTest from '../components/PrintWorkshop/HandTest.jsx';
+import Motif from '../components/PrintWorkshop/Motif.jsx';
+import { DISCIPLINES } from '../data/disciplines';
+import { buildTermJsonLd, getTermPages } from '../lib/terms';
+import '../components/PrintWorkshop/workshop.scss';
+
+const pages = await getTermPages();
+const { entry, prevTerm, nextTerm } = pages.find((page) => page.slug === '/design-systems')!;
+const { Content } = await render(entry);
+const { title, slug, tags, description } = entry.data;
+const topic = tags[0];
+---
+
+<BaseLayout title={title} description={description} canonicalPath={slug} world="workshop">
+  <Fragment slot="head">
+    <link rel="preload" href={displayFont} as="font" type="font/woff2" crossorigin />
+    <script is:inline type="application/ld+json" set:html={JSON.stringify(buildTermJsonLd(entry))} />
+  </Fragment>
+
+  <main class="place workshop">
+    <section class="hero">
+      <div class="wrap">
+        <nav class="crumb" aria-label="Breadcrumb">
+          <a href="/">Glossary</a>
+          <span aria-hidden="true">/</span>
+          <a href={`/tags/${DISCIPLINES[topic].slug}`}>{topic}</a>
+        </nav>
+        <Workshop client:load>
+          <h1>Design Systems</h1>
+          <p class="hero__lede">Make each part once, use it everywhere, and change it in one place.</p>
+        </Workshop>
+      </div>
+    </section>
+
+    <section class="why" id="why">
+      <div class="wrap">
+        <h2>What’s inside one</h2>
+        <ul class="parts">
+          <li>
+            <span class="parts__art"><span class="parts__dye"></span></span>
+            <h3>The dye is a token</h3>
+            <p>One named value, such as your brand colour or the space between things.</p>
+          </li>
+          <li>
+            <span class="parts__art"><span class="block__wood"><Motif name="flower" /></span></span>
+            <h3>The block is a component</h3>
+            <p>One finished part, such as a button, that people use again and again.</p>
+          </li>
+          <li>
+            <span class="parts__art parts__art--row">
+              <Motif name="flower" /><Motif name="flower" /><Motif name="flower" />
+            </span>
+            <h3>The spacing is a guideline</h3>
+            <p>The shared rules for when to use each part, and when not to.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="use" id="use">
+      <div class="wrap">
+        <div class="copy">
+          <h2>Use it in your work</h2>
+          <p><strong>Do</strong> start small, with the colours, text styles and buttons you already repeat most.</p>
+          <p>
+            <strong>Don’t</strong> build a huge library and hope people will come. Build the parts that teams are
+            asking for now.
+          </p>
+          <p>
+            <strong>Watch out:</strong> when someone makes a one-off copy, like our hand-painted bag, ask
+            why. The system may be missing something they need.
+          </p>
+        </div>
+        <div class="compare">
+          <figure>
+            <figcaption>Before: four teams, four buttons</figcaption>
+            <div class="shelf-of-buttons" role="img" aria-label="Four save buttons that all look different">
+              <span class="odd odd--1">Save</span>
+              <span class="odd odd--2">SAVE</span>
+              <span class="odd odd--3">Save now</span>
+              <span class="odd odd--4">save</span>
+            </div>
+          </figure>
+          <figure>
+            <figcaption>After: one button, used four times</figcaption>
+            <div class="shelf-of-buttons" role="img" aria-label="Four matching save buttons">
+              {[1, 2, 3, 4].map(() => <span class="odd">Save</span>)}
+            </div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="test" id="test">
+      <div class="wrap">
+        <HandTest client:visible>
+          <h2>Curious? Do it by hand</h2>
+          <p>Feel what a change costs when there is no block and no shared dye.</p>
+        </HandTest>
+      </div>
+    </section>
+
+    <section class="more" id="more">
+      <div class="wrap">
+        <h2>Go deeper</h2>
+        <div class="more__body"><Content /></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="place-pager">
+    <TermPager prevTerm={prevTerm} nextTerm={nextTerm} topic={topic} />
+  </div>
+</BaseLayout>

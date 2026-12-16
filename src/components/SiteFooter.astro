@@ -23,32 +23,35 @@ const panelId = (letter: string) => `az-${letter === '#' ? 'number' : letter.toL
 
 <footer class="site-footer">
   <div class="site-footer__inner">
-    <div class="az" data-az>
-      <h2>Find another term</h2>
+    {/* The homepage lists every term itself. */}
+    {path !== '/' && (
+      <div class="az" data-az>
+        <h2>Find another term</h2>
 
-      <div class="az__letters" role="group" aria-label="Terms by first letter">
-        {groups.map(({ letter }) => (
-          <button
-            type="button"
-            aria-expanded={letter === openLetter ? 'true' : 'false'}
-            aria-controls={panelId(letter)}
-            aria-label={letter === '#' ? 'Terms starting with a number' : undefined}
-          >
-            {letter}
-          </button>
+        <div class="az__letters" role="group" aria-label="Terms by first letter">
+          {groups.map(({ letter }) => (
+            <button
+              type="button"
+              aria-expanded={letter === openLetter ? 'true' : 'false'}
+              aria-controls={panelId(letter)}
+              aria-label={letter === '#' ? 'Terms starting with a number' : undefined}
+            >
+              {letter}
+            </button>
+          ))}
+        </div>
+
+        {groups.map(({ letter, terms }) => (
+          <ul class="az__terms" id={panelId(letter)} hidden={letter !== openLetter}>
+            {terms.map((term) => (
+              <li>
+                <a href={term.slug} aria-current={term.slug === path ? 'page' : undefined}>{term.title}</a>
+              </li>
+            ))}
+          </ul>
         ))}
       </div>
-
-      {groups.map(({ letter, terms }) => (
-        <ul class="az__terms" id={panelId(letter)} hidden={letter !== openLetter}>
-          {terms.map((term) => (
-            <li>
-              <a href={term.slug} aria-current={term.slug === path ? 'page' : undefined}>{term.title}</a>
-            </li>
-          ))}
-        </ul>
-      ))}
-    </div>
+    )}
 
     <div class="site-footer__base">
       <nav aria-label="Topics">
@@ -228,8 +231,11 @@ const panelId = (letter: string) => `az-${letter === '#' ? 'number' : letter.toL
     }
   }
 
-  .site-footer__base {
+  .az + .site-footer__base {
     margin-top: clamp(40px, 6vw, 72px);
+  }
+
+  .site-footer__base {
     display: grid;
     gap: 28px 48px;
     align-items: end;

@@ -6,6 +6,10 @@ tags:
   - User Research
   - Product Strategy
 description: "An approach to design where user needs and desires are primary concerns"
+situations:
+  - "My boss doesn't listen to users"
+  - "Put users first"
+  - "The boss decides everything without asking users"
 ---
 
 #### Define

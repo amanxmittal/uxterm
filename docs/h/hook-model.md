@@ -6,6 +6,9 @@ tags:
   - UX Laws & Psychology
   - Product Strategy
 description: "A four-phase process that companies use to design habit-forming products and services"
+situations:
+  - "Why is this app addictive"
+  - "Make users come back every day"
 ---
 
 #### Define

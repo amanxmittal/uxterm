@@ -6,6 +6,10 @@ tags:
   - User Research
   - Product Strategy
 description: "A blanket term for all factors which influence the user's perception of a product or service"
+situations:
+  - "What is UX"
+  - "What does UX mean"
+  - "How people feel about the whole product"
 ---
 
 #### Define

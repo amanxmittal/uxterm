@@ -1,0 +1,70 @@
+---
+import Roof from './Roof.jsx';
+import Plate from '../HicksCanteen/Plate.jsx';
+import { DISHES } from '../HicksCanteen/dishes.js';
+import Prize from '../FittsFair/Prize.jsx';
+import Ring from '../FittsFair/Ring.jsx';
+import Goods from '../AnchorMarket/Goods.jsx';
+import Grocery from '../SortingShop/Grocery.jsx';
+import Product from '../PrintWorkshop/Product.jsx';
+import { getTerms } from '../../lib/terms';
+
+// Left to right along the street. Add a shop here when its page is ready.
+const SHOPS = [
+  { id: 'canteen', slug: '/hicks-law', invite: 'Order lunch' },
+  { id: 'fair', slug: '/fitts-law', invite: 'Throw a ring' },
+  { id: 'market', slug: '/anchoring', invite: 'Bargain for a rug' },
+  { id: 'grocer', slug: '/card-sorting', invite: 'Stock the shelves' },
+  { id: 'workshop', slug: '/design-systems', invite: 'Print some cloth' },
+];
+
+const terms = await getTerms();
+const dish = (name: string) => DISHES.find((d) => d.name === name)!;
+---
+
+<ul class="street">
+  {SHOPS.map(({ id, slug, invite }) => {
+    const term = terms.find((t) => t.slug === slug)!;
+    return (
+      <li>
+        <a href={slug} class={`shop shop--${id}`}>
+          <Roof shop={id} />
+          <h3 class="shop__sign">{term.title.split(' & ')[0]}</h3>
+          <div class="shop__window" aria-hidden="true">
+            <div class="shop__awning" />
+            <div class="shop__goods">
+              {id === 'canteen' && ['Veg thali', 'Masala dosa', 'Idli sambar'].map((name) => <Plate dish={dish(name)} />)}
+              {id === 'fair' && (
+                <>
+                  <Prize name="pot" />
+                  <span class="ringed"><Prize name="elephant" /><Ring /></span>
+                  <Prize name="top" />
+                </>
+              )}
+              {id === 'market' && (
+                <>
+                  <Goods name="rug" />
+                  <span class="price"><s>₹2,400</s> ₹900</span>
+                  <Goods name="lamp" />
+                </>
+              )}
+              {id === 'grocer' && ['milk', 'tomato', 'bread', 'mango', 'rice', 'cheese'].map((name) => <Grocery name={name} />)}
+              {id === 'workshop' && (
+                <>
+                  <Product name="scarf" block="sun" dye="indigo" />
+                  <Product name="shirt" block="flower" dye="madder" />
+                  <Product name="bag" block="paisley" dye="leaf" />
+                </>
+              )}
+            </div>
+            <div class="shop__shutter" />
+          </div>
+          <div class="shop__step">
+            <strong>{invite}</strong>
+            <span>{term.summary}</span>
+          </div>
+        </a>
+      </li>
+    );
+  })}
+</ul>

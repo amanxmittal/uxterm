@@ -6,6 +6,9 @@ tags:
   - UI & Visual Design
   - UX Laws & Psychology
 description: "The implied relationships between controls and their effects"
+situations:
+  - "Which switch controls which light"
+  - "Controls don't match what they do"
 ---
 
 #### Define

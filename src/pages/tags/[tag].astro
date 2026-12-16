@@ -1,234 +1,268 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import PosterArtwork from '../../components/PosterArtwork/index.jsx';
-import { getTerms } from '../../lib/terms';
-import { DISCIPLINES, getDisciplineTheme } from '../../data/disciplines';
+import Signboard from '../../components/Signboard.astro';
+import { FLAGSHIP_SLUGS, SITE_URL, getTerms } from '../../lib/terms';
+import { DISCIPLINES } from '../../data/disciplines';
+import '../../styles/topics.scss';
 
 export function getStaticPaths() {
-  return Object.entries(DISCIPLINES).map(([label, meta]) => ({
+  return Object.entries(DISCIPLINES).map(([name, meta]) => ({
     params: { tag: meta.slug },
-    props: { label, meta },
+    props: { name, meta },
   }));
 }
 
-const { label, meta } = Astro.props;
-const terms = (await getTerms()).filter((t) => t.tags.includes(label));
-const theme = getDisciplineTheme(label);
+const { name, meta } = Astro.props;
+const terms = (await getTerms()).filter((term) => term.tags.includes(name));
+const start = meta.start.map((slug) => terms.find((term) => term.slug === slug)!);
+const others = terms.filter((term) => !start.includes(term));
+// A term's first tag is its home. The rest are listed by name only, to keep the lane short.
+const atHome = others.filter((term) => term.tags[0] === name);
+const visiting = others.filter((term) => term.tags[0] !== name);
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'CollectionPage',
+      name,
+      description: meta.description,
+      url: `${SITE_URL}/tags/${meta.slug}`,
+      isPartOf: { '@id': `${SITE_URL}/#website` },
+      mainEntity: {
+        '@type': 'ItemList',
+        itemListElement: [...start, ...atHome, ...visiting].map((term, i) => ({
+          '@type': 'ListItem',
+          position: i + 1,
+          name: term.title,
+          url: `${SITE_URL}${term.slug}`,
+        })),
+      },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Topics', item: `${SITE_URL}/tags` },
+        { '@type': 'ListItem', position: 2, name, item: `${SITE_URL}/tags/${meta.slug}` },
+      ],
+    },
+  ],
+};
 ---
 
 <BaseLayout
-  title={`${label} (${terms.length} Concepts)`}
-  description={meta.description}
+  title={`${name}: ${terms.length} Terms Explained`}
+  description={`${meta.description} ${terms.length} terms explained in plain words, with three to start from.`}
   canonicalPath={`/tags/${meta.slug}`}
   activeNav="topics"
+  world={meta.slug}
 >
-  <main class="tag-detail-page">
-    <a href="/tags" class="back-link">← All UX Disciplines</a>
+  <script is:inline slot="head" type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
 
-    <header class="tag-detail-header">
-      <div class="tag-detail-title-row">
-        <h1 class="tag-detail-title">{label}</h1>
-        <span class="tag-detail-count">{terms.length} concepts</span>
-      </div>
-      <p class="tag-detail-desc">{meta.description}</p>
-      <a
-        href={`/practice?topic=${encodeURIComponent(label)}`}
-        class="practice-cta"
-      >
-        Practice {label} Flashcards →
-      </a>
-    </header>
+  <main class="lane">
+    <nav class="crumb" aria-label="Breadcrumb">
+      <a href="/tags">Topics</a>
+    </nav>
 
-    <section class="poster-grid" aria-label={`${label} concept posters`}>
-      {terms.map((term, idx) => {
-        const plateNumber = String(idx + 1).padStart(3, '0');
-        return (
-          <a href={term.slug} class="poster-card">
-            <div
-              class="poster-plate"
-              style={`background-color: ${theme.posterBg}; color: ${theme.posterInk};`}
-            >
-              <div class="plate-meta">
-                <span class="plate-no">NO. {plateNumber}</span>
-                <span class="plate-label" style={`color: ${theme.posterMuted};`}>
-                  {theme.shortLabel}
-                </span>
-              </div>
-              <div class="plate-art">
-                <PosterArtwork
-                  id={term.id}
-                  title={term.title}
-                  plateNumber={plateNumber}
-                  accent={theme.posterAccent}
-                  ink={theme.posterInk}
-                  muted={theme.posterMuted}
-                />
-              </div>
-            </div>
-            <div class="poster-body">
-              <h2 class="poster-title">{term.title}</h2>
-              <p class="poster-summary">{term.summary}</p>
-            </div>
-          </a>
-        );
-      })}
+    <Signboard title={name} />
+
+    <div class="lane__intro">
+      <p>{meta.description}</p>
+      <a class="lane__practice" href={`/practice?topic=${meta.slug}`}>Practise this topic</a>
+    </div>
+
+    <section>
+      <h2>Start with these three</h2>
+      <ol class="start">
+        {start.map((term) => (
+          <li>
+            <a href={term.slug}>
+              <strong>{term.title}</strong>
+              <span>{term.summary}</span>
+              {FLAGSHIP_SLUGS.includes(term.slug) && <em>You can play this one</em>}
+            </a>
+          </li>
+        ))}
+      </ol>
     </section>
+
+    <section>
+      <h2>Then explore the lane</h2>
+      <ul class="terms">
+        {atHome.map((term) => (
+          <li>
+            <a href={term.slug}>{term.title}</a>
+            <p>{term.summary}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    {visiting.length > 0 && (
+      <section>
+        <h2>Useful here too</h2>
+        <ul class="names">
+          {visiting.map((term) => <li><a href={term.slug}>{term.title}</a></li>)}
+        </ul>
+      </section>
+    )}
   </main>
 </BaseLayout>
 
 <style lang="scss">
-  .tag-detail-page {
-    max-width: 1280px;
+  .lane {
+    max-width: 1320px;
     margin: 0 auto;
-    padding: 32px clamp(16px, 3vw, 32px) 84px;
-  }
+    padding: 4px clamp(16px, 3vw, 32px) clamp(56px, 7vw, 96px);
+    font-size: 18px;
+    line-height: 1.45;
 
-  .back-link {
-    display: inline-block;
-    margin-bottom: 14px;
-    font-size: 13.5px;
-    font-weight: 600;
-    color: var(--ink-muted);
-    text-decoration: none;
+    a {
+      color: inherit;
+    }
 
-    &:hover {
-      color: var(--accent-text);
+    h2,
+    p,
+    ul,
+    ol {
+      margin: 0;
+      padding: 0;
+    }
+
+    ul,
+    ol {
+      list-style: none;
+    }
+
+    section {
+      padding-top: clamp(44px, 5.5vw, 72px);
+    }
+
+    h2 {
+      margin-bottom: 22px;
+      font-size: clamp(27px, 2.8vw, 36px);
+      line-height: 1.1;
+      font-weight: 700;
+      letter-spacing: -0.015em;
     }
   }
 
-  .tag-detail-header {
-    max-width: 72ch;
-    margin-bottom: 30px;
+  .crumb a {
+    display: inline-block;
+    margin-bottom: 8px;
+    padding: 9px 0;
+    font-size: 17px;
+    font-weight: 600;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+      text-underline-offset: 5px;
+    }
   }
 
-  .tag-detail-title-row {
+  .lane__intro {
+    margin-top: clamp(24px, 3vw, 40px);
     display: flex;
     flex-wrap: wrap;
-    align-items: baseline;
-    gap: 12px;
-    margin-bottom: 10px;
-  }
-
-  .tag-detail-title {
-    margin: 0;
-    font-family: var(--font-display);
-    font-size: clamp(2rem, 4vw, 2.85rem);
-    line-height: 1.1;
-    letter-spacing: -0.025em;
-    color: var(--ink-primary);
-  }
-
-  .tag-detail-count {
-    font-family: var(--font-sans);
-    font-size: 12.5px;
-    color: var(--ink-muted);
-  }
-
-  .tag-detail-desc {
-    margin: 0 0 18px;
-    font-size: 16px;
-    line-height: 1.6;
-    color: var(--ink-secondary);
-  }
-
-  .practice-cta {
-    display: inline-flex;
     align-items: center;
-    height: 40px;
-    padding: 0 16px;
-    border-radius: var(--radius-md);
+    justify-content: space-between;
+    gap: 20px 48px;
+
+    p {
+      max-width: 26em;
+      font-size: clamp(22px, 2.4vw, 31px);
+      line-height: 1.25;
+      font-weight: 700;
+      text-wrap: pretty;
+    }
+  }
+
+  .lane .lane__practice {
+    min-height: 52px;
+    padding: 0 26px;
+    border-radius: 999px;
     background-color: var(--ink-primary);
     color: var(--surface-canvas);
+    display: inline-flex;
+    align-items: center;
+    font-weight: 700;
     text-decoration: none;
-    font-size: 13.5px;
-    font-weight: 600;
-
-    &:hover {
-      opacity: 0.9;
-    }
-  }
-
-  .poster-grid {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 20px;
-
-    @media (min-width: 620px) {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    @media (min-width: 960px) {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
-  }
-
-  .poster-card {
-    display: flex;
-    flex-direction: column;
-    border-radius: var(--radius-poster);
-    border: 1px solid var(--border-hairline);
-    background-color: var(--surface-elevated);
-    overflow: hidden;
-    text-decoration: none;
-    color: inherit;
-    transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease;
+    transition: transform 0.2s cubic-bezier(0.2, 0.9, 0.2, 1);
 
     &:hover {
       transform: translateY(-2px);
-      border-color: var(--accent-fill);
+    }
+  }
 
-      .poster-title {
-        color: var(--accent-text);
+  .start {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+    gap: 14px;
+
+    a {
+      height: 100%;
+      min-height: 220px;
+      padding: 24px 24px 26px;
+      border-radius: 14px;
+      background-color: var(--surface-elevated);
+      text-decoration: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    strong {
+      font-size: clamp(32px, 3.4vw, 44px);
+      line-height: 1;
+      font-weight: 800;
+      font-stretch: 80%;
+      letter-spacing: -0.01em;
+      transition: font-stretch 0.45s cubic-bezier(0.2, 0.9, 0.2, 1);
+    }
+
+    a:hover strong {
+      font-stretch: 96%;
+    }
+
+    em {
+      margin-top: auto;
+      font-style: normal;
+      font-weight: 700;
+    }
+  }
+
+  .terms {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr));
+    gap: 26px 48px;
+
+    a {
+      display: inline-block;
+      padding: 4px 0;
+      font-size: 23px;
+      line-height: 1.2;
+      font-weight: 700;
+      text-decoration: none;
+
+      &:hover {
+        text-decoration: underline;
+        text-decoration-thickness: 2px;
+        text-underline-offset: 5px;
       }
     }
   }
 
-  .poster-plate {
-    padding: 16px 18px 14px;
+  .names {
     display: flex;
-    flex-direction: column;
-    gap: 8px;
-  }
+    flex-wrap: wrap;
+    gap: 0 28px;
 
-  .plate-meta {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-  }
-
-  .plate-no {
-    font-family: var(--font-sans);
-    font-size: 11px;
-    letter-spacing: 0.05em;
-  }
-
-  .plate-label {
-    font-size: 11.5px;
-    font-weight: 600;
-  }
-
-  .plate-art {
-    width: 100%;
-    height: 112px;
-  }
-
-  .poster-body {
-    padding: 18px 18px 20px;
-  }
-
-  .poster-title {
-    margin: 0 0 6px;
-    font-family: var(--font-display);
-    font-size: 18px;
-    line-height: 1.25;
-    color: var(--ink-primary);
-    transition: color 0.15s ease;
-  }
-
-  .poster-summary {
-    margin: 0;
-    font-size: 14px;
-    line-height: 1.5;
-    color: var(--ink-secondary);
+    a {
+      display: inline-block;
+      padding: 9px 0;
+      font-weight: 600;
+      text-underline-offset: 5px;
+    }
   }
 </style>

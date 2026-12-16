@@ -6,6 +6,10 @@ tags:
   - UI & Visual Design
   - Accessibility & Ethics
 description: "Related, but often confused, concepts which affect the user's ability to consume text content"
+situations:
+  - "The text is hard to read"
+  - "Is the font clear enough"
+  - "People don't read the paragraphs"
 ---
 
 #### Define

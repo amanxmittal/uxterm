@@ -6,6 +6,9 @@ tags:
   - Testing & Validation
   - User Research
 description: "Disposable interface mock-ups, sketched on paper for quick iteration and experimentation"
+situations:
+  - "Test an idea with pen and paper"
+  - "Sketch screens by hand"
 ---
 
 #### Define

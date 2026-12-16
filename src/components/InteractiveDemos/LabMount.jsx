@@ -1,5 +1,4 @@
 import React from 'react';
-import FittsLawDemo from './FittsLawDemo';
 import GestaltDemo from './GestaltDemo';
 import ContrastDemo from './ContrastDemo';
 import ChunkingLab from './ChunkingLab';
@@ -8,8 +7,6 @@ import TypographyScaleLab from './TypographyScaleLab';
 
 export default function LabMount({ termId }) {
   switch (termId) {
-    case 'fitts-law':
-      return <FittsLawDemo />;
     case 'gestalt-laws-of-grouping':
       return <GestaltDemo />;
     case 'web-accessibility':

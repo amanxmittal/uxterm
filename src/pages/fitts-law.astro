@@ -1,0 +1,132 @@
+---
+import { render } from 'astro:content';
+import '@fontsource/shrikhand/latin-400.css';
+import displayFont from '@fontsource/shrikhand/files/shrikhand-latin-400-normal.woff2?url';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import TermPager from '../components/TermPager.astro';
+import RingToss from '../components/FittsFair/RingToss.jsx';
+import PlateTest from '../components/FittsFair/PlateTest.jsx';
+import HandPath from '../components/FittsFair/HandPath.astro';
+import { DISCIPLINES } from '../data/disciplines';
+import { buildTermJsonLd, getTermPages } from '../lib/terms';
+import '../components/FittsFair/fair.scss';
+
+const pages = await getTermPages();
+const { entry, prevTerm, nextTerm } = pages.find((page) => page.slug === '/fitts-law')!;
+const { Content } = await render(entry);
+const { title, slug, tags, description } = entry.data;
+const topic = tags[0];
+---
+
+<BaseLayout title={title} description={description} canonicalPath={slug} world="fair">
+  <Fragment slot="head">
+    <link rel="preload" href={displayFont} as="font" type="font/woff2" crossorigin />
+    <script is:inline type="application/ld+json" set:html={JSON.stringify(buildTermJsonLd(entry))} />
+  </Fragment>
+
+  <main class="place fair">
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero__copy">
+          <nav class="crumb" aria-label="Breadcrumb">
+            <a href="/">Glossary</a>
+            <span aria-hidden="true">/</span>
+            <a href={`/tags/${DISCIPLINES[topic].slug}`}>{topic}</a>
+          </nav>
+          <h1>Fitts’s <span>Law</span></h1>
+          <p class="hero__lede">The smaller and farther away something is, the longer it takes to hit.</p>
+          <p class="hero__tip">
+            In design: make important buttons big, and put them close to where the hand already is.
+          </p>
+        </div>
+        <RingToss client:load />
+      </div>
+    </section>
+
+    <section class="why" id="why">
+      <div class="wrap">
+        <div class="copy">
+          <h2>Why it happens</h2>
+          <p>
+            Your hand makes one quick move toward the target, then small corrections to land on it.
+          </p>
+          <p>
+            A big target forgives a rough landing. A small one needs more corrections, and each one
+            takes time. A longer throw also lands less exactly, so it needs more fixing too.
+          </p>
+        </div>
+        <div class="paths">
+          <figure>
+            <HandPath />
+            <figcaption>Big target: one move and you’re there</figcaption>
+          </figure>
+          <figure>
+            <HandPath small />
+            <figcaption>Small target: one move, then corrections</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="use" id="use">
+      <div class="wrap">
+        <div class="copy">
+          <h2>Use it in your designs</h2>
+          <p><strong>Do</strong> make the whole row, card or label tappable, not only the icon inside it.</p>
+          <p>
+            <strong>Don’t</strong> put Delete right beside Save. Being easy to reach is bad news for a
+            button people will regret.
+          </p>
+          <p>
+            <strong>Watch out:</strong> bigger isn’t always better. If every button is huge, they get
+            farther apart and nothing stands out.
+          </p>
+        </div>
+        <div class="compare">
+          <figure>
+            <figcaption>Before: only the box works</figcaption>
+            <div class="setting" role="img" aria-label="A setting where only the small checkbox can be tapped">
+              <span>Email me offers</span>
+              <span class="setting__box setting__box--live"></span>
+            </div>
+          </figure>
+          <figure>
+            <figcaption>After: the whole row works</figcaption>
+            <div
+              class="setting setting--live"
+              role="img"
+              aria-label="The same setting where the whole row can be tapped"
+            >
+              <span>Email me offers</span>
+              <span class="setting__box"></span>
+            </div>
+          </figure>
+          <p class="compare__key"><span class="compare__swatch"></span> The part you can tap</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="test" id="test">
+      <div class="wrap">
+        <PlateTest client:visible>
+          <h2>Curious? Try the 1954 test</h2>
+          <p>
+            Psychologist Paul Fitts timed people tapping a pen-like stylus between two metal plates.
+            In another round they moved discs from pin to pin, which is nearly a ring toss.
+          </p>
+        </PlateTest>
+      </div>
+    </section>
+
+    <section class="more" id="more">
+      <div class="wrap">
+        <h2>Go deeper</h2>
+        <div class="more__body"><Content /></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="place-pager">
+    <TermPager prevTerm={prevTerm} nextTerm={nextTerm} topic={topic} />
+  </div>
+</BaseLayout>

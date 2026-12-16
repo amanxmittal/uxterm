@@ -6,6 +6,9 @@ tags:
   - UX Laws & Psychology
   - Product Strategy
 description: "The opportune moment when users are most susceptible to relevant, persuasive messages."
+situations:
+  - "When to show a message"
+  - "Best moment to ask for a review or a notification"
 ---
 
 #### Define

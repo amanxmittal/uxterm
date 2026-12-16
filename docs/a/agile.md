@@ -5,6 +5,10 @@ title: Agile
 tags:
   - Product Strategy
 description: "An iterative, incremental and highly flexible approach to designing and developing digital products"
+situations:
+  - "Work in short sprints"
+  - "Requirements keep changing during the project"
+  - "How design fits with developers' sprints"
 ---
 
 #### Define

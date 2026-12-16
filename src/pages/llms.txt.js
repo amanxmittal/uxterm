@@ -18,7 +18,7 @@ export async function GET() {
 
 Website: ${SITE_URL}
 All entries in one file: ${SITE_URL}/llms-full.txt
-Practice cards and quiz: ${SITE_URL}/practice
+Practice with everyday situations: ${SITE_URL}/practice
 
 ## Topics
 

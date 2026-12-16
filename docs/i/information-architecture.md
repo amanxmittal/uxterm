@@ -5,6 +5,10 @@ title: Information Architecture
 tags:
   - Information Architecture
 description: "The organisation of a set of information to maximise the ease of locating each piece of information"
+situations:
+  - "Structure a large website"
+  - "Plan the navigation"
+  - "Where should this page live"
 ---
 
 #### Define

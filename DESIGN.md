@@ -9,7 +9,7 @@ typography:
 # Design System: UX Terms
 
 ## The Idea
-A bazaar. Flagship terms are places (Hick's Law is a canteen), the homepage will be the street, and the header, footer and search take the colours of wherever you are. The roadmap is in `REVAMP-PLAN.md`.
+A bazaar. Flagship terms are places (Hick's Law is a canteen), the homepage is the street, and the header, footer and search take the colours of wherever you are. The roadmap is in `REVAMP-PLAN.md`.
 
 ## Typeface
 - Anek Latin for everything on the shared site, through `--font-site`. `--font-display` and `--font-sans` point to it.
@@ -28,7 +28,18 @@ A bazaar. Flagship terms are places (Hick's Law is a canteen), the homepage will
 - Interactive targets are at least 44px. Text contrast is at least 4.5:1.
 
 ## Flagship Term Pages
-- Each flagship term gets its own visual world drawn from a real-life scene that explains the idea. Hick's Law is a Delhi canteen (`src/components/HicksCanteen/`): pink and maroon, Rozha One for display, Mukta for text, dishes drawn from simple shapes.
+- Each flagship term gets its own visual world drawn from a real-life scene that explains the idea. Hick's Law is a Delhi canteen (`src/components/HicksCanteen/`): pink and maroon, Rozha One for display, Mukta for text, dishes drawn from simple shapes. Fitts's Law is a ring toss stall (`src/components/FittsFair/`): sky blue by day and indigo by night, Shrikhand for display, Anek Latin for text. Anchoring is a street market (`src/components/AnchorMarket/`): tangerine by day and plum by night, Rakkas for display. Card Sorting is a corner grocery (`src/components/SortingShop/`): leaf green by day and bottle green by night, Modak for display. Design Systems is a block-printing workshop (`src/components/PrintWorkshop/`): lilac by day and violet by night, Gajraj One for display.
+
+The homepage is the street itself (`src/components/Street/`): yellow by day, deep teal by night, with the shops always lit. Each shop borrows the paints, sign lettering and goods of its own page. To open a new shop, add it to `SHOPS` in `Street.astro`, draw its roof in `Roof.jsx`, add its paints in `street.scss`, and make a small sign font in `public/fonts/signs/` holding only the letters on the sign.
+
+Search accepts a problem as well as a name. Each term lists everyday `situations` in its frontmatter, in the words a visitor would use. Ranking lives in `src/lib/searchTerms.js`.
+
+Topics is a signpost on the same street: seven arrow boards, each asking the question its lane answers. A lane page uses its topic's paints, names three terms to start with, then lists the rest. Edit the questions and starting terms in `src/data/disciplines.js`.
+
+Practice is a parrot that picks cards (`src/components/ParrotCards/`): vermilion by day, wine by night. Cards live in `src/data/practiceCards.js`. Each gives an everyday situation, the right term, two wrong ones and a one-line reason. A wrong answer must be clearly wrong to someone who knows the terms, and every topic needs at least eight cards.
+- New worlds start from `src/styles/place.scss` (`.place`, loaded with `@use` from the world's own file), which holds the shared structure: buttons, two-column sections, the optional test, the reading section and the pager. Set `--display` and the colours in the world's own file. The canteen predates it and keeps its own copy.
+- Use a different action and opening layout for each world: choose (canteen), aim (fair), slide (market), carry (grocery), change (workshop).
+- Never invent visitor data. Compare people with themselves, with a published study or with named example characters.
 - A world sets its own colour variables on its root class (`.canteen`) with a matching `html[data-theme='dark']` block. Shared chrome (header, footer, pager) keeps the semantic tokens above.
 - One main activity per page. Everything else must make sense without being played.
 - Fonts are self-hosted through `@fontsource` packages, Latin subset only.

@@ -6,6 +6,10 @@ tags:
   - User Research
   - Product Strategy
 description: "A technique to generate spontaneous ideas around a specific problem"
+situations:
+  - "We need new ideas"
+  - "Run an ideas workshop with the team"
+  - "We are stuck and out of ideas"
 ---
 
 #### Define

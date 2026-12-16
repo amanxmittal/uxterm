@@ -6,6 +6,9 @@ tags:
   - Testing & Validation
   - User Research
 description: "How easy — or hard — it is to use a site"
+situations:
+  - "Is my design easy to use"
+  - "How to measure ease of use"
 ---
 
 #### Define

@@ -5,32 +5,52 @@ title: Fitts's Law
 tags:
   - UX Laws & Psychology
   - UI & Visual Design
-description: "The size and distance of a target affects the time required to move to it"
+summary: "The smaller and farther away something is, the longer it takes to hit"
+description: "Fitts's Law says the time to reach a target depends on its size and distance. In design, make important buttons big and place them close to where the hand already is."
+situations:
+  - "The button is too small"
+  - "Hard to tap on a phone"
+  - "People keep tapping the wrong thing"
+  - "How big should a button be"
+  - "Where should I put the button"
 ---
 
-#### Define
+### Where it comes from
 
-**The size and distance of a target affects the time required to move to it**
+Paul Fitts published the experiments in 1954. People tapped between two plates, moved discs from pin to pin and moved pins between holes. In each task, the harder the aim, the longer the movement took.
 
-Devised by psychologist Paul Fitts in 1954, this law states that the time needed to make a single movement to a resting position over a target is influenced by the distance between the starting point and the target, and the size of the target. For example, moving a mouse pointer to rest on a large button a short distance away will take less time than moving the pointer to a smaller button at a greater distance.
+### The formula
 
-Fitts's Law has been shown to work in a wide range of conditions and using different parts of the body, for example hands, feet, eyes, and head- mounted sights. It also works with different input devices and in various physical environments.
+`MT = a + b × log2(2D / W)`
 
-Faster movement speeds and/or smaller targets will reduce accuracy. Designers can make targets larger or closer to decrease the time needed to move to them, but care should be taken to ensure the benefits of these changes don't cause other usability problems.
+MT is the time to move, D is the distance to the target and W is its width. The letters a and b are measured for each person and device. Doubling the distance costs the same as halving the width. Newer research often uses a slightly different version, `log2(D / W + 1)`.
 
-#### In Practice & Interviews
+### Screen edges are easy targets
 
-* **Example:** Placing the primary 'Send' or 'Add to Cart' button full-width at the bottom thumb zone on mobile instead of a tiny 24px icon in the top-left corner.
-* **In an interview:** State the formula's practical takeaway: acquisition time drops as target size increases and distance shrinks—crucial for mobile thumb reach and destructive-action spacing.
+A mouse pointer stops at the edge of the screen, so you can't overshoot something placed there. That makes corners and edges quick to hit with a mouse. It doesn't work the same way for a finger on a touchscreen.
 
-#### Related Terms
+### When it does not fit
+
+* People have to find the target first. Searching and deciding take their own time.
+* People use a keyboard, voice or a switch, so there is nothing to aim at.
+* The movement is a long scroll or a drawn path, not a single aimed move.
+
+### An example
+
+A shopping app puts Add to cart in a full-width button near the bottom of the phone screen. It is large and close to the thumb, so it is quicker to hit than a small icon in the top corner.
+
+### In an interview
+
+Explain that bigger and closer targets are faster to hit. Then show the other side: give risky actions like Delete some distance from common ones, and keep touch targets large enough for people with less steady hands.
+
+### Related terms
 
 * [Hick's Law](/hicks-law)
 * [Mobile-First Design](/mobile-first-design)
 * [Affordance](/affordance)
 
-#### Resources
+### Resources
 
-* 📃 [Fitts's Law](https://en.wikipedia.org/wiki/Fitts's_law) - Wikipedia
-* 📃 [Improving Usability with Fitts's Law](https://www.nngroup.com/articles/fitts-law/) - Nielsen Norman Group
-* 📃 [When You Shouldn't Use Fitts's Law To Measure User Experience](https://www.smashingmagazine.com/2012/12/fittss-law-and-user-experience/) - Smashing Magazine
+* [Fitts's Law and Its Applications in UX](https://www.nngroup.com/articles/fitts-law/), Nielsen Norman Group
+* [When You Shouldn't Use Fitts's Law To Measure User Experience](https://www.smashingmagazine.com/2012/12/fittss-law-and-user-experience/), Smashing Magazine
+* [Fitts's law](https://en.wikipedia.org/wiki/Fitts's_law), Wikipedia

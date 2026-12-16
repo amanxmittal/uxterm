@@ -6,6 +6,9 @@ tags:
   - Testing & Validation
   - Product Strategy
 description: "The practice of creating a design in which every decision is driven by empirical findings on user preferences, goals and behaviours"
+situations:
+  - "Use analytics to make design decisions"
+  - "Stakeholders want numbers, not opinions"
 ---
 
 #### Define

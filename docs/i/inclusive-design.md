@@ -7,6 +7,10 @@ description: Designing products usable by the widest possible range of people ac
 tags:
   - Accessibility & Ethics
   - UI & Visual Design
+situations:
+  - "Design for people with disabilities"
+  - "Design for different ages, languages and abilities"
+  - "Meet accessibility guidelines"
 ---
 
 #### Define

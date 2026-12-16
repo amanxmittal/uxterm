@@ -6,6 +6,9 @@ tags:
   - UI & Visual Design
   - Information Architecture
 description: "A methodology for designing interfaces by designing elements and their combinations rather than pages"
+situations:
+  - "Break an interface into small parts"
+  - "How to organise components"
 ---
 
 #### Define

@@ -12,6 +12,8 @@ const terms = defineCollection({
     summary: z.string().optional(),
     /** Used for search engines and link previews. */
     description: z.string(),
+    /** Everyday problems this term answers, in a visitor's words. Used by search. */
+    situations: z.array(z.string()).default([]),
   }),
 });
 

@@ -7,6 +7,10 @@ description: Small, single-purpose interactive details that communicate system f
 tags:
   - UI & Visual Design
   - UX Laws & Psychology
+situations:
+  - "Add small animations and feedback"
+  - "Did my tap work"
+  - "Like button animation"
 ---
 
 #### Define

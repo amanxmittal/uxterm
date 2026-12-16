@@ -6,6 +6,9 @@ tags:
   - UX Laws & Psychology
   - Information Architecture
 description: "The concepts and thought processes which define a user's understanding of a system's functions or structure"
+situations:
+  - "Users expect it to work differently"
+  - "It doesn't work the way people think"
 ---
 
 #### Define

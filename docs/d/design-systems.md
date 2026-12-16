@@ -2,37 +2,61 @@
 id: design-systems
 slug: /design-systems
 title: Design Systems & Design Tokens
-summary: "A shared ecosystem of design tokens, reusable UI components, and documentation that scales consistent product experiences"
-description: A single source of truth combining reusable UI components, design tokens, accessibility rules, and usage guidelines across teams.
+summary: "Make each part once, use it everywhere, and change it in one place"
+description: "A design system is a shared set of design tokens, reusable components and guidelines. Teams build products from the same parts, so one change can update every screen."
 tags:
   - UI & Visual Design
   - Information Architecture
+situations:
+  - "Every screen looks different"
+  - "Our buttons are inconsistent"
+  - "Change a colour everywhere at once"
+  - "Keep teams consistent"
 ---
 
-#### Define
+### What a design token is
 
-**A shared ecosystem of design tokens, reusable UI components, and documentation that scales consistent product experiences**
+A token is a design choice with a name. Instead of typing a colour code on every screen, you give it a name and use the name.
 
-A design system goes beyond a static style guide or UI kit. It connects design tools and production code through shared **design tokens** (named variables for color, typography, spacing, radius, and elevation) and documented, accessible UI components.
+`--color-action: #2b2f9e`
 
-A mature design system typically includes:
+Change the value once, and everything that uses the name follows. Tokens can hold colours, spacing, text sizes, corner sizes and more.
 
-* **Design Tokens:** Platform-agnostic values (e.g., `--color-surface-primary`, `--space-4`) that power light/dark themes and multi-brand theming.
-* **Component Library:** Interactive building blocks (buttons, inputs, modals, tables) with defined states, variants, and keyboard/ARIA behavior.
-* **Usage Guidelines & Governance:** Clear Do/Don't rules, content standards, and contribution workflows so teams know when to reuse vs. extend patterns.
+### Style guide, pattern library or design system
 
-#### In Practice & Interviews
+* **Style guide:** rules for how things look and sound, such as colours, logos and tone of voice.
+* **Pattern library:** a collection of reusable interface parts.
+* **Design system:** both of these, plus the tokens, the code, the guidance and the people who look after it.
 
-* **Example:** Updating a primary brand color token once in a design system so 40+ product screens, Figma libraries, and dark-mode contrast pairs update consistently in one release.
-* **In an interview:** Explain how design systems accelerate velocity *and* accessibility—baked-in focus states, contrast tokens, and ARIA patterns prevent teams from reinventing basics on every feature.
+People mix these names up, so ask what someone means by them.
 
-#### Related Terms
+### What it costs
+
+A design system is a product, not a one-time project. Someone has to fix it, document it, answer questions and decide what goes in. Without that care, teams slowly stop trusting it and go back to making their own parts.
+
+### When you may not need one
+
+* You have one small product and one or two people designing it.
+* The product is still changing shape every week.
+* A ready-made public system already covers what you need.
+
+### An example
+
+A bank changes its main blue because the old one was hard to read on white. The colour is a token, so the team changes one value and checks the result. Every screen that uses the token gets the new blue in the next release.
+
+### In an interview
+
+Don't only list components. Explain the problem the system solved, how you got other teams to use it, and how you decided what to add or refuse. Mention accessibility too: fix focus, contrast or keyboard use once in a component, and every product that uses it benefits.
+
+### Related terms
 
 * [Atomic Design](/atomic-design)
 * [Pattern Library](/pattern-library)
 * [Modular Scale](/modular-scale)
 
-#### Resources
+### Resources
 
-* 🧑‍💻 [Design Systems](https://www.designsystems.com/) - Figma
-* 📃 [Atomic Design](https://bradfrost.com/blog/post/atomic-web-design/) - Brad Frost
+* [Design Systems 101](https://www.nngroup.com/articles/design-systems-101/), Nielsen Norman Group
+* [Atomic Design](https://atomicdesign.bradfrost.com/), Brad Frost
+* [GOV.UK Design System](https://design-system.service.gov.uk/), a public system you can explore
+* [Design Tokens Community Group](https://www.designtokens.org/), the group behind a shared token format

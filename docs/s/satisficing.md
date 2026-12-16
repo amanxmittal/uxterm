@@ -5,6 +5,9 @@ title: Satisficing
 tags:
   - UX Laws & Psychology
 description: "In decision-making, this term indicates when the option that is 'good enough' is chosen over a better path, which require more time or effort to discover."
+situations:
+  - "People pick the first good enough option"
+  - "Users don't compare everything"
 ---
 
 #### Define

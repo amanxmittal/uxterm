@@ -6,6 +6,9 @@ tags:
   - UX Laws & Psychology
   - UI & Visual Design
 description: "When choosing between two equivalent options, the simplest should be selected"
+situations:
+  - "Choose the simpler of two designs"
+  - "Remove what isn't needed"
 ---
 
 #### Define
