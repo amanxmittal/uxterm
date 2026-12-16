@@ -24,6 +24,7 @@ const PAINTS = {
   market: ['#ff9a2e', '#2e0a3c'],
   grocer: ['#4cc973', '#062818'],
   workshop: ['#c4a5ff', '#21104d'],
+  kitchen: ['#54d1c2', '#4a0d12'],
   street: ['#ffd028', '#0b3434'],
   parrot: ['#ff6a4d', '#2a0712'],
 };
@@ -35,6 +36,7 @@ const SIGN_FONTS = {
   market: 'rakkas',
   grocer: 'modak',
   workshop: 'gajraj-one',
+  kitchen: 'yatra-one',
 };
 
 const open = (path) => fontkit.create(readFileSync(join(process.cwd(), path)));

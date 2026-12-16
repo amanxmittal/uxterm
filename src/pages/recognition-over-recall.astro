@@ -1,0 +1,125 @@
+---
+import { render } from 'astro:content';
+import { Archive, Compass, Layers, Zap } from 'lucide-react';
+import '@fontsource/yatra-one/latin-400.css';
+import displayFont from '@fontsource/yatra-one/files/yatra-one-latin-400-normal.woff2?url';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import TermPager from '../components/TermPager.astro';
+import SpiceBox from '../components/SpiceKitchen/SpiceBox.jsx';
+import WordTest from '../components/SpiceKitchen/WordTest.jsx';
+import Jar from '../components/SpiceKitchen/Jar.jsx';
+import { DISCIPLINES } from '../data/disciplines';
+import { buildTermJsonLd, getTermPages } from '../lib/terms';
+import '../components/SpiceKitchen/kitchen.scss';
+
+const pages = await getTermPages();
+const { entry, prevTerm, nextTerm } = pages.find((page) => page.slug === '/recognition-over-recall')!;
+const { Content } = await render(entry);
+const { slug, tags, description } = entry.data;
+const topic = tags[0];
+const tabs = [
+  { Icon: Layers, name: 'Plans' },
+  { Icon: Compass, name: 'Explore' },
+  { Icon: Zap, name: 'Offers' },
+  { Icon: Archive, name: 'Saved' },
+];
+---
+
+<BaseLayout title={entry.data.seoTitle} description={description} canonicalPath={slug} world="kitchen">
+  <Fragment slot="head">
+    <link rel="preload" href={displayFont} as="font" type="font/woff2" crossorigin />
+    <script is:inline type="application/ld+json" set:html={JSON.stringify(buildTermJsonLd(entry))} />
+  </Fragment>
+
+  <main id="main" tabindex="-1" class="place kitchen">
+    <section class="hero">
+      <div class="wrap">
+        <nav class="crumb" aria-label="Breadcrumb">
+          <a href="/">Glossary</a>
+          <span aria-hidden="true">/</span>
+          <a href={`/tags/${DISCIPLINES[topic].slug}`}>{topic}</a>
+        </nav>
+        <SpiceBox client:load>
+          <h1>Recognition over Recall</h1>
+          <p class="hero__lede">It’s easier to spot something you know than to remember it from nothing.</p>
+          <p class="hero__tip">This is a masala dabba, the spice tin found in many Indian kitchens.</p>
+        </SpiceBox>
+      </div>
+    </section>
+
+    <section class="why" id="why">
+      <div class="wrap">
+        <div class="copy">
+          <h2>Why it’s easier</h2>
+          <p>
+            Remembering needs a hint to start from. A plain jar gives you almost none, so you go through
+            everything it could be.
+          </p>
+          <p>
+            A name is the hint. You don’t have to find the answer, only to see that it’s the right one.
+          </p>
+        </div>
+        <div class="jars">
+          <figure>
+            <Jar color="#8e6736" />
+            <figcaption>Recall: what was in this one?</figcaption>
+          </figure>
+          <figure>
+            <Jar color="#8e6736" label="Cumin" />
+            <figcaption>Recognition: yes, that’s cumin</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="use" id="use">
+      <div class="wrap">
+        <div class="copy">
+          <h2>Use it in your designs</h2>
+          <p><strong>Do</strong> put words next to icons, and show recent searches, files and orders.</p>
+          <p>
+            <strong>Don’t</strong> make people carry a code, a price or a choice in their head from one screen
+            to the next.
+          </p>
+          <p>
+            <strong>Watch out:</strong> a tin with 50 named bowls is slow too. Show the likely choices first.
+          </p>
+        </div>
+        <div class="compare">
+          <figure>
+            <figcaption>Before: you have to remember what each icon does</figcaption>
+            <div class="appbar" role="img" aria-label="An app menu with four icons and no words">
+              {tabs.map(({ Icon }) => <span><Icon size={30} /></span>)}
+            </div>
+          </figure>
+          <figure>
+            <figcaption>After: you read it and go</figcaption>
+            <div class="appbar" role="img" aria-label="The same four icons, named Plans, Explore, Offers and Saved">
+              {tabs.map(({ Icon, name }) => <span><Icon size={30} />{name}</span>)}
+            </div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="test" id="test">
+      <div class="wrap">
+        <WordTest client:visible>
+          <h2>Curious? Try it with words</h2>
+          <p>Read 12 words, then find out how many you can type and how many you can spot.</p>
+        </WordTest>
+      </div>
+    </section>
+
+    <section class="more" id="more">
+      <div class="wrap">
+        <h2>Go deeper</h2>
+        <div class="more__body"><Content /></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="place-pager">
+    <TermPager prevTerm={prevTerm} nextTerm={nextTerm} topic={topic} />
+  </div>
+</BaseLayout>

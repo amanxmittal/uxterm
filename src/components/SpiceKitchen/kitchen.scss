@@ -1,0 +1,437 @@
+// The spice box: the colour world for Recognition over Recall.
+// A turquoise kitchen by day, dark cocoa and turmeric at night.
+@use '../../styles/place.scss';
+
+html[data-world='kitchen'] {
+  --surface-canvas: #54d1c2;
+  --surface-subtle: #86e2d6;
+  --surface-elevated: #fff8ea;
+  --ink-primary: #4a0d12;
+  --ink-secondary: #4a0d12;
+  --ink-muted: #4a0d12;
+  --border-hairline: #2fa99a;
+  --border-strong: #4a0d12;
+  --accent-fill: #4a0d12;
+  --accent-text: #4a0d12;
+  --foot-bg: #4a0d12;
+  --foot-ink: #fff8ea;
+  --foot-glow: #54d1c2;
+}
+
+html[data-theme='dark'][data-world='kitchen'] {
+  --surface-canvas: #2b1508;
+  --surface-subtle: #47270f;
+  --surface-elevated: #180a03;
+  --ink-primary: #ffcf75;
+  --ink-secondary: #ffcf75;
+  --ink-muted: #e8b866;
+  --border-hairline: #6b4120;
+  --border-strong: #ffcf75;
+  --accent-fill: #ffcf75;
+  --accent-text: #ffcf75;
+  --foot-bg: #180a03;
+}
+
+.kitchen {
+  --display: 'Yatra One', Georgia, serif;
+
+  h1 {
+    font-size: clamp(46px, 5.6vw, 84px);
+    line-height: 1;
+  }
+}
+
+.kitchen .hero .wrap {
+  padding-top: 20px;
+  padding-bottom: 64px;
+}
+
+.cook {
+  display: grid;
+  gap: 24px 64px;
+
+  @media (min-width: 900px) {
+    grid-template: auto 1fr / 1fr minmax(0, 600px);
+  }
+
+  // On a phone, the whole tin comes before the button that hides its names.
+  @media (max-width: 899px) {
+    &[data-stage='look'] .cook__panel {
+      order: 1;
+    }
+  }
+}
+
+.cook__copy {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+
+  astro-slot {
+    display: contents;
+  }
+}
+
+.cook__panel {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+
+  &[data-playing='true'] {
+    flex-direction: row;
+    align-items: center;
+    gap: 22px;
+  }
+
+  @media (min-width: 900px) {
+    min-height: 300px;
+
+    &[data-playing='true'] {
+      min-height: 0;
+      align-self: start;
+    }
+  }
+}
+
+.cook__say,
+.cook__ask,
+.cook__wrong,
+.cook__panel > p {
+  max-width: 480px;
+}
+
+.cook__headline {
+  font-size: clamp(26px, 2.6vw, 34px);
+  line-height: 1.15;
+  font-weight: 800;
+  text-wrap: balance;
+}
+
+.cook__ask {
+  font-size: clamp(26px, 3vw, 40px);
+  line-height: 1.15;
+
+  span {
+    display: block;
+    margin-bottom: 4px;
+    font-size: 18px;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+  }
+
+  strong {
+    display: block;
+    font-weight: 800;
+  }
+}
+
+.cook__wrong {
+  margin: 0;
+  padding-left: 22px;
+}
+
+.pot {
+  flex: none;
+  width: clamp(104px, 12vw, 168px);
+}
+
+.pot__spoon {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: kitchen-drop 0.35s cubic-bezier(0.2, 0.9, 0.3, 1);
+}
+
+// The tin: six bowls around one
+.tin {
+  --steel: #c3d0d3;
+  position: relative;
+  width: 100%;
+  max-width: 600px;
+  aspect-ratio: 1;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+  border: clamp(8px, 1.4vw, 14px) solid #7d9096;
+  border-radius: 50%;
+  background-color: var(--steel);
+
+  @media (min-width: 900px) {
+    grid-area: 1 / 2 / 3;
+  }
+}
+
+.tin__spot {
+  position: absolute;
+  inset: calc(50% - 15.8%) auto auto calc(50% - 15.8%);
+  width: 31.6%;
+  aspect-ratio: 1;
+  // Out from the middle, 1.04 bowl widths away.
+  transform: rotate(var(--turn)) translateX(104%) rotate(calc(-1 * var(--turn)));
+
+  &:last-child {
+    transform: none;
+  }
+}
+
+.bowl {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  touch-action: manipulation;
+  transition: transform 0.18s cubic-bezier(0.2, 0.9, 0.2, 1);
+
+  &:is(button):hover {
+    transform: scale(1.05);
+  }
+
+  &:is(button):active {
+    transform: scale(0.94);
+  }
+}
+
+.place.kitchen .bowl:focus-visible {
+  outline: 4px solid #4a0d12;
+  outline-offset: -1px;
+}
+
+.powder {
+  display: block;
+  width: 100%;
+}
+
+.bowl__name {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: min-content;
+  padding: 3px 8px;
+  border-radius: 5px;
+  background-color: #fff8ea;
+  color: #4a0d12;
+  font-size: clamp(15px, 1.7vw, 21px);
+  line-height: 1.1;
+  font-weight: 700;
+  text-align: center;
+  transform: translate(-50%, -50%);
+  animation: kitchen-tag 0.3s cubic-bezier(0.2, 0.9, 0.3, 1.2);
+}
+
+.score {
+  width: 100%;
+  max-width: 480px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 14px;
+
+  li {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 4px 16px;
+    align-items: center;
+  }
+}
+
+.score__name {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.score__dots {
+  display: flex;
+  gap: 6px;
+
+  span {
+    width: 20px;
+    height: 20px;
+    border: 3px solid var(--ink);
+    border-radius: 50%;
+  }
+
+  [data-right='true'] {
+    background-color: var(--ink);
+  }
+}
+
+.score__text {
+  grid-column: 1 / -1;
+  font-variant-numeric: tabular-nums;
+}
+
+// Why it's easier
+.kitchen .why {
+  background-color: #ffc53a;
+}
+
+html[data-theme='dark'] .kitchen .why {
+  --ink: #fff8ea;
+  background-color: #6b1a12;
+  color: var(--ink);
+}
+
+.kitchen .jars {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px clamp(20px, 5vw, 64px);
+
+  figcaption {
+    margin-top: 16px;
+    font-weight: 700;
+    text-wrap: balance;
+  }
+}
+
+.jar {
+  display: block;
+  width: 100%;
+  max-width: 190px;
+}
+
+// Use it
+.kitchen .use {
+  background-color: var(--surface-elevated);
+}
+
+.kitchen .compare {
+  display: grid;
+  gap: 32px;
+
+  figcaption {
+    margin-bottom: 12px;
+    font-weight: 700;
+  }
+}
+
+.kitchen .appbar {
+  max-width: 460px;
+  min-height: 84px;
+  padding: 12px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  align-items: center;
+  justify-items: center;
+  border-radius: 18px;
+  background-color: #4a0d12;
+  color: #fff8ea;
+  font-weight: 600;
+
+  span {
+    display: grid;
+    justify-items: center;
+    gap: 4px;
+  }
+}
+
+html[data-theme='dark'] .kitchen .appbar {
+  background-color: #6b1a12;
+}
+
+// Word test
+.kitchen .test {
+  --ink: #fff8ea;
+  --on-ink: #4a0d12;
+  background-color: #4a0d12;
+  color: var(--ink);
+
+  .wrap {
+    padding-top: 56px;
+    padding-bottom: 64px;
+  }
+
+  h2 {
+    margin-bottom: 10px;
+    font-size: clamp(32px, 3.8vw, 48px);
+  }
+}
+
+html[data-theme='dark'] .kitchen .test {
+  --on-ink: #180a03;
+  background-color: #180a03;
+}
+
+.kitchen .test__controls {
+  align-items: flex-start;
+}
+
+.words {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(98px, 1fr));
+  gap: 10px;
+
+  span,
+  button {
+    width: 100%;
+    min-height: 48px;
+    display: grid;
+    place-items: center;
+    padding: 0 6px;
+    border: 2px solid var(--ink);
+    border-radius: 8px;
+    background: none;
+    color: var(--ink);
+    font-size: 18px;
+    font-weight: 600;
+  }
+
+  span {
+    border-color: transparent;
+    background-color: #fff8ea;
+    color: #4a0d12;
+  }
+
+  [aria-pressed='true'] {
+    background-color: var(--ink);
+    color: var(--on-ink);
+  }
+}
+
+.words__count {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.words__type {
+  display: grid;
+  gap: 8px;
+  font-weight: 600;
+
+  textarea {
+    width: 100%;
+    padding: 14px 16px;
+    border: 2px solid var(--ink);
+    border-radius: 10px;
+    background-color: transparent;
+    color: var(--ink);
+    caret-color: var(--ink);
+    font: inherit;
+    font-size: 20px;
+    resize: vertical;
+  }
+}
+
+@keyframes kitchen-drop {
+  from {
+    transform: translateY(-22px) scale(0.6);
+  }
+}
+
+@keyframes kitchen-tag {
+  from {
+    transform: translate(-50%, -50%) scale(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kitchen * {
+    animation: none;
+  }
+}

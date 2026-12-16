@@ -5,4 +5,5 @@ export const FLAGSHIP_WORLDS = {
   '/anchoring': 'market',
   '/card-sorting': 'grocer',
   '/design-systems': 'workshop',
+  '/recognition-over-recall': 'kitchen',
 };

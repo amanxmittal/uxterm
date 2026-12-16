@@ -38,6 +38,7 @@
 		"@fontsource/rakkas": "^5.3.1",
 		"@fontsource/rozha-one": "^5.3.1",
 		"@fontsource/shrikhand": "^5.3.1",
+		"@fontsource/yatra-one": "^5.3.1",
 		"astro": "^7.5.2",
 		"fontkit": "^3.1.1",
 		"lucide-react": "^1.92.0",

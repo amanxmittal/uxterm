@@ -29,12 +29,13 @@ Rules that keep it clear:
 | Anchoring page | Built |
 | Card Sorting page | Built |
 | Design Systems page | Built |
+| Recognition over Recall page | Built, not yet published |
 | Homepage street, search and A to Z | Built |
 | Topics signpost, seven lanes and Practice | Built |
 | Header, footer, search dialog | Built, recolours per page |
-| Standard term page (95 terms) | Built, one colour per topic |
+| Standard term page (94 terms) | Built, one colour per topic |
 | Text | All 100 terms rewritten in plain words and fact-checked. A word-for-word check finds no copied UX Companion sentences |
-| Live site | Still the March 2025 version |
+| Live site | The new version, since 16 December 2026 |
 
 ## Phase 1: Foundation (done)
 
@@ -112,8 +113,9 @@ Run this alongside phases 2 to 4, one topic at a time.
 - [x] Pages are built as `/hicks-law.html`, so Netlify serves `/hicks-law` without adding a slash. A "page not found" page was added.
 - [x] Page titles that match what people type (`seoTitle` in each term's file).
 - [x] Links between related terms inside the text, where a term is clearly named.
-- [ ] Set up Google Search Console and simple, cookie-free analytics. A Google verification file is already in `public/`, so the site may be registered.
-- [ ] Remove or redirect the second public copy at `uxterm.vercel.app`, so it doesn't compete with the real address.
+- [x] Set up Google Search Console and submit the sitemap.
+- [ ] Add simple, cookie-free analytics (Cloudflare Web Analytics suggested).
+- [x] Remove the second public copy at `uxterm.vercel.app`.
 
 **What to expect:** Nielsen Norman Group, Laws of UX and Wikipedia have years of links behind them. Nobody can promise the top spot, and new pages usually take months to climb. The realistic way in is smaller searches ("Hick's Law example", "Hick's Law vs Miller's Law") and interactive pages that people choose to link to.
 
@@ -124,14 +126,13 @@ Run this alongside phases 2 to 4, one topic at a time.
 - [x] Keyboard, 200% zoom and reduced motion tested in desktop Chrome. Known limit: forcing extra letter spacing can push a big painted title off the side.
 - [ ] Try it on a real iPhone and a low-cost Android phone, and with a screen reader.
 - [x] No copied text on any published page.
-- [ ] Merge to `main`, watch the Netlify deploy, test the old links. Also check that `/hicks-law` opens without a slash being added, and paste a link into a chat to see its picture.
+- [x] Merge to `main`, watch the Netlify deploy, test the old links, and check that `/hicks-law` opens without a slash being added.
+- [ ] Paste a link into a chat to see its picture.
 - [ ] Submit to Awwwards, CSS Design Awards and Godly.
-
-**Don't launch earlier.** Pushing `main` may replace the live site, and a half-changed site makes a weak first impression.
 
 ## After launch
 
-- [ ] Add one or two worlds a month. Choose them from Search Console data.
+- [ ] Add one or two worlds a month. Choose them from Search Console data. First one built: Recognition over Recall, a spice tin with and without names.
 - [ ] Optional: show how other visitors did ("most people took twice as long with 24 dishes"). Original data earns links. It needs a small database and a clear privacy note.
 
 Ideas for later worlds:
@@ -140,7 +141,6 @@ Ideas for later worlds:
 |---|---|
 | Gestalt Laws | Dots joining into a rangoli floor pattern |
 | Mapping | A wall of unlabelled light switches |
-| Recognition over Recall | A spice box with and without labels |
 | Social Proof | Two tea stalls, one with a queue |
 | Color Theory | Mixing powders at Holi |
 | Chunking | Hearing a phone number read aloud |

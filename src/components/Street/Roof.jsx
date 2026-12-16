@@ -64,6 +64,18 @@ const ROOFS = {
       <path d="M0 76h240v6H0Z" fill="#21104d" />
     </>
   ),
+  kitchen: (
+    <>
+      {/* A pot left to simmer on the terrace */}
+      <path className="steam" d="M120 26q-9-7 0-13t0-11" fill="none" stroke={CREAM} strokeWidth="6" strokeLinecap="round" />
+      <path d="M66 44h14v9H66ZM160 44h14v9h-14Z" fill="#55676d" />
+      <path d="M78 38h84v22q0 16-16 16H94q-16 0-16-16Z" fill="#7d9096" />
+      <path d="M74 32h92v8H74Z" fill="#f1f6f6" />
+      <path d="M0 74h240v22H0Z" fill="#54d1c2" />
+      <path d="M0 70h240v8H0Z" fill="#4a0d12" />
+      {range(6).map((i) => <path key={i} d={`M${20 + i * 40} 82l8 7-8 7-8-7Z`} fill="#4a0d12" />)}
+    </>
+  ),
 };
 
 export default function Roof({ shop }) {

@@ -6,6 +6,8 @@ import Prize from '../FittsFair/Prize.jsx';
 import Ring from '../FittsFair/Ring.jsx';
 import Goods from '../AnchorMarket/Goods.jsx';
 import Grocery from '../SortingShop/Grocery.jsx';
+import Tin from '../SpiceKitchen/Tin.jsx';
+import Jar from '../SpiceKitchen/Jar.jsx';
 import Product from '../PrintWorkshop/Product.jsx';
 import { getTerms } from '../../lib/terms';
 
@@ -16,6 +18,7 @@ const SHOPS = [
   { id: 'market', slug: '/anchoring', invite: 'Bargain for a rug' },
   { id: 'grocer', slug: '/card-sorting', invite: 'Stock the shelves' },
   { id: 'workshop', slug: '/design-systems', invite: 'Print some cloth' },
+  { id: 'kitchen', slug: '/recognition-over-recall', invite: 'Cook from memory' },
 ];
 
 const terms = await getTerms();
@@ -54,6 +57,13 @@ const dish = (name: string) => DISHES.find((d) => d.name === name)!;
                   <Product name="scarf" block="sun" dye="indigo" />
                   <Product name="shirt" block="flower" dye="madder" />
                   <Product name="bag" block="paisley" dye="leaf" />
+                </>
+              )}
+              {id === 'kitchen' && (
+                <>
+                  <Jar color="#eda612" />
+                  <Tin />
+                  <Jar color="#c5281c" />
                 </>
               )}
             </div>
