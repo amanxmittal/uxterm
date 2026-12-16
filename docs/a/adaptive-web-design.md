@@ -1,5 +1,6 @@
 ---
 id: adaptive-web-design
+slug: /adaptive-web-design
 title: Adaptive Web Design (AWD)
 tags:
   - UI & Visual Design
@@ -24,9 +25,9 @@ Optimisations may include increasing the size of controls to make them touch-fri
 
 #### Related Terms
 
-* [Responsive Web Design (RWD)](/r/responsive-web-design)
-* [Progressive Enhancement](/p/progressive-enhancement)
-* [Mobile-First Design](/m/mobile-first-design)
+* [Responsive Web Design (RWD)](/responsive-web-design)
+* [Progressive Enhancement](/progressive-enhancement)
+* [Mobile-First Design](/mobile-first-design)
 
 #### Resources
 

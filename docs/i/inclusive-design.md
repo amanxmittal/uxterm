@@ -1,5 +1,6 @@
 ---
 id: inclusive-design
+slug: /inclusive-design
 title: Inclusive Design & WCAG 2.2
 description: Designing products usable by the widest possible range of people across permanent, temporary, and situational disabilities under WCAG 2.2.
 tags:
@@ -28,9 +29,9 @@ Key **WCAG 2.2** improvements include:
 
 #### Related Terms
 
-* [Web Accessibility](/w/web-accessibility)
-* [Progressive Enhancement](/p/progressive-enhancement)
-* [Fitts's Law](/f/fitts-law)
+* [Web Accessibility](/web-accessibility)
+* [Progressive Enhancement](/progressive-enhancement)
+* [Fitts's Law](/fitts-law)
 
 #### Resources
 

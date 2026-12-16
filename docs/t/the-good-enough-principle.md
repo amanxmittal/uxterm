@@ -1,5 +1,6 @@
 ---
 id: the-good-enough-principle
+slug: /the-good-enough-principle
 title: The 'Good Enough' Principle
 tags:
   - Product Strategy
@@ -26,9 +27,9 @@ Google, Microsoft and Facebook 'good enough' approach in action: since their fir
 
 #### Related Terms
 
-* [Minimum Viable Product (MVP)](/m/minimum-viable-product)
-* [Lean UX](/l/lean-ux)
-* [Satisficing](/s/satisficing)
+* [Minimum Viable Product (MVP)](/minimum-viable-product)
+* [Lean UX](/lean-ux)
+* [Satisficing](/satisficing)
 
 #### Resources
 

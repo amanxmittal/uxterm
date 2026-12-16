@@ -83,3 +83,51 @@
   - *Proposed solution*: Add keyboard shortcuts (`Space` to flip, `←`/`→` to navigate, `1–4` for quiz answers), a progress bar, and tactile card styling on `/practice`.
 - [x] **P4 — Build & verify rendered UI/UX**
   - *Proposed solution*: Run `npm run build` and verify layout, light/dark modes, local search, interactive demos, `/tags`, and `/practice`.
+
+---
+
+## Phase 4.1: Left Navigation & Home Page IA Redesign
+
+- [x] **Move `/` Home Glossary Hub to `src/pages/index.js`**
+  - *Proposed solution*: Replace `docs/welcome.md` (`slug: /`) with a dedicated `src/pages/index.js` layout so `/` renders without the redundant left sidebar or self-referential breadcrumb.
+- [x] **Reorganize `sidebars.js` from 23 single letters (`#`, `A`–`W`) into 7 UX Disciplines**
+  - *Proposed solution*: Group all 100 terms by their primary UX discipline (`UX Laws & Psychology`, `User Research`, `Information Architecture`, `UI & Visual Design`, `Testing & Validation`, `Product Strategy`, `Accessibility & Ethics`) with a top `← Full A–Z Glossary` link, improving information scent, breadcrumbs, and Next/Prev pagination.
+- [x] **Refine sidebar typography & visually verify `/`, term pages, and build**
+  - *Proposed solution*: Update `left-sidebar.scss` for the 7-discipline layout, run `npm run clear && npm run build`, and inspect screenshots in Playwright.
+
+---
+
+## Phase 5: Impeccable Skills, Design System Rules & Visual Consistency Pass
+
+- [x] **Install Impeccable skills into `.agents/skills/impeccable/`**
+  - *Proposed solution*: Install `pbakaus/impeccable` skills in `.agents/skills/impeccable/` so Antigravity discovers all design-audit, polish, typeset, layout, and critique playbooks automatically.
+- [x] **Document `PRODUCT.md`, `DESIGN.md`, and `AGENTS.md` workspace rules**
+  - *Proposed solution*: Capture `uxterm`'s brand tokens, typography, elevation, and Impeccable craft-floor guardrails in `DESIGN.md` and `AGENTS.md` to enforce ongoing visual consistency.
+- [x] **Run Impeccable `craft-floor` & `polish` pass across `uxterm`**
+  - *Proposed solution*: Remove eyebrow kickers above headings, reserve `IBMPlexMono` strictly for data/code/keycaps, remove one-sided accent bar and double border+shadow stacking, and theme browser `::selection`, `caret-color`, `:focus-visible`, and `prefers-reduced-motion`.
+- [x] **Rebuild & visually verify final Impeccable pass**
+  - *Proposed solution*: Run `npm run clear && npm run build` and verify rendered screenshots across `/`, `/f/fitts-law`, and `/practice`.
+
+---
+
+## Phase 6: Laws-of-UX-Inspired Card Experience & `/tags` Redesign
+
+- [x] **Simplify top navbar & fix dual-active state**
+  - *Proposed solution*: Streamline navbar in `docusaurus.config.js` to **Glossary** (`/`), **Topics** (`/tags`), and **Practice** (`/practice`) with exact `activeBaseRegex` matching so two links never highlight together.
+- [x] **Build custom `/tags` (`DocTagsListPage`) & `/tags/:slug` (`DocTagDocListPage`)**
+  - *Proposed solution*: Swizzle/replace Docusaurus's default tag pages with a **7-Topic Card Grid** on `/tags` and a **Laws-of-UX-style Concept Card Grid** on `/tags/*` (with `"Practice this topic →"` deep-links and zero `"35 docs tagged with..."` boilerplate).
+- [x] **Create crisp geometric SVG concept marks & Card/Index view on `/`**
+  - *Proposed solution*: Build a minimal geometric SVG motif system (`ConceptIllustration`) for flagship UX laws and discipline archetypes, and add a clean **Cards | A–Z Index** view toggle on `<GlossaryHub />`.
+- [x] **Polish `/practice` alignment, Dark Mode button & `?topic=` deep-linking**
+  - *Proposed solution*: Align the topic selector with the underline tabs, refine the primary button contrast in Dark Mode, and read `?topic=` from URL search params.
+
+---
+
+## Phase 7: SEO & AI Search Optimization (AEO / GEO)
+
+- [x] **Add `robots.txt`, `llms.txt`, and `llms-full.txt`**
+  - *Proposed solution*: Add `static/robots.txt` welcoming search and AI crawlers (`OAI-SearchBot`, `PerplexityBot`, `ClaudeBot`, `Google-Extended`) with sitemap pointer, plus generate `static/llms.txt` and `static/llms-full.txt` summarizing all 100 UX terms for LLM indexing and citation.
+- [x] **Inject `schema.org` JSON-LD (`DefinedTermSet`, `DefinedTerm`, `FAQPage`)**
+  - *Proposed solution*: Add `DefinedTermSet` + `WebSite` JSON-LD on `/`, and `DefinedTerm` + `FAQPage` JSON-LD (`What is X?`, `Example`, `Interview framing`) on every term page via `src/theme/DocItem/Metadata/index.js` so Google and AI answer engines cite structured definitions directly.
+- [x] **Verify sitemap, OpenGraph metadata, build & rendered UI**
+  - *Proposed solution*: Run `npm run clear && npm run build`, verify `build/sitemap.xml`, `build/llms.txt`, `build/robots.txt`, and inspect `/`, `/tags`, `/tags/ux-laws-psychology`, `/f/fitts-law`, and `/practice` in Dark & Light modes with Playwright.

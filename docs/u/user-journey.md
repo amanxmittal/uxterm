@@ -1,5 +1,6 @@
 ---
 id: user-journey
+slug: /user-journey
 title: User Journey
 tags:
   - User Research
@@ -36,9 +37,9 @@ The layout, complexity and content of user journeys will depend on the project a
 
 #### Related Terms
 
-* [User Experience](/u/user-experience)
-* [Omni-channel UX](/o/omni-channel-ux)
-* [Personas](/p/personas)
+* [User Experience](/user-experience)
+* [Omni-channel UX](/omni-channel-ux)
+* [Personas](/personas)
 
 #### Resources
 

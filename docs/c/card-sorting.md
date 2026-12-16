@@ -1,5 +1,6 @@
 ---
 id: card-sorting
+slug: /card-sorting
 title: Card Sorting
 tags:
   - Information Architecture
@@ -24,9 +25,9 @@ Due to its simplicity, a single facilitator can guide an inexperienced group wit
 
 #### Related Terms
 
-* [Information Architecture](/i/information-architecture)
-* [Findability](/f/findability)
-* [Mental/Conceptual Model](/m/mental-conceptual-model)
+* [Information Architecture](/information-architecture)
+* [Findability](/findability)
+* [Mental/Conceptual Model](/mental-conceptual-model)
 
 #### Resources
 

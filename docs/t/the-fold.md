@@ -1,5 +1,6 @@
 ---
 id: the-fold
+slug: /the-fold
 title: The Fold
 tags:
   - UI & Visual Design
@@ -24,9 +25,9 @@ The importance of the concept of the fold on the web, and how content is arrange
 
 #### Related Terms
 
-* [Visual Weight](/v/visual-weight)
-* [Eye Tracking](/e/eye-tracking)
-* [Responsive Web Design (RWD)](/r/responsive-web-design)
+* [Visual Weight](/visual-weight)
+* [Eye Tracking](/eye-tracking)
+* [Responsive Web Design (RWD)](/responsive-web-design)
 
 #### Resources
 

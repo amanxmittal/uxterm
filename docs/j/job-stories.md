@@ -1,5 +1,6 @@
 ---
 id: job-stories
+slug: /job-stories
 title: Job Stories
 tags:
   - User Research
@@ -34,9 +35,9 @@ Job Stories were first mentioned by Paul Adams on the Intercom blog.
 
 #### Related Terms
 
-* [User Stories](/u/user-stories)
-* [Personas](/p/personas)
-* [User Journey](/u/user-journey)
+* [User Stories](/user-stories)
+* [Personas](/personas)
+* [User Journey](/user-journey)
 
 #### Resources
 

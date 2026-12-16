@@ -1,13 +1,12 @@
 ---
 id: fitts-law
+slug: /fitts-law
 title: Fitts's Law
 tags:
   - UX Laws & Psychology
   - UI & Visual Design
 description: "The size and distance of a target affects the time required to move to it"
 ---
-
-import FittsLawDemo from '@site/src/components/InteractiveDemos/FittsLawDemo';
 
 #### Define
 
@@ -21,16 +20,14 @@ Faster movement speeds and/or smaller targets will reduce accuracy. Designers ca
 
 #### In Practice & Interviews
 
-<FittsLawDemo />
-
 * **Example:** Placing the primary 'Send' or 'Add to Cart' button full-width at the bottom thumb zone on mobile instead of a tiny 24px icon in the top-left corner.
 * **In an interview:** State the formula's practical takeaway: acquisition time drops as target size increases and distance shrinks—crucial for mobile thumb reach and destructive-action spacing.
 
 #### Related Terms
 
-* [Hick's Law](/h/hicks-law)
-* [Mobile-First Design](/m/mobile-first-design)
-* [Affordance](/a/affordance)
+* [Hick's Law](/hicks-law)
+* [Mobile-First Design](/mobile-first-design)
+* [Affordance](/affordance)
 
 #### Resources
 

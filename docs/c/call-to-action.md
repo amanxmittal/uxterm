@@ -1,5 +1,6 @@
 ---
 id: call-to-action
+slug: /call-to-action
 title: Call to Action
 tags:
   - UI & Visual Design
@@ -22,9 +23,9 @@ The effectiveness of a call to action (CTA) is often measured by calculating the
 
 #### Related Terms
 
-* [Visual Weight](/v/visual-weight)
-* [Affordance](/a/affordance)
-* [Tunnelling](/t/tunnelling)
+* [Visual Weight](/visual-weight)
+* [Affordance](/affordance)
+* [Tunnelling](/tunnelling)
 
 #### Resources
 

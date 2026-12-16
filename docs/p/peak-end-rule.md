@@ -1,5 +1,6 @@
 ---
 id: peak-end-rule
+slug: /peak-end-rule
 title: Peak-end Rule
 tags:
   - UX Laws & Psychology
@@ -23,9 +24,9 @@ Using the peak-end rule means designers aim to create moments of user clarity wi
 
 #### Related Terms
 
-* [Kairos](/k/kairos)
-* [User Experience](/u/user-experience)
-* [User Journey](/u/user-journey)
+* [Kairos](/kairos)
+* [User Experience](/user-experience)
+* [User Journey](/user-journey)
 
 #### Resources
 

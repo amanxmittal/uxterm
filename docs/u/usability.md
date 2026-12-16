@@ -1,5 +1,6 @@
 ---
 id: usability
+slug: /usability
 title: Usability
 tags:
   - Testing & Validation
@@ -24,9 +25,9 @@ There are two main ISO standards for usability: ISO/TR 16982:2002 on the ergonom
 
 #### Related Terms
 
-* [User Experience](/u/user-experience)
-* [Learnability](/l/learnability)
-* [Heuristic Evaluation](/h/heuristic-evaluation)
+* [User Experience](/user-experience)
+* [Learnability](/learnability)
+* [Heuristic Evaluation](/heuristic-evaluation)
 
 #### Resources
 

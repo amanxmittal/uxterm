@@ -1,5 +1,6 @@
 ---
 id: foggs-behaviour-model
+slug: /foggs-behaviour-model
 title: Fogg's Behaviour Model
 tags:
   - UX Laws & Psychology
@@ -22,9 +23,9 @@ It is important to note that the model states all three elements must align simu
 
 #### Related Terms
 
-* [Hook Model](/h/hook-model)
-* [Persuasive Design](/p/persuasive-design)
-* [Kairos](/k/kairos)
+* [Hook Model](/hook-model)
+* [Persuasive Design](/persuasive-design)
+* [Kairos](/kairos)
 
 #### Resources
 

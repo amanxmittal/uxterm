@@ -1,5 +1,6 @@
 ---
 id: chunking
+slug: /chunking
 title: Chunking
 tags:
   - UX Laws & Psychology
@@ -22,9 +23,9 @@ Designers should consider chunking for tasks which are specifically related to m
 
 #### Related Terms
 
-* [Miller's Law](/m/millers-law)
-* [Cognitive Load](/c/cognitive-load)
-* [Progressive Disclosure](/p/progressive-disclosure)
+* [Miller's Law](/millers-law)
+* [Cognitive Load](/cognitive-load)
+* [Progressive Disclosure](/progressive-disclosure)
 
 #### Resources
 

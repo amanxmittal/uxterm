@@ -1,5 +1,6 @@
 ---
 id: hook-model
+slug: /hook-model
 title: Hook Model
 tags:
   - UX Laws & Psychology
@@ -27,9 +28,9 @@ The hook has four sequential stages that if repeated can generate unprompted, re
 
 #### Related Terms
 
-* [Fogg's Behaviour Model](/f/foggs-behaviour-model)
-* [Persuasive Design](/p/persuasive-design)
-* [Dark Patterns](/d/dark-patterns)
+* [Fogg's Behaviour Model](/foggs-behaviour-model)
+* [Persuasive Design](/persuasive-design)
+* [Dark Patterns](/dark-patterns)
 
 #### Resources
 

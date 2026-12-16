@@ -1,5 +1,6 @@
 ---
 id: lean-ux
+slug: /lean-ux
 title: Lean UX
 tags:
   - Product Strategy
@@ -26,9 +27,9 @@ Lean UX requires input from the whole team to ensure success, rather than relyin
 
 #### Related Terms
 
-* [Agile](/a/agile)
-* [Minimum Viable Product (MVP)](/m/minimum-viable-product)
-* [Iterative Design](/i/iterative-design)
+* [Agile](/agile)
+* [Minimum Viable Product (MVP)](/minimum-viable-product)
+* [Iterative Design](/iterative-design)
 
 #### Resources
 

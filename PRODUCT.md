@@ -1,0 +1,15 @@
+# UX Terms (`uxterm`)
+
+## Purpose
+`uxterm` is an open-source, fast, poster-gallery UX & front-end engineering glossary crafted by Aman Mittal for product designers, engineers, and candidates preparing for design and technical interviews.
+
+## Architecture (Astro + React Islands)
+- Static site generation powered by Astro (`output: 'static'`) with React 18 interactive islands (`PosterGallery`, `PracticeDeck`, `CommandPalette`, and `InteractiveDemos/`).
+- All 100 Markdown concepts live in `docs/*/*.md` and compile cleanly to flat root URLs (`/<slug>`), with build-time backwards-compatible redirects preserved from all legacy `/<letter>/<slug>` URLs in `astro.config.mjs`.
+
+## Core Surfaces
+1. **Poster Gallery (`/`)**: `src/pages/index.astro` + `src/components/PosterGallery/` — 7 discipline color worlds, `/` instant normalized search across definitions/examples/code specs, `Core 10` filter, Posters vs A–Z Index toggle.
+2. **Concept Specimen Sheets (`/<slug>`)**: `src/pages/[slug].astro` — full-bleed discipline hero banner, top-mounted Interactive Labs (`LabMount.jsx`), Engineering Reality (`In Code & Production` + `Common Pitfall` from `src/data/termSpecs.js`), calm 68ch reading column, and `←`/`→` keyboard pagination.
+3. **Practice & Flashcards (`/practice`)**: `src/pages/practice.astro` + `src/components/PracticeDeck/` — active-recall deck with interview cues, engineering specs, keyboard controls, and Quick Quiz.
+4. **Discipline Index (`/tags`, `/tags/<slug>`)**: SEO & deep-link topic collections across all 7 UX disciplines.
+5. **Global Search (`⌘K`)**: `src/components/CommandPalette/` mounted across every route via `src/layouts/BaseLayout.astro`.

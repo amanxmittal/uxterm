@@ -1,5 +1,6 @@
 ---
 id: mapping
+slug: /mapping
 title: Mapping
 tags:
   - UI & Visual Design
@@ -22,9 +23,9 @@ For example, when a button for moving left in a series of images is aligned to t
 
 #### Related Terms
 
-* [Affordance](/a/affordance)
-* [Constraint](/c/constraint)
-* [Mental/Conceptual Model](/m/mental-conceptual-model)
+* [Affordance](/affordance)
+* [Constraint](/constraint)
+* [Mental/Conceptual Model](/mental-conceptual-model)
 
 #### Resources
 

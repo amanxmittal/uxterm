@@ -1,5 +1,6 @@
 ---
 id: paper-prototyping
+slug: /paper-prototyping
 title: Paper Prototyping
 tags:
   - Testing & Validation
@@ -22,9 +23,9 @@ Paper prototyping can be an effective kick off exercise with clients, helping to
 
 #### Related Terms
 
-* [Rapid Prototyping](/r/rapid-prototyping)
-* [Wireframe](/w/wireframe)
-* [Iterative Design](/i/iterative-design)
+* [Rapid Prototyping](/rapid-prototyping)
+* [Wireframe](/wireframe)
+* [Iterative Design](/iterative-design)
 
 #### Resources
 

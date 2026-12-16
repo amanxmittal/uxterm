@@ -1,5 +1,6 @@
 ---
 id: laddering
+slug: /laddering
 title: Laddering
 tags:
   - User Research
@@ -29,9 +30,9 @@ There are issues associated with this technique. As interviewers probe deeper, t
 
 #### Related Terms
 
-* [Ethnography](/e/ethnography)
-* [Job Stories](/j/job-stories)
-* [User Testing](/u/user-testing)
+* [Ethnography](/ethnography)
+* [Job Stories](/job-stories)
+* [User Testing](/user-testing)
 
 #### Resources
 

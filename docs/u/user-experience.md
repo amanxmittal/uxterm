@@ -1,5 +1,6 @@
 ---
 id: user-experience
+slug: /user-experience
 title: User Experience
 tags:
   - User Research
@@ -26,9 +27,9 @@ It is important to note that user experience is not the same as usability or use
 
 #### Related Terms
 
-* [UX Versus UI](/u/ux-vs-ui)
-* [Usability](/u/usability)
-* [User Journey](/u/user-journey)
+* [UX Versus UI](/ux-vs-ui)
+* [Usability](/usability)
+* [User Journey](/user-journey)
 
 #### Resources
 

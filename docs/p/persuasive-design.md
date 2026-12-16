@@ -1,5 +1,6 @@
 ---
 id: persuasive-design
+slug: /persuasive-design
 title: Persuasive Design
 tags:
   - UX Laws & Psychology
@@ -31,9 +32,9 @@ Examples of persuasive design techniques are:
 
 #### Related Terms
 
-* [Fogg's Behaviour Model](/f/foggs-behaviour-model)
-* [Dark Patterns](/d/dark-patterns)
-* [Social Proof](/s/social-proof)
+* [Fogg's Behaviour Model](/foggs-behaviour-model)
+* [Dark Patterns](/dark-patterns)
+* [Social Proof](/social-proof)
 
 #### Resources
 

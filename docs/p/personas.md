@@ -1,5 +1,6 @@
 ---
 id: personas
+slug: /personas
 title: Personas
 tags:
   - User Research
@@ -22,9 +23,9 @@ Personas are typically created from data collected from user interviews. This da
 
 #### Related Terms
 
-* [Job Stories](/j/job-stories)
-* [User Stories](/u/user-stories)
-* [User Journey](/u/user-journey)
+* [Job Stories](/job-stories)
+* [User Stories](/user-stories)
+* [User Journey](/user-journey)
 
 #### Resources
 

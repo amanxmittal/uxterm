@@ -1,5 +1,6 @@
 ---
 id: aesthetic-usability-effect
+slug: /aesthetic-usability-effect
 title: Aesthetic-Usability Effect
 tags:
   - UX Laws & Psychology
@@ -24,9 +25,9 @@ This effect may influence user opinion more than expected, affecting the user's 
 
 #### Related Terms
 
-* [Usability](/u/usability)
-* [Visual Weight](/v/visual-weight)
-* [UX Versus UI](/u/ux-vs-ui)
+* [Usability](/usability)
+* [Visual Weight](/visual-weight)
+* [UX Versus UI](/ux-vs-ui)
 
 #### Resources
 

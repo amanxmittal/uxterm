@@ -1,5 +1,6 @@
 ---
 id: the-kiss-principle
+slug: /the-kiss-principle
 title: The KISS Principle
 tags:
   - UI & Visual Design
@@ -24,9 +25,9 @@ Importantly, the design must not be made so simple the user cannot complete thei
 
 #### Related Terms
 
-* [Ockham's Razor](/o/ockhams-razor)
-* [Signal-to-Noise Ratio](/s/signal-to-noise-ratio)
-* [Progressive Disclosure](/p/progressive-disclosure)
+* [Ockham's Razor](/ockhams-razor)
+* [Signal-to-Noise Ratio](/signal-to-noise-ratio)
+* [Progressive Disclosure](/progressive-disclosure)
 
 #### Resources
 

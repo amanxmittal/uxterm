@@ -1,5 +1,6 @@
 ---
 id: flexibility-usability-tradeoff
+slug: /flexibility-usability-tradeoff
 title: Flexibility-Usability Tradeoff
 tags:
   - UX Laws & Psychology
@@ -22,9 +23,9 @@ A good balance between flexibility and usability is dependent on the needs and e
 
 #### Related Terms
 
-* [Progressive Disclosure](/p/progressive-disclosure)
-* [Learnability](/l/learnability)
-* [Usability](/u/usability)
+* [Progressive Disclosure](/progressive-disclosure)
+* [Learnability](/learnability)
+* [Usability](/usability)
 
 #### Resources
 

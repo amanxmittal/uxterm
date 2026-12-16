@@ -1,5 +1,6 @@
 ---
 id: dark-patterns
+slug: /dark-patterns
 title: Dark Patterns
 tags:
   - Accessibility & Ethics
@@ -32,9 +33,9 @@ The outcomes seem lucrative, manipulating users to achieve business goals rapidl
 
 #### Related Terms
 
-* [Persuasive Design](/p/persuasive-design)
-* [Cognitive Bias](/c/cognitive-bias)
-* [Privacy by Design](/p/privacy-by-design)
+* [Persuasive Design](/persuasive-design)
+* [Cognitive Bias](/cognitive-bias)
+* [Privacy by Design](/privacy-by-design)
 
 #### Resources
 

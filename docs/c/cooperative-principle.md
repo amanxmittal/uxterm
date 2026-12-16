@@ -1,5 +1,6 @@
 ---
 id: cooperative-principle
+slug: /cooperative-principle
 title: Cooperative Principle
 tags:
   - UX Laws & Psychology
@@ -24,9 +25,9 @@ The Cooperative Principle is particularly relevant to the design of forms.
 
 #### Related Terms
 
-* [Content Strategy](/c/content-strategy)
-* [Usability](/u/usability)
-* [Learnability](/l/learnability)
+* [Content Strategy](/content-strategy)
+* [Usability](/usability)
+* [Learnability](/learnability)
 
 #### Resources
 

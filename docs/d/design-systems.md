@@ -1,5 +1,6 @@
 ---
 id: design-systems
+slug: /design-systems
 title: Design Systems & Design Tokens
 description: A single source of truth combining reusable UI components, design tokens, accessibility rules, and usage guidelines across teams.
 tags:
@@ -26,9 +27,9 @@ A mature design system typically includes:
 
 #### Related Terms
 
-* [Atomic Design](/a/atomic-design)
-* [Pattern Library](/p/pattern-library)
-* [Modular Scale](/m/modular-scale)
+* [Atomic Design](/atomic-design)
+* [Pattern Library](/pattern-library)
+* [Modular Scale](/modular-scale)
 
 #### Resources
 

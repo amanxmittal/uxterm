@@ -1,5 +1,6 @@
 ---
 id: atomic-design
+slug: /atomic-design
 title: Atomic Design
 tags:
   - UI & Visual Design
@@ -28,9 +29,9 @@ In Atomic Design, there are five components of an interface:
 
 #### Related Terms
 
-* [Pattern Library](/p/pattern-library)
-* [Design Pattern](/d/design-pattern)
-* [Modular Scale](/m/modular-scale)
+* [Pattern Library](/pattern-library)
+* [Design Pattern](/design-pattern)
+* [Modular Scale](/modular-scale)
 
 #### Resources
 

@@ -1,5 +1,6 @@
 ---
 id: multivariate-testing
+slug: /multivariate-testing
 title: Multivariate Testing
 tags:
   - Testing & Validation
@@ -24,9 +25,9 @@ Numerous factors impact customer behaviour; this process can be used to test alt
 
 #### Related Terms
 
-* [A/B Testing](/a/ab-testing)
-* [Data-Driven Design](/d/data-driven-design)
-* [User Testing](/u/user-testing)
+* [A/B Testing](/ab-testing)
+* [Data-Driven Design](/data-driven-design)
+* [User Testing](/user-testing)
 
 #### Resources
 

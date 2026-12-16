@@ -1,5 +1,6 @@
 ---
 id: cognitive-bias
+slug: /cognitive-bias
 title: Cognitive Bias
 tags:
   - UX Laws & Psychology
@@ -32,9 +33,9 @@ For example:
 
 #### Related Terms
 
-* [Anchoring](/a/anchoring)
-* [Social Proof](/s/social-proof)
-* [Dark Patterns](/d/dark-patterns)
+* [Anchoring](/anchoring)
+* [Social Proof](/social-proof)
+* [Dark Patterns](/dark-patterns)
 
 #### Resources
 

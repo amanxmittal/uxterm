@@ -1,5 +1,6 @@
 ---
 id: design-pattern
+slug: /design-pattern
 title: Design Pattern
 tags:
   - UI & Visual Design
@@ -31,9 +32,9 @@ Common responses that achieve the opposite (negative!) effect are named anti-pat
 
 #### Related Terms
 
-* [Pattern Library](/p/pattern-library)
-* [Anti-Pattern](/a/anti-pattern)
-* [Recognition over Recall](/r/recognition-over-recall)
+* [Pattern Library](/pattern-library)
+* [Anti-Pattern](/anti-pattern)
+* [Recognition over Recall](/recognition-over-recall)
 
 #### Resources
 

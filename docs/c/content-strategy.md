@@ -1,5 +1,6 @@
 ---
 id: content-strategy
+slug: /content-strategy
 title: Content Strategy
 tags:
   - Information Architecture
@@ -24,9 +25,9 @@ Though content strategy is related to information architecture, the latter is mo
 
 #### Related Terms
 
-* [Information Architecture](/i/information-architecture)
-* [Cooperative Principle](/c/cooperative-principle)
-* [Searchability](/s/searchability)
+* [Information Architecture](/information-architecture)
+* [Cooperative Principle](/cooperative-principle)
+* [Searchability](/searchability)
 
 #### Resources
 

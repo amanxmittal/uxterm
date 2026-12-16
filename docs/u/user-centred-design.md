@@ -1,5 +1,6 @@
 ---
 id: user-centred-design
+slug: /user-centred-design
 title: User Centred Design
 tags:
   - User Research
@@ -22,9 +23,9 @@ UCD was originally conceived by Donald Norman in his book Design of Everyday Thi
 
 #### Related Terms
 
-* [User Experience](/u/user-experience)
-* [Participatory Design](/p/participatory-design)
-* [Iterative Design](/i/iterative-design)
+* [User Experience](/user-experience)
+* [Participatory Design](/participatory-design)
+* [Iterative Design](/iterative-design)
 
 #### Resources
 

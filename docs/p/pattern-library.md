@@ -1,5 +1,6 @@
 ---
 id: pattern-library
+slug: /pattern-library
 title: Pattern Library
 tags:
   - UI & Visual Design
@@ -24,9 +25,9 @@ In large organisations where multiple disparate teams are working on a website, 
 
 #### Related Terms
 
-* [Design Pattern](/d/design-pattern)
-* [Atomic Design](/a/atomic-design)
-* [Style Tiles](/s/style-tiles)
+* [Design Pattern](/design-pattern)
+* [Atomic Design](/atomic-design)
+* [Style Tiles](/style-tiles)
 
 #### Resources
 

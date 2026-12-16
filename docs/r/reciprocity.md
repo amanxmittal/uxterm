@@ -1,5 +1,6 @@
 ---
 id: reciprocity
+slug: /reciprocity
 title: Reciprocity
 tags:
   - UX Laws & Psychology
@@ -23,9 +24,9 @@ The balance of the value of the offer and the effort required of the user should
 
 #### Related Terms
 
-* [Persuasive Design](/p/persuasive-design)
-* [Social Proof](/s/social-proof)
-* [Kairos](/k/kairos)
+* [Persuasive Design](/persuasive-design)
+* [Social Proof](/social-proof)
+* [Kairos](/kairos)
 
 #### Resources
 

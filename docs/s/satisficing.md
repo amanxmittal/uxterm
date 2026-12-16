@@ -1,5 +1,6 @@
 ---
 id: satisficing
+slug: /satisficing
 title: Satisficing
 tags:
   - UX Laws & Psychology
@@ -23,9 +24,9 @@ For example, don't presume users are prepared to take additional steps to reach 
 
 #### Related Terms
 
-* [Cognitive Load](/c/cognitive-load)
-* [Findability](/f/findability)
-* [The 'Good Enough' Principle](/t/the-good-enough-principle)
+* [Cognitive Load](/cognitive-load)
+* [Findability](/findability)
+* [The 'Good Enough' Principle](/the-good-enough-principle)
 
 #### Resources
 

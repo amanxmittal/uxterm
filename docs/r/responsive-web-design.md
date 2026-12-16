@@ -1,5 +1,6 @@
 ---
 id: responsive-web-design
+slug: /responsive-web-design
 title: Responsive Web Design (RWD)
 tags:
   - UI & Visual Design
@@ -23,9 +24,9 @@ It is important to note that responsive web design (RWD) only affects the layout
 
 #### Related Terms
 
-* [Mobile-First Design](/m/mobile-first-design)
-* [Adaptive Web Design (AWD)](/a/adaptive-web-design)
-* [Grid](/g/grid)
+* [Mobile-First Design](/mobile-first-design)
+* [Adaptive Web Design (AWD)](/adaptive-web-design)
+* [Grid](/grid)
 
 #### Resources
 

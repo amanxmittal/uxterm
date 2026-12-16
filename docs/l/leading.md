@@ -1,5 +1,6 @@
 ---
 id: leading
+slug: /leading
 title: Leading
 tags:
   - UI & Visual Design
@@ -24,9 +25,9 @@ Leading is also used to create vertical rhythm on pages. Techniques include main
 
 #### Related Terms
 
-* [Legibility vs Readability](/l/legibility-vs-readability)
-* [Modular Scale](/m/modular-scale)
-* [Web Accessibility](/w/web-accessibility)
+* [Legibility vs Readability](/legibility-vs-readability)
+* [Modular Scale](/modular-scale)
+* [Web Accessibility](/web-accessibility)
 
 #### Resources
 

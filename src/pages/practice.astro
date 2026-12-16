@@ -1,0 +1,13 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PracticeDeck from '../components/PracticeDeck/index.jsx';
+---
+
+<BaseLayout
+  title="UX Practice: Flashcards & Quiz"
+  description="Test your UX design terminology, interview readiness, and engineering fundamentals with interactive flashcards and multiple-choice prompts."
+  canonicalPath="/practice"
+  activeNav="practice"
+>
+  <PracticeDeck client:load />
+</BaseLayout>

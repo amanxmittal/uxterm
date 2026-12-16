@@ -1,5 +1,6 @@
 ---
 id: visual-weight
+slug: /visual-weight
 title: Visual Weight
 tags:
   - UI & Visual Design
@@ -23,9 +24,9 @@ By carefully balancing all of these options, a visual hierarchy, symmetry, balan
 
 #### Related Terms
 
-* [Gestalt Laws of Grouping](/g/gestalt-laws-of-grouping)
-* [Color Theory](/c/color-theory)
-* [Signal-to-Noise Ratio](/s/signal-to-noise-ratio)
+* [Gestalt Laws of Grouping](/gestalt-laws-of-grouping)
+* [Color Theory](/color-theory)
+* [Signal-to-Noise Ratio](/signal-to-noise-ratio)
 
 #### Resources
 

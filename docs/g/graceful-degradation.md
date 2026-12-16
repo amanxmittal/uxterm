@@ -1,5 +1,6 @@
 ---
 id: graceful-degradation
+slug: /graceful-degradation
 title: Graceful Degradation
 tags:
   - UI & Visual Design
@@ -26,9 +27,9 @@ The approach is associated and compared to progressive enhancement. Both approac
 
 #### Related Terms
 
-* [Progressive Enhancement](/p/progressive-enhancement)
-* [Adaptive Web Design (AWD)](/a/adaptive-web-design)
-* [Web Accessibility](/w/web-accessibility)
+* [Progressive Enhancement](/progressive-enhancement)
+* [Adaptive Web Design (AWD)](/adaptive-web-design)
+* [Web Accessibility](/web-accessibility)
 
 #### Resources
 

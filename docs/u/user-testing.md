@@ -1,5 +1,6 @@
 ---
 id: user-testing
+slug: /user-testing
 title: User Testing
 tags:
   - Testing & Validation
@@ -40,9 +41,9 @@ User testing is also known as usability evaluation.
 
 #### Related Terms
 
-* [Think-Aloud Protocol](/t/think-aloud-protocol)
-* [Heuristic Evaluation](/h/heuristic-evaluation)
-* [A/B Testing](/a/ab-testing)
+* [Think-Aloud Protocol](/think-aloud-protocol)
+* [Heuristic Evaluation](/heuristic-evaluation)
+* [A/B Testing](/ab-testing)
 
 #### Resources
 

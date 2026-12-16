@@ -1,5 +1,6 @@
 ---
 id: tunnelling
+slug: /tunnelling
 title: Tunnelling
 tags:
   - UX Laws & Psychology
@@ -26,9 +27,9 @@ In addition to helping users to complete tasks, tunnelling can also persuade use
 
 #### Related Terms
 
-* [Persuasive Design](/p/persuasive-design)
-* [Call to Action](/c/call-to-action)
-* [Constraint](/c/constraint)
+* [Persuasive Design](/persuasive-design)
+* [Call to Action](/call-to-action)
+* [Constraint](/constraint)
 
 #### Resources
 

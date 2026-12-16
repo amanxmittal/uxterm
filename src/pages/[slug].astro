@@ -1,0 +1,575 @@
+---
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PosterArtwork from '../components/PosterArtwork/index.jsx';
+import LabMount from '../components/InteractiveDemos/LabMount.jsx';
+import { GLOSSARY_TERMS } from '../data/glossaryIndex';
+import { DISCIPLINES, getDisciplineTheme } from '../data/disciplines';
+import { TERM_SPECS } from '../data/termSpecs';
+import termInsights from '../data/termInsights.json';
+
+export async function getStaticPaths() {
+  const entries = await getCollection('terms');
+  const sorted = [...entries].sort((a, b) =>
+    a.data.title.localeCompare(b.data.title)
+  );
+
+  return sorted.map((entry, idx) => {
+    const slug = entry.data.slug.replace(/^\/+/, '');
+    const prev = sorted[(idx - 1 + sorted.length) % sorted.length];
+    const next = sorted[(idx + 1) % sorted.length];
+    return {
+      params: { slug },
+      props: {
+        entry,
+        plateNumber: String(idx + 1).padStart(3, '0'),
+        prevTerm: { title: prev.data.title, slug: prev.data.slug },
+        nextTerm: { title: next.data.title, slug: next.data.slug },
+      },
+    };
+  });
+}
+
+const { entry, plateNumber, prevTerm, nextTerm } = Astro.props;
+const { Content } = await render(entry);
+
+const { id, slug, title, tags, description } = entry.data;
+const primaryTag = tags[0] || 'UI & Visual Design';
+const theme = getDisciplineTheme(primaryTag);
+const spec = TERM_SPECS[id] || null;
+const insight = termInsights[slug] || {};
+
+const siteUrl = 'https://uxterm.amanmittal.me';
+const canonicalUrl = `${siteUrl}${slug}`;
+const primaryTopicSlug = DISCIPLINES[primaryTag]?.slug;
+
+const faqEntries = [
+  {
+    '@type': 'Question',
+    name: `What is ${title} in UX design?`,
+    acceptedAnswer: { '@type': 'Answer', text: description },
+  },
+];
+if (insight.example) {
+  faqEntries.push({
+    '@type': 'Question',
+    name: `What is a real-world example of ${title}?`,
+    acceptedAnswer: { '@type': 'Answer', text: insight.example },
+  });
+}
+if (insight.interview) {
+  faqEntries.push({
+    '@type': 'Question',
+    name: `How do you explain ${title} in a UX interview?`,
+    acceptedAnswer: { '@type': 'Answer', text: insight.interview },
+  });
+}
+
+const breadcrumbItems = [
+  { '@type': 'ListItem', position: 1, name: 'Glossary', item: `${siteUrl}/` },
+];
+if (primaryTopicSlug) {
+  breadcrumbItems.push({
+    '@type': 'ListItem',
+    position: 2,
+    name: primaryTag,
+    item: `${siteUrl}/tags/${primaryTopicSlug}`,
+  });
+}
+breadcrumbItems.push({
+  '@type': 'ListItem',
+  position: breadcrumbItems.length + 1,
+  name: title,
+  item: canonicalUrl,
+});
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'DefinedTerm',
+      '@id': `${canonicalUrl}#term`,
+      name: title,
+      description,
+      url: canonicalUrl,
+      termCode: id,
+      inDefinedTermSet: {
+        '@type': 'DefinedTermSet',
+        '@id': `${siteUrl}/#glossary`,
+        name: 'The Ultimate UX Design Glossary',
+        url: `${siteUrl}/`,
+      },
+    },
+    { '@type': 'BreadcrumbList', itemListElement: breadcrumbItems },
+    { '@type': 'FAQPage', mainEntity: faqEntries },
+  ],
+};
+
+const hasLab = [
+  'fitts-law',
+  'hicks-law',
+  'gestalt-laws-of-grouping',
+  'web-accessibility',
+  'inclusive-design',
+  'color-theory',
+  'chunking',
+  'millers-law',
+  'progressive-disclosure',
+  'leading',
+].includes(id);
+
+const practiceTopicHref = `/practice?topic=${encodeURIComponent(primaryTag)}`;
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  canonicalPath={slug}
+  activeNav="glossary"
+>
+  <script
+    slot="head"
+    type="application/ld+json"
+    set:html={JSON.stringify(jsonLd)}
+  />
+
+  <main class="specimen-page">
+    <nav class="specimen-crumb" aria-label="Breadcrumb">
+      <a href="/">All Posters</a>
+      <span aria-hidden="true">/</span>
+      {primaryTopicSlug ? (
+        <a href={`/tags/${primaryTopicSlug}`}>{primaryTag}</a>
+      ) : (
+        <span>{primaryTag}</span>
+      )}
+      <span aria-hidden="true">/</span>
+      <span class="specimen-crumb__current">{title}</span>
+    </nav>
+
+    <section
+      class="specimen-hero"
+      style={`background-color: ${theme.posterBg}; color: ${theme.posterInk};`}
+    >
+      <div class="specimen-hero__copy">
+        <div class="specimen-hero__meta" style={`color: ${theme.posterMuted};`}>
+          <span class="specimen-plate">PLATE {plateNumber} / {GLOSSARY_TERMS.length}</span>
+          {spec?.metric && (
+            <span class="specimen-metric" style={`color: ${theme.posterAccent};`}>
+              {spec.metric}
+            </span>
+          )}
+        </div>
+
+        <h1 class="specimen-hero__title">{title}</h1>
+        <p class="specimen-hero__thesis" style={`color: ${theme.posterMuted};`}>
+          {description}
+        </p>
+
+        <div class="specimen-hero__tags">
+          {tags.map((tag) => {
+            const tSlug = DISCIPLINES[tag]?.slug;
+            return tSlug ? (
+              <a
+                href={`/tags/${tSlug}`}
+                class="hero-tag"
+                style={`color: ${theme.posterInk}; border-color: rgba(255,255,255,0.22);`}
+              >
+                {tag}
+              </a>
+            ) : null;
+          })}
+        </div>
+      </div>
+
+      <div class="specimen-hero__art">
+        <PosterArtwork
+          id={id}
+          title={title}
+          plateNumber={plateNumber}
+          accent={theme.posterAccent}
+          ink={theme.posterInk}
+          muted={theme.posterMuted}
+        />
+      </div>
+    </section>
+
+    {hasLab && (
+      <section class="specimen-lab" aria-label="Interactive Concept Lab">
+        <LabMount termId={id} client:load />
+      </section>
+    )}
+
+    {spec && (
+      <section class="engineer-strip" aria-label="Engineering Specification">
+        <div class="engineer-card">
+          <div class="engineer-card__head">
+            <h2 class="engineer-card__title">In Code &amp; Production</h2>
+            {spec.metric && <code class="engineer-card__metric">{spec.metric}</code>}
+          </div>
+          <p class="engineer-card__body">{spec.inCode}</p>
+          {spec.snippet && (
+            <pre class="engineer-card__code"><code>{spec.snippet}</code></pre>
+          )}
+        </div>
+
+        {spec.trap && (
+          <div class="trap-card">
+            <h2 class="trap-card__title">Common Pitfall</h2>
+            <p class="trap-card__body">{spec.trap}</p>
+          </div>
+        )}
+      </section>
+    )}
+
+    <article class="specimen-prose">
+      <Content />
+    </article>
+
+    <nav class="specimen-pager" aria-label="Concept Navigation">
+      <a href={prevTerm.slug} class="pager-btn" data-nav="prev">
+        <span class="pager-btn__dir">← Previous</span>
+        <span class="pager-btn__name">{prevTerm.title}</span>
+      </a>
+
+      <div class="pager-center">
+        <a href={practiceTopicHref} class="pager-practice">
+          Practice {primaryTag} →
+        </a>
+      </div>
+
+      <a href={nextTerm.slug} class="pager-btn pager-btn--right" data-nav="next">
+        <span class="pager-btn__dir">Next →</span>
+        <span class="pager-btn__name">{nextTerm.title}</span>
+      </a>
+    </nav>
+  </main>
+
+  <script is:inline>
+    (function () {
+      const bindArrowNav = () => {
+        if (window.__uxtermPagerBound) return;
+        window.__uxtermPagerBound = true;
+        window.addEventListener('keydown', (e) => {
+          if (e.metaKey || e.ctrlKey || e.altKey) return;
+          const tag = e.target?.tagName;
+          if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || e.target?.isContentEditable) {
+            return;
+          }
+          if (e.key === 'ArrowLeft') {
+            const prev = document.querySelector('a[data-nav="prev"]');
+            if (prev) window.location.href = prev.getAttribute('href');
+          } else if (e.key === 'ArrowRight') {
+            const next = document.querySelector('a[data-nav="next"]');
+            if (next) window.location.href = next.getAttribute('href');
+          }
+        });
+      };
+      bindArrowNav();
+      document.addEventListener('astro:page-load', bindArrowNav);
+    })();
+  </script>
+</BaseLayout>
+
+<style lang="scss">
+  .specimen-page {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 24px clamp(16px, 3vw, 32px) 84px;
+  }
+
+  .specimen-crumb {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 18px;
+    font-size: 13px;
+    color: var(--ink-muted);
+
+    a {
+      color: var(--ink-secondary);
+      text-decoration: none;
+      font-weight: 500;
+
+      &:hover {
+        color: var(--accent-text);
+      }
+    }
+  }
+
+  .specimen-crumb__current {
+    color: var(--ink-primary);
+    font-weight: 600;
+  }
+
+  .specimen-hero {
+    border-radius: var(--radius-poster);
+    padding: clamp(24px, 4vw, 40px);
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    align-items: center;
+    margin-bottom: 28px;
+
+    @media (min-width: 780px) {
+      grid-template-columns: 1.35fr 0.9fr;
+      gap: 36px;
+    }
+  }
+
+  .specimen-hero__meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 18px;
+    align-items: center;
+    margin-bottom: 12px;
+    font-family: var(--font-mono);
+    font-size: 11.5px;
+    letter-spacing: 0.04em;
+  }
+
+  .specimen-hero__title {
+    margin: 0 0 10px;
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 4.2vw, 3.1rem);
+    line-height: 1.06;
+    letter-spacing: -0.03em;
+    color: inherit;
+  }
+
+  .specimen-hero__thesis {
+    margin: 0 0 18px;
+    font-size: 17px;
+    line-height: 1.5;
+    max-width: 56ch;
+  }
+
+  .specimen-hero__tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .hero-tag {
+    padding: 4px 10px;
+    border-radius: var(--radius-sm);
+    border: 1px solid rgba(255, 255, 255, 0.24);
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.15s ease;
+
+    &:hover {
+      background-color: rgba(255, 255, 255, 0.12);
+    }
+  }
+
+  .specimen-hero__art {
+    width: 100%;
+    max-width: 340px;
+    margin: 0 auto;
+  }
+
+  .specimen-lab {
+    margin-bottom: 28px;
+  }
+
+  .engineer-strip {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-bottom: 32px;
+
+    @media (min-width: 760px) {
+      grid-template-columns: 1.5fr 1fr;
+    }
+  }
+
+  .engineer-card,
+  .trap-card {
+    padding: 20px 22px;
+    border-radius: var(--radius-poster);
+    border: 1px solid var(--border-hairline);
+    background-color: var(--surface-elevated);
+  }
+
+  .trap-card {
+    background-color: var(--surface-subtle);
+  }
+
+  .engineer-card__head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+
+  .engineer-card__title,
+  .trap-card__title {
+    margin: 0 0 8px;
+    font-family: var(--font-display);
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--ink-primary);
+  }
+
+  .engineer-card__title {
+    margin-bottom: 0;
+  }
+
+  .engineer-card__metric {
+    font-size: 11.5px;
+    padding: 2px 7px;
+    border-radius: var(--radius-sm);
+    background-color: var(--surface-subtle);
+    color: var(--accent-text);
+  }
+
+  .engineer-card__body,
+  .trap-card__body {
+    margin: 0;
+    font-size: 14.5px;
+    line-height: 1.6;
+    color: var(--ink-secondary);
+  }
+
+  .engineer-card__code {
+    margin: 12px 0 0;
+    padding: 12px 14px;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-hairline);
+    background-color: var(--surface-subtle);
+    font-size: 12.5px;
+    line-height: 1.5;
+    color: var(--ink-primary);
+    overflow-x: auto;
+  }
+
+  .specimen-prose {
+    max-width: 68ch;
+    font-size: 17px;
+    line-height: 1.68;
+    color: var(--ink-secondary);
+
+    :global(h4) {
+      margin: 34px 0 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border-hairline);
+      font-family: var(--font-display);
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--ink-primary);
+    }
+
+    :global(p) {
+      margin: 0 0 16px;
+    }
+
+    :global(strong) {
+      color: var(--ink-primary);
+    }
+
+    :global(ul),
+    :global(ol) {
+      margin: 0 0 18px;
+      padding-left: 22px;
+    }
+
+    :global(li) {
+      margin-bottom: 8px;
+    }
+
+    :global(a) {
+      color: var(--accent-text);
+      font-weight: 500;
+      text-decoration: underline;
+      text-decoration-color: rgba(200, 81, 0, 0.35);
+
+      &:hover {
+        color: var(--ink-primary);
+        text-decoration-color: var(--ink-primary);
+      }
+    }
+
+    :global(code) {
+      font-size: 0.88em;
+      padding: 2px 6px;
+      border-radius: 4px;
+      background-color: var(--surface-subtle);
+      color: var(--ink-primary);
+    }
+  }
+
+  .specimen-pager {
+    margin-top: 56px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border-hairline);
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+    align-items: center;
+
+    @media (min-width: 720px) {
+      grid-template-columns: 1fr auto 1fr;
+    }
+  }
+
+  .pager-btn {
+    padding: 14px 16px;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-hairline);
+    background-color: var(--surface-elevated);
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    transition: border-color 0.15s ease;
+
+    &:hover {
+      border-color: var(--accent-fill);
+
+      .pager-btn__name {
+        color: var(--accent-text);
+      }
+    }
+  }
+
+  .pager-btn--right {
+    @media (min-width: 720px) {
+      text-align: right;
+    }
+  }
+
+  .pager-btn__dir {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: var(--ink-muted);
+  }
+
+  .pager-btn__name {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--ink-primary);
+  }
+
+  .pager-center {
+    display: flex;
+    justify-content: center;
+  }
+
+  .pager-practice {
+    padding: 10px 16px;
+    border-radius: var(--radius-md);
+    background-color: var(--ink-primary);
+    color: var(--surface-canvas);
+    text-decoration: none;
+    font-size: 13.5px;
+    font-weight: 600;
+
+    &:hover {
+      opacity: 0.9;
+    }
+  }
+</style>

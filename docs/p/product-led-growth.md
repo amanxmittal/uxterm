@@ -1,5 +1,6 @@
 ---
 id: product-led-growth
+slug: /product-led-growth
 title: Product-Led Growth (PLG)
 description: A business and UX strategy where the product itself—through self-serve onboarding, free value, and viral loops—drives acquisition, retention, and expansion.
 tags:
@@ -26,9 +27,9 @@ Because users can evaluate and abandon self-serve software in minutes, UX direct
 
 #### Related Terms
 
-* [Minimum Viable Product (MVP)](/m/minimum-viable-product)
-* [Lean UX](/l/lean-ux)
-* [Reciprocity](/r/reciprocity)
+* [Minimum Viable Product (MVP)](/minimum-viable-product)
+* [Lean UX](/lean-ux)
+* [Reciprocity](/reciprocity)
 
 #### Resources
 

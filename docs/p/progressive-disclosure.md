@@ -1,5 +1,6 @@
 ---
 id: progressive-disclosure
+slug: /progressive-disclosure
 title: Progressive Disclosure
 tags:
   - UI & Visual Design
@@ -24,9 +25,9 @@ The prioritisation of information should be carefully researched and verified to
 
 #### Related Terms
 
-* [Cognitive Load](/c/cognitive-load)
-* [Hick's Law](/h/hicks-law)
-* [Flexibility-Usability Tradeoff](/f/flexibility-usability-tradeoff)
+* [Cognitive Load](/cognitive-load)
+* [Hick's Law](/hicks-law)
+* [Flexibility-Usability Tradeoff](/flexibility-usability-tradeoff)
 
 #### Resources
 

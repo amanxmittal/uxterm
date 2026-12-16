@@ -1,5 +1,6 @@
 ---
 id: think-aloud-protocol
+slug: /think-aloud-protocol
 title: Think-Aloud Protocol
 tags:
   - User Research
@@ -26,9 +27,9 @@ A slightly different method is the Talk-Aloud Protocol. Users only describe thei
 
 #### Related Terms
 
-* [User Testing](/u/user-testing)
-* [Heuristic Evaluation](/h/heuristic-evaluation)
-* [Eye Tracking](/e/eye-tracking)
+* [User Testing](/user-testing)
+* [Heuristic Evaluation](/heuristic-evaluation)
+* [Eye Tracking](/eye-tracking)
 
 #### Resources
 

@@ -1,5 +1,6 @@
 ---
 id: ui-states
+slug: /ui-states
 title: UI States (Empty, Loading, Error)
 description: Designing all interface states—empty, loading/skeleton, partial, error, and optimistic—rather than only the ideal populated screen.
 tags:
@@ -28,9 +29,9 @@ The five essential UI states (often called the *State Stack*):
 
 #### Related Terms
 
-* [Microinteractions](/m/microinteractions)
-* [Learnability](/l/learnability)
-* [Graceful Degradation](/g/graceful-degradation)
+* [Microinteractions](/microinteractions)
+* [Learnability](/learnability)
+* [Graceful Degradation](/graceful-degradation)
 
 #### Resources
 

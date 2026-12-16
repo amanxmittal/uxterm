@@ -1,5 +1,6 @@
 ---
 id: ockhams-razor
+slug: /ockhams-razor
 title: Ockham's Razor
 tags:
   - UX Laws & Psychology
@@ -22,9 +23,9 @@ Like the 80/20 rule and signal-to- noise ratio, Ockham's Razor is often cited to
 
 #### Related Terms
 
-* [The KISS Principle](/t/the-kiss-principle)
-* [Signal-to-Noise Ratio](/s/signal-to-noise-ratio)
-* [Progressive Disclosure](/p/progressive-disclosure)
+* [The KISS Principle](/the-kiss-principle)
+* [Signal-to-Noise Ratio](/signal-to-noise-ratio)
+* [Progressive Disclosure](/progressive-disclosure)
 
 #### Resources
 

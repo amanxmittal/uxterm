@@ -1,5 +1,6 @@
 ---
 id:  color-theory
+slug: /color-theory
 title: Color Theory
 tags:
   - UI & Visual Design
@@ -26,9 +27,9 @@ Beyond concerns of clarity and visual appeal, designers can consider the perceiv
 
 #### Related Terms
 
-* [Web Accessibility](/w/web-accessibility)
-* [Visual Weight](/v/visual-weight)
-* [Style Tiles](/s/style-tiles)
+* [Web Accessibility](/web-accessibility)
+* [Visual Weight](/visual-weight)
+* [Style Tiles](/style-tiles)
 
 #### Resources
 

@@ -1,5 +1,6 @@
 ---
 id: iterative-design
+slug: /iterative-design
 title: Iterative Design
 tags:
   - Product Strategy
@@ -24,9 +25,9 @@ This is a cost-effective approach to design because if you can recognise issues 
 
 #### Related Terms
 
-* [Rapid Prototyping](/r/rapid-prototyping)
-* [Lean UX](/l/lean-ux)
-* [User Testing](/u/user-testing)
+* [Rapid Prototyping](/rapid-prototyping)
+* [Lean UX](/lean-ux)
+* [User Testing](/user-testing)
 
 #### Resources
 

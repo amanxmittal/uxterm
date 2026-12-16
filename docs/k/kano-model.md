@@ -1,5 +1,6 @@
 ---
 id: kano-model
+slug: /kano-model
 title: Kano Model
 tags:
   - Product Strategy
@@ -28,9 +29,9 @@ The model can also to be used to track the shift of features over time as innova
 
 #### Related Terms
 
-* [Minimum Viable Product (MVP)](/m/minimum-viable-product)
-* [The 'Good Enough' Principle](/t/the-good-enough-principle)
-* [Data-Driven Design](/d/data-driven-design)
+* [Minimum Viable Product (MVP)](/minimum-viable-product)
+* [The 'Good Enough' Principle](/the-good-enough-principle)
+* [Data-Driven Design](/data-driven-design)
 
 #### Resources
 

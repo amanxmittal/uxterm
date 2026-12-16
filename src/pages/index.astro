@@ -1,0 +1,139 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PosterGallery from '../components/PosterGallery/index.jsx';
+import { GLOSSARY_TERMS } from '../data/glossaryIndex';
+
+const siteUrl = 'https://uxterm.amanmittal.me';
+const tagline =
+  '100 UX laws, research patterns, and front-end engineering realities crafted for product designers, builders, and interviews.';
+
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': `${siteUrl}/#website`,
+      name: 'UX Terms',
+      url: `${siteUrl}/`,
+      description: tagline,
+      inLanguage: 'en',
+      author: {
+        '@type': 'Person',
+        name: 'Aman Mittal',
+        url: 'https://amanmittal.me',
+      },
+    },
+    {
+      '@type': 'DefinedTermSet',
+      '@id': `${siteUrl}/#glossary`,
+      name: 'The Ultimate UX Design Glossary',
+      description: tagline,
+      url: `${siteUrl}/`,
+      inLanguage: 'en',
+      hasDefinedTerm: GLOSSARY_TERMS.map((term) => ({
+        '@type': 'DefinedTerm',
+        name: term.title,
+        description: term.summary,
+        url: `${siteUrl}${term.slug}`,
+        inDefinedTermSet: `${siteUrl}/#glossary`,
+      })),
+    },
+  ],
+};
+---
+
+<BaseLayout
+  title="The Ultimate UX Design Glossary"
+  description={tagline}
+  canonicalPath="/"
+  activeNav="glossary"
+>
+  <script
+    slot="head"
+    type="application/ld+json"
+    set:html={JSON.stringify(structuredData)}
+  />
+
+  <main class="home-page">
+    <header class="home-hero">
+      <div class="home-hero__text">
+        <h1 class="home-hero__title">The Ultimate UX Design Glossary</h1>
+        <p class="home-hero__lead">
+          100 UX laws, research patterns, and front-end engineering realities crafted for designers and builders.
+        </p>
+      </div>
+    </header>
+
+    <PosterGallery client:load />
+
+    <section class="author-colophon" aria-label="About the Author">
+      <h2 class="author-colophon__heading">About this guide</h2>
+      <p class="author-colophon__copy">
+        Built by{' '}
+        <a href="https://amanmittal.me" target="_blank" rel="noopener noreferrer">
+          Aman Mittal
+        </a>
+        , a User Experience Designer with a Computer Science foundation working on national-scale digital public infrastructure including DigiLocker, API-Setu, and National Academic Depository at Digital India Corporation. Every entry bridges design intuition with how interfaces behave in real code and high-stakes interviews.
+      </p>
+    </section>
+  </main>
+</BaseLayout>
+
+<style lang="scss">
+  .home-page {
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 32px clamp(16px, 3vw, 32px) 72px;
+  }
+
+  .home-hero {
+    margin-bottom: 22px;
+  }
+
+  .home-hero__text {
+    max-width: 68ch;
+  }
+
+  .home-hero__title {
+    margin: 0 0 8px;
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 4vw, 3.1rem);
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    font-weight: 700;
+    color: var(--ink-primary);
+  }
+
+  .home-hero__lead {
+    margin: 0;
+    font-size: 16.5px;
+    line-height: 1.55;
+    color: var(--ink-secondary);
+  }
+
+  .author-colophon {
+    margin-top: 56px;
+    padding-top: 28px;
+    border-top: 1px solid var(--border-hairline);
+    max-width: 70ch;
+  }
+
+  .author-colophon__heading {
+    margin: 0 0 10px;
+    font-family: var(--font-display);
+    font-size: 19px;
+    font-weight: 700;
+    color: var(--ink-primary);
+  }
+
+  .author-colophon__copy {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--ink-secondary);
+
+    a {
+      font-weight: 600;
+    }
+  }
+</style>

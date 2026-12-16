@@ -1,5 +1,6 @@
 ---
 id: style-tiles
+slug: /style-tiles
 title: Style Tiles
 tags:
   - UI & Visual Design
@@ -21,9 +22,9 @@ Another similarity style tiles share with wireframes is their simplicity and low
 
 #### Related Terms
 
-* [Color Theory](/c/color-theory)
-* [Pattern Library](/p/pattern-library)
-* [Wireframe](/w/wireframe)
+* [Color Theory](/color-theory)
+* [Pattern Library](/pattern-library)
+* [Wireframe](/wireframe)
 
 #### Resources
 

@@ -1,5 +1,6 @@
 ---
 id: signal-to-noise-ratio
+slug: /signal-to-noise-ratio
 title: Signal-to-Noise Ratio
 tags:
   - UI & Visual Design
@@ -22,9 +23,9 @@ Designers should consider removing, hiding, or reducing the visual weight of uni
 
 #### Related Terms
 
-* [Ockham's Razor](/o/ockhams-razor)
-* [The KISS Principle](/t/the-kiss-principle)
-* [Visual Weight](/v/visual-weight)
+* [Ockham's Razor](/ockhams-razor)
+* [The KISS Principle](/the-kiss-principle)
+* [Visual Weight](/visual-weight)
 
 #### Resources
 

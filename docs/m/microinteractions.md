@@ -1,5 +1,6 @@
 ---
 id: microinteractions
+slug: /microinteractions
 title: Microinteractions
 description: Small, single-purpose interactive details that communicate system feedback, guide user actions, and add subtle polish.
 tags:
@@ -27,9 +28,9 @@ Every microinteraction has four parts:
 
 #### Related Terms
 
-* [Affordance](/a/affordance)
-* [UI States (Empty, Loading, Error)](/u/ui-states)
-* [Peak-end Rule](/p/peak-end-rule)
+* [Affordance](/affordance)
+* [UI States (Empty, Loading, Error)](/ui-states)
+* [Peak-end Rule](/peak-end-rule)
 
 #### Resources
 

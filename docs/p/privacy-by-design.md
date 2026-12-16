@@ -1,5 +1,6 @@
 ---
 id: privacy-by-design
+slug: /privacy-by-design
 title: Privacy by Design
 tags:
   - Accessibility & Ethics
@@ -24,9 +25,9 @@ These measures aim to minimise the risk of data breaches by maximising the prote
 
 #### Related Terms
 
-* [Dark Patterns](/d/dark-patterns)
-* [Cooperative Principle](/c/cooperative-principle)
-* [User Centred Design](/u/user-centred-design)
+* [Dark Patterns](/dark-patterns)
+* [Cooperative Principle](/cooperative-principle)
+* [User Centred Design](/user-centred-design)
 
 #### Resources
 

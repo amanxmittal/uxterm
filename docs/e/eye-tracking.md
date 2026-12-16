@@ -1,5 +1,6 @@
 ---
 id: eye-tracking
+slug: /eye-tracking
 title: Eye Tracking
 tags:
   - User Research
@@ -24,9 +25,9 @@ Due to the high sample rate, it is possible to precisely calculate useful statis
 
 #### Related Terms
 
-* [Think-Aloud Protocol](/t/think-aloud-protocol)
-* [Visual Weight](/v/visual-weight)
-* [The Fold](/t/the-fold)
+* [Think-Aloud Protocol](/think-aloud-protocol)
+* [Visual Weight](/visual-weight)
+* [The Fold](/the-fold)
 
 #### Resources
 

@@ -1,5 +1,6 @@
 ---
 id: folksonomy
+slug: /folksonomy
 title: Folksonomy
 tags:
   - Information Architecture
@@ -23,9 +24,9 @@ A folksonomy gives rise to collective intelligence. But, as it’s publicly sour
 
 #### Related Terms
 
-* [Information Architecture](/i/information-architecture)
-* [Card Sorting](/c/card-sorting)
-* [Findability](/f/findability)
+* [Information Architecture](/information-architecture)
+* [Card Sorting](/card-sorting)
+* [Findability](/findability)
 
 #### Resources
 

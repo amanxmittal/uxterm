@@ -1,5 +1,6 @@
 ---
 id: omni-channel-ux
+slug: /omni-channel-ux
 title: Omni-channel UX
 tags:
   - Product Strategy
@@ -26,9 +27,9 @@ It is important to consider not only the experience of each channel, but also ho
 
 #### Related Terms
 
-* [User Journey](/u/user-journey)
-* [Native, Web and Hybrid Apps](/n/native-web-hybrid-apps)
-* [Adaptive Web Design (AWD)](/a/adaptive-web-design)
+* [User Journey](/user-journey)
+* [Native, Web and Hybrid Apps](/native-web-hybrid-apps)
+* [Adaptive Web Design (AWD)](/adaptive-web-design)
 
 #### Resources
 

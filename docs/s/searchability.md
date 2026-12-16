@@ -1,5 +1,6 @@
 ---
 id: searchability
+slug: /searchability
 title: Searchability
 tags:
   - Information Architecture
@@ -26,9 +27,9 @@ However, a searchable site isn't only searchable on search engines. Users may al
 
 #### Related Terms
 
-* [Findability](/f/findability)
-* [Information Architecture](/i/information-architecture)
-* [Content Strategy](/c/content-strategy)
+* [Findability](/findability)
+* [Information Architecture](/information-architecture)
+* [Content Strategy](/content-strategy)
 
 #### Resources
 

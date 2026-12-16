@@ -1,5 +1,6 @@
 ---
 id: wireframe
+slug: /wireframe
 title: Wireframe
 tags:
   - UI & Visual Design
@@ -24,9 +25,9 @@ They come in many forms - anything from a simple pencil drawing to a detailed so
 
 #### Related Terms
 
-* [Rapid Prototyping](/r/rapid-prototyping)
-* [Paper Prototyping](/p/paper-prototyping)
-* [Sitemap](/s/sitemap)
+* [Rapid Prototyping](/rapid-prototyping)
+* [Paper Prototyping](/paper-prototyping)
+* [Sitemap](/sitemap)
 
 #### Resources
 

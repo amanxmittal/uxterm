@@ -1,5 +1,6 @@
 ---
 id: affordance
+slug: /affordance
 title: Affordance
 tags:
   - UI & Visual Design
@@ -28,9 +29,9 @@ Both actual and perceived affordances must be considered in design. Desired acti
 
 #### Related Terms
 
-* [Mapping](/m/mapping)
-* [Constraint](/c/constraint)
-* [Skeumorphism](/s/skeumorphism)
+* [Mapping](/mapping)
+* [Constraint](/constraint)
+* [Skeumorphism](/skeumorphism)
 
 #### Resources
 

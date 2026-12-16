@@ -1,5 +1,6 @@
 ---
 id: legibility-vs-readability
+slug: /legibility-vs-readability
 title: Legibility vs Readability
 tags:
   - UI & Visual Design
@@ -22,9 +23,9 @@ Readability concerns the content behind the text: the words chosen and the conce
 
 #### Related Terms
 
-* [Leading](/l/leading)
-* [Modular Scale](/m/modular-scale)
-* [Web Accessibility](/w/web-accessibility)
+* [Leading](/leading)
+* [Modular Scale](/modular-scale)
+* [Web Accessibility](/web-accessibility)
 
 #### Resources
 

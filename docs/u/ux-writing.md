@@ -1,5 +1,6 @@
 ---
 id: ux-writing
+slug: /ux-writing
 title: UX Writing & Content Design
 description: Crafting clear, human, action-oriented interface copy—labels, buttons, error messages, and onboarding—that guides users effortlessly.
 tags:
@@ -27,9 +28,9 @@ Core principles of effective UX writing:
 
 #### Related Terms
 
-* [Content Strategy](/c/content-strategy)
-* [Cooperative Principle](/c/cooperative-principle)
-* [Call to Action](/c/call-to-action)
+* [Content Strategy](/content-strategy)
+* [Cooperative Principle](/cooperative-principle)
+* [Call to Action](/call-to-action)
 
 #### Resources
 

@@ -1,0 +1,175 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { GLOSSARY_TERMS } from '../../data/glossaryIndex';
+import { DISCIPLINES, DISCIPLINE_ORDER } from '../../data/disciplines';
+
+const counts = {};
+for (const term of GLOSSARY_TERMS) {
+  for (const tag of term.tags) {
+    counts[tag] = (counts[tag] || 0) + 1;
+  }
+}
+---
+
+<BaseLayout
+  title="Explore by UX Discipline"
+  description="Browse all 100 UX design, UI engineering, research, and accessibility terms organized into seven core disciplines."
+  canonicalPath="/tags"
+  activeNav="glossary"
+>
+  <main class="tags-page">
+    <header class="tags-header">
+      <h1 class="tags-title">Explore by UX Discipline</h1>
+      <p class="tags-subtitle">
+        Seven core UX disciplines spanning 100 laws, research methods, and engineering patterns.
+      </p>
+    </header>
+
+    <section class="tags-grid" aria-label="UX Disciplines">
+      {DISCIPLINE_ORDER.map((label) => {
+        const meta = DISCIPLINES[label];
+        const count = counts[label] || 0;
+        return (
+          <article class="tag-card">
+            <a
+              href={`/tags/${meta.slug}`}
+              class="tag-card__banner"
+              style={`background-color: ${meta.posterBg}; color: ${meta.posterInk};`}
+            >
+              <span class="tag-card__count">{count} PLATES</span>
+              <h2 class="tag-card__title">{label}</h2>
+            </a>
+            <div class="tag-card__body">
+              <p class="tag-card__desc">{meta.description}</p>
+              <div class="tag-card__footer">
+                <a href={`/tags/${meta.slug}`} class="tag-card__link">
+                  View posters →
+                </a>
+                <a
+                  href={`/practice?topic=${encodeURIComponent(label)}`}
+                  class="tag-card__study"
+                >
+                  Study deck
+                </a>
+              </div>
+            </div>
+          </article>
+        );
+      })}
+    </section>
+  </main>
+</BaseLayout>
+
+<style lang="scss">
+  .tags-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 36px clamp(16px, 3vw, 32px) 80px;
+  }
+
+  .tags-header {
+    max-width: 68ch;
+    margin-bottom: 28px;
+  }
+
+  .tags-title {
+    margin: 0 0 8px;
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 4vw, 2.85rem);
+    line-height: 1.1;
+    letter-spacing: -0.025em;
+    color: var(--ink-primary);
+  }
+
+  .tags-subtitle {
+    margin: 0;
+    font-size: 16.5px;
+    color: var(--ink-secondary);
+  }
+
+  .tags-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+
+    @media (min-width: 640px) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    @media (min-width: 980px) {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  .tag-card {
+    display: flex;
+    flex-direction: column;
+    border-radius: var(--radius-poster);
+    border: 1px solid var(--border-hairline);
+    background-color: var(--surface-elevated);
+    overflow: hidden;
+  }
+
+  .tag-card__banner {
+    padding: 22px;
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .tag-card__count {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.05em;
+    opacity: 0.8;
+  }
+
+  .tag-card__title {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: 21px;
+    line-height: 1.2;
+    color: inherit;
+  }
+
+  .tag-card__body {
+    padding: 18px 22px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex: 1;
+    gap: 18px;
+  }
+
+  .tag-card__desc {
+    margin: 0;
+    font-size: 14.5px;
+    line-height: 1.55;
+    color: var(--ink-secondary);
+  }
+
+  .tag-card__footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 12px;
+    border-top: 1px solid var(--border-hairline);
+    font-size: 13.5px;
+    font-weight: 600;
+  }
+
+  .tag-card__link {
+    color: var(--accent-text);
+    text-decoration: none;
+  }
+
+  .tag-card__study {
+    color: var(--ink-muted);
+    text-decoration: none;
+
+    &:hover {
+      color: var(--ink-primary);
+    }
+  }
+</style>

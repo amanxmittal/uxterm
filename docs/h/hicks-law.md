@@ -1,13 +1,12 @@
 ---
 id: hicks-law
+slug: /hicks-law
 title: Hick's Law
 tags:
   - UX Laws & Psychology
   - UI & Visual Design
 description: "The time taken to make a decision increases as the number of options increases"
 ---
-
-import HicksLawDemo from '@site/src/components/InteractiveDemos/HicksLawDemo';
 
 #### Define
 
@@ -26,16 +25,14 @@ Hick's Law does **not** apply when:
 
 #### In Practice & Interviews
 
-<HicksLawDemo />
-
 * **Example:** Reducing a top navigation bar from 14 flat links to 5 clear categories with progressive submenus so first-time visitors choose a path faster.
 * **In an interview:** Add the crucial nuance: Hick's Law applies to *unfamiliar* or complex decision sets—don't blindly hide frequently used tools behind extra clicks just to shrink a count.
 
 #### Related Terms
 
-* [Fitts's Law](/f/fitts-law)
-* [Cognitive Load](/c/cognitive-load)
-* [Progressive Disclosure](/p/progressive-disclosure)
+* [Fitts's Law](/fitts-law)
+* [Cognitive Load](/cognitive-load)
+* [Progressive Disclosure](/progressive-disclosure)
 
 #### Resources
 

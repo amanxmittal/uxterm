@@ -1,5 +1,6 @@
 ---
 id: brainstorming
+slug: /brainstorming
 title: Brainstorming
 tags:
   - User Research
@@ -22,9 +23,9 @@ There are several key principles  that apply to both groups and  individuals. By
 
 #### Related Terms
 
-* [Participatory Design](/p/participatory-design)
-* [Rapid Prototyping](/r/rapid-prototyping)
-* [Paper Prototyping](/p/paper-prototyping)
+* [Participatory Design](/participatory-design)
+* [Rapid Prototyping](/rapid-prototyping)
+* [Paper Prototyping](/paper-prototyping)
 
 #### Resources
 

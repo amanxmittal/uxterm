@@ -1,5 +1,6 @@
 ---
 id: recognition-over-recall
+slug: /recognition-over-recall
 title: Recognition over Recall
 tags:
   - UX Laws & Psychology
@@ -26,9 +27,9 @@ Make options clearly visible and available to aid recognition memory. Don't rely
 
 #### Related Terms
 
-* [Heuristic Evaluation](/h/heuristic-evaluation)
-* [Cognitive Load](/c/cognitive-load)
-* [Affordance](/a/affordance)
+* [Heuristic Evaluation](/heuristic-evaluation)
+* [Cognitive Load](/cognitive-load)
+* [Affordance](/affordance)
 
 #### Resources
 

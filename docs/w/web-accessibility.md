@@ -1,13 +1,12 @@
 ---
 id: web-accessibility
+slug: /web-accessibility
 title: Web Accessibility
 tags:
   - Accessibility & Ethics
   - UI & Visual Design
 description: "The degree to which websites and web applications are available and usable by people, regardless of ability"
 ---
-
-import ContrastDemo from '@site/src/components/InteractiveDemos/ContrastDemo';
 
 #### Define
 
@@ -21,16 +20,14 @@ Web accessibility is not to be confused with web usability, which is the extent 
 
 #### In Practice & Interviews
 
-<ContrastDemo />
-
 * **Example:** Ensuring `4.5:1` text contrast, visible keyboard focus rings, descriptive alt text, and properly linked `<label>` elements so screen-reader and keyboard-only users can navigate effortlessly.
 * **In an interview:** Reference WCAG's POUR principles (Perceivable, Operable, Understandable, Robust) and explain how accessibility improves UX for everyone (curb-cut effect).
 
 #### Related Terms
 
-* [Progressive Enhancement](/p/progressive-enhancement)
-* [Color Theory](/c/color-theory)
-* [Legibility vs Readability](/l/legibility-vs-readability)
+* [Progressive Enhancement](/progressive-enhancement)
+* [Color Theory](/color-theory)
+* [Legibility vs Readability](/legibility-vs-readability)
 
 #### Resources
 

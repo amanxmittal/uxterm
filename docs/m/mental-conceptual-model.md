@@ -1,5 +1,6 @@
 ---
 id: mental-conceptual-model
+slug: /mental-conceptual-model
 title: Mental/Conceptual Model
 tags:
   - UX Laws & Psychology
@@ -22,9 +23,9 @@ A system's actual model, whether or not it is compatible with the user's own, is
 
 #### Related Terms
 
-* [Mapping](/m/mapping)
-* [Information Architecture](/i/information-architecture)
-* [Skeumorphism](/s/skeumorphism)
+* [Mapping](/mapping)
+* [Information Architecture](/information-architecture)
+* [Skeumorphism](/skeumorphism)
 
 #### Resources
 

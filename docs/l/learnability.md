@@ -1,5 +1,6 @@
 ---
 id: learnability
+slug: /learnability
 title: Learnability
 tags:
   - UX Laws & Psychology
@@ -26,9 +27,9 @@ Progressive disclosure is another technique that's valuable for increasing learn
 
 #### Related Terms
 
-* [Usability](/u/usability)
-* [Progressive Disclosure](/p/progressive-disclosure)
-* [Flexibility-Usability Tradeoff](/f/flexibility-usability-tradeoff)
+* [Usability](/usability)
+* [Progressive Disclosure](/progressive-disclosure)
+* [Flexibility-Usability Tradeoff](/flexibility-usability-tradeoff)
 
 #### Resources
 

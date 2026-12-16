@@ -1,5 +1,6 @@
 ---
 id: ux-vs-ui
+slug: /ux-vs-ui
 title: UX Versus UI
 tags:
   - UI & Visual Design
@@ -24,9 +25,9 @@ Some argue that UX and UI are synonymous as the output of UX is often manifested
 
 #### Related Terms
 
-* [User Experience](/u/user-experience)
-* [Usability](/u/usability)
-* [Aesthetic-Usability Effect](/a/aesthetic-usability-effect)
+* [User Experience](/user-experience)
+* [Usability](/usability)
+* [Aesthetic-Usability Effect](/aesthetic-usability-effect)
 
 #### Resources
 

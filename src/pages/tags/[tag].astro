@@ -1,0 +1,234 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PosterArtwork from '../../components/PosterArtwork/index.jsx';
+import { GLOSSARY_TERMS } from '../../data/glossaryIndex';
+import { DISCIPLINES, getDisciplineTheme } from '../../data/disciplines';
+
+export function getStaticPaths() {
+  return Object.entries(DISCIPLINES).map(([label, meta]) => ({
+    params: { tag: meta.slug },
+    props: { label, meta },
+  }));
+}
+
+const { label, meta } = Astro.props;
+const terms = GLOSSARY_TERMS.filter((t) => t.tags.includes(label));
+const theme = getDisciplineTheme(label);
+---
+
+<BaseLayout
+  title={`${label} (${terms.length} Concepts)`}
+  description={meta.description}
+  canonicalPath={`/tags/${meta.slug}`}
+  activeNav="glossary"
+>
+  <main class="tag-detail-page">
+    <a href="/tags" class="back-link">← All UX Disciplines</a>
+
+    <header class="tag-detail-header">
+      <div class="tag-detail-title-row">
+        <h1 class="tag-detail-title">{label}</h1>
+        <span class="tag-detail-count">{terms.length} concepts</span>
+      </div>
+      <p class="tag-detail-desc">{meta.description}</p>
+      <a
+        href={`/practice?topic=${encodeURIComponent(label)}`}
+        class="practice-cta"
+      >
+        Practice {label} Flashcards →
+      </a>
+    </header>
+
+    <section class="poster-grid" aria-label={`${label} concept posters`}>
+      {terms.map((term, idx) => {
+        const plateNumber = String(idx + 1).padStart(3, '0');
+        return (
+          <a href={term.slug} class="poster-card">
+            <div
+              class="poster-plate"
+              style={`background-color: ${theme.posterBg}; color: ${theme.posterInk};`}
+            >
+              <div class="plate-meta">
+                <span class="plate-no">NO. {plateNumber}</span>
+                <span class="plate-label" style={`color: ${theme.posterMuted};`}>
+                  {theme.shortLabel}
+                </span>
+              </div>
+              <div class="plate-art">
+                <PosterArtwork
+                  id={term.id}
+                  title={term.title}
+                  plateNumber={plateNumber}
+                  accent={theme.posterAccent}
+                  ink={theme.posterInk}
+                  muted={theme.posterMuted}
+                />
+              </div>
+            </div>
+            <div class="poster-body">
+              <h2 class="poster-title">{term.title}</h2>
+              <p class="poster-summary">{term.summary}</p>
+            </div>
+          </a>
+        );
+      })}
+    </section>
+  </main>
+</BaseLayout>
+
+<style lang="scss">
+  .tag-detail-page {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 32px clamp(16px, 3vw, 32px) 84px;
+  }
+
+  .back-link {
+    display: inline-block;
+    margin-bottom: 14px;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--ink-muted);
+    text-decoration: none;
+
+    &:hover {
+      color: var(--accent-text);
+    }
+  }
+
+  .tag-detail-header {
+    max-width: 72ch;
+    margin-bottom: 30px;
+  }
+
+  .tag-detail-title-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 10px;
+  }
+
+  .tag-detail-title {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 4vw, 2.85rem);
+    line-height: 1.1;
+    letter-spacing: -0.025em;
+    color: var(--ink-primary);
+  }
+
+  .tag-detail-count {
+    font-family: var(--font-mono);
+    font-size: 12.5px;
+    color: var(--ink-muted);
+  }
+
+  .tag-detail-desc {
+    margin: 0 0 18px;
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--ink-secondary);
+  }
+
+  .practice-cta {
+    display: inline-flex;
+    align-items: center;
+    height: 40px;
+    padding: 0 16px;
+    border-radius: var(--radius-md);
+    background-color: var(--ink-primary);
+    color: var(--surface-canvas);
+    text-decoration: none;
+    font-size: 13.5px;
+    font-weight: 600;
+
+    &:hover {
+      opacity: 0.9;
+    }
+  }
+
+  .poster-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+
+    @media (min-width: 620px) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    @media (min-width: 960px) {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  .poster-card {
+    display: flex;
+    flex-direction: column;
+    border-radius: var(--radius-poster);
+    border: 1px solid var(--border-hairline);
+    background-color: var(--surface-elevated);
+    overflow: hidden;
+    text-decoration: none;
+    color: inherit;
+    transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease;
+
+    &:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent-fill);
+
+      .poster-title {
+        color: var(--accent-text);
+      }
+    }
+  }
+
+  .poster-plate {
+    padding: 16px 18px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .plate-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .plate-no {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.05em;
+  }
+
+  .plate-label {
+    font-size: 11.5px;
+    font-weight: 600;
+  }
+
+  .plate-art {
+    width: 100%;
+    height: 112px;
+  }
+
+  .poster-body {
+    padding: 18px 18px 20px;
+  }
+
+  .poster-title {
+    margin: 0 0 6px;
+    font-family: var(--font-display);
+    font-size: 18px;
+    line-height: 1.25;
+    color: var(--ink-primary);
+    transition: color 0.15s ease;
+  }
+
+  .poster-summary {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--ink-secondary);
+  }
+</style>

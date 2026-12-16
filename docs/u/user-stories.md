@@ -1,5 +1,6 @@
 ---
 id: user-stories
+slug: /user-stories
 title: User Stories
 tags:
   - Product Strategy
@@ -44,9 +45,9 @@ Some of the cons are:
 
 #### Related Terms
 
-* [Job Stories](/j/job-stories)
-* [Agile](/a/agile)
-* [Personas](/p/personas)
+* [Job Stories](/job-stories)
+* [Agile](/agile)
+* [Personas](/personas)
 
 #### Resources
 

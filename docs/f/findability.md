@@ -1,5 +1,6 @@
 ---
 id: findability
+slug: /findability
 title: Findability
 tags:
   - Information Architecture
@@ -24,9 +25,9 @@ Good findability is also characterised by search term suggestions, term highligh
 
 #### Related Terms
 
-* [Searchability](/s/searchability)
-* [Information Architecture](/i/information-architecture)
-* [Card Sorting](/c/card-sorting)
+* [Searchability](/searchability)
+* [Information Architecture](/information-architecture)
+* [Card Sorting](/card-sorting)
 
 #### Resources
 

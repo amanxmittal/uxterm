@@ -1,5 +1,6 @@
 ---
 id: kairos
+slug: /kairos
 title: Kairos
 tags:
   - UX Laws & Psychology
@@ -24,9 +25,9 @@ Considering the timing and context of information from the user's perspective is
 
 #### Related Terms
 
-* [Fogg's Behaviour Model](/f/foggs-behaviour-model)
-* [Peak-end Rule](/p/peak-end-rule)
-* [Persuasive Design](/p/persuasive-design)
+* [Fogg's Behaviour Model](/foggs-behaviour-model)
+* [Peak-end Rule](/peak-end-rule)
+* [Persuasive Design](/persuasive-design)
 
 #### Resources
 

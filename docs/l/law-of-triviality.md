@@ -1,5 +1,6 @@
 ---
 id: law-of-triviality
+slug: /law-of-triviality
 title: Law of Triviality
 tags:
   - Product Strategy
@@ -34,9 +35,9 @@ This principle is useful to consider so the most important issues and ideas are 
 
 #### Related Terms
 
-* [Anti-Pattern](/a/anti-pattern)
-* [Ockham's Razor](/o/ockhams-razor)
-* [The KISS Principle](/t/the-kiss-principle)
+* [Anti-Pattern](/anti-pattern)
+* [Ockham's Razor](/ockhams-razor)
+* [The KISS Principle](/the-kiss-principle)
 
 #### Resources
 

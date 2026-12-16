@@ -1,5 +1,6 @@
 ---
 id: rapid-prototyping
+slug: /rapid-prototyping
 title: Rapid Prototyping
 tags:
   - Testing & Validation
@@ -26,9 +27,9 @@ Despite this, a risk with rapid prototyping is that designers may not have suffi
 
 #### Related Terms
 
-* [Paper Prototyping](/p/paper-prototyping)
-* [Iterative Design](/i/iterative-design)
-* [Wireframe](/w/wireframe)
+* [Paper Prototyping](/paper-prototyping)
+* [Iterative Design](/iterative-design)
+* [Wireframe](/wireframe)
 
 #### Resources
 

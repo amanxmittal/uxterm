@@ -1,5 +1,6 @@
 ---
 id: minimum-viable-product
+slug: /minimum-viable-product
 title: Minimum Viable Product (MVP)
 tags:
   - Product Strategy
@@ -30,9 +31,9 @@ Many of the world's most popular web applications and websites were developed in
 
 #### Related Terms
 
-* [Lean UX](/l/lean-ux)
-* [The 'Good Enough' Principle](/t/the-good-enough-principle)
-* [Kano Model](/k/kano-model)
+* [Lean UX](/lean-ux)
+* [The 'Good Enough' Principle](/the-good-enough-principle)
+* [Kano Model](/kano-model)
 
 #### Resources
 

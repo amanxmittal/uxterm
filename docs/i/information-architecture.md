@@ -1,5 +1,6 @@
 ---
 id: information-architecture
+slug: /information-architecture
 title: Information Architecture
 tags:
   - Information Architecture
@@ -23,9 +24,9 @@ Researching the mental models of the information held by key user groups is cruc
 
 #### Related Terms
 
-* [Card Sorting](/c/card-sorting)
-* [Sitemap](/s/sitemap)
-* [Findability](/f/findability)
+* [Card Sorting](/card-sorting)
+* [Sitemap](/sitemap)
+* [Findability](/findability)
 
 #### Resources
 

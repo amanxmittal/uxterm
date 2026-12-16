@@ -1,13 +1,12 @@
 ---
 id: gestalt-laws-of-grouping
+slug: /gestalt-laws-of-grouping
 title: Gestalt Laws of Grouping
 tags:
   - UX Laws & Psychology
   - UI & Visual Design
 description: "A set of principles which describe how humans perceive patterns in objects"
 ---
-
-import GestaltDemo from '@site/src/components/InteractiveDemos/GestaltDemo';
 
 #### Define
 
@@ -21,16 +20,14 @@ import GestaltDemo from '@site/src/components/InteractiveDemos/GestaltDemo';
 
 #### In Practice & Interviews
 
-<GestaltDemo />
-
 * **Example:** Giving a card's title and subtitle `4px` spacing between them and `24px` spacing before the next card (Proximity) so readers immediately parse what belongs together.
 * **In an interview:** Point to specific Gestalt laws (Proximity, Similarity, Closure, Common Region) when explaining why a layout feels scannable without needing heavy divider lines.
 
 #### Related Terms
 
-* [Visual Weight](/v/visual-weight)
-* [Chunking](/c/chunking)
-* [Grid](/g/grid)
+* [Visual Weight](/visual-weight)
+* [Chunking](/chunking)
+* [Grid](/grid)
 
 #### Resources
 

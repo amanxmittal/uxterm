@@ -1,5 +1,6 @@
 ---
 id: progressive-enhancement
+slug: /progressive-enhancement
 title: Progressive Enhancement
 tags:
   - UI & Visual Design
@@ -24,9 +25,9 @@ The difference between progressive enhancement and graceful degradation can be h
 
 #### Related Terms
 
-* [Graceful Degradation](/g/graceful-degradation)
-* [Web Accessibility](/w/web-accessibility)
-* [Mobile-First Design](/m/mobile-first-design)
+* [Graceful Degradation](/graceful-degradation)
+* [Web Accessibility](/web-accessibility)
+* [Mobile-First Design](/mobile-first-design)
 
 #### Resources
 

@@ -1,9 +1,9 @@
 .demoBox {
-  margin: 18px 0 22px;
-  padding: 20px;
-  border-radius: var(--global-border-radius);
-  border: 1px solid var(--global-border-subtle);
-  background-color: var(--global-surface-card);
+  margin: 0;
+  padding: 22px;
+  border-radius: var(--radius-poster);
+  border: 1px solid var(--border-hairline);
+  background-color: var(--surface-elevated);
 }
 
 .demoHeader {
@@ -16,28 +16,27 @@
 }
 
 .demoTitle {
-  font-weight: 600;
-  font-size: 15.5px;
-  color: var(--global-colors-elephant);
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--ink-primary);
 }
 
 .demoBadge {
-  font-family: var(--global-block-family-code);
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  font-weight: 500;
   padding: 3px 9px;
-  border-radius: 4px;
-  background-color: var(--global-colors-cararra);
-  color: var(--global-colors-mandy);
+  border-radius: var(--radius-sm);
+  background-color: var(--surface-subtle);
+  color: var(--accent-text);
+  border: 1px solid var(--border-hairline);
 }
 
 .demoDesc {
-  margin: 0 0 14px !important;
-  font-size: 14px !important;
-  line-height: 1.5 !important;
-  color: var(--global-colors-nevada) !important;
+  margin: 0 0 14px;
+  font-size: 14.5px;
+  line-height: 1.55;
+  color: var(--ink-secondary);
 }
 
 .controlsRow {
@@ -49,36 +48,34 @@
 }
 
 .btn {
-  padding: 7px 13px;
-  border-radius: var(--global-border-radius);
-  border: 1px solid var(--global-colors-sapling);
-  background-color: var(--global-colors-white);
-  color: var(--global-colors-elephant);
-  font-family: var(--global-font-family);
+  padding: 7px 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-strong);
+  background-color: var(--surface-canvas);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
   font-size: 13px;
   font-weight: 600;
   cursor: pointer;
   transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
 
   &:hover {
-    border-color: var(--global-colors-accent);
+    border-color: var(--accent-fill);
   }
 }
 
 .btnActive {
-  background-color: var(--global-colors-elephant);
-  border-color: var(--global-colors-elephant);
-  color: var(--global-colors-white);
+  background-color: var(--ink-primary);
+  border-color: var(--ink-primary);
+  color: var(--surface-canvas);
 }
 
 .arena {
   position: relative;
-  height: 180px;
-  border-radius: var(--global-border-radius);
-  border: 1px solid var(--global-border-subtle);
-  background-color: var(--global-colors-white);
-  background-image: radial-gradient(var(--global-border-subtle) 1px, transparent 1px);
-  background-size: 16px 16px;
+  height: 184px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-hairline);
+  background-color: var(--surface-subtle);
   overflow: hidden;
   display: flex;
   align-items: center;
@@ -88,8 +85,8 @@
 .targetBtn {
   position: absolute;
   border-radius: 999px;
-  border: 2px solid #ffffff;
-  background-color: var(--global-colors-accent);
+  border: 2px solid var(--surface-elevated);
+  background-color: var(--accent-fill);
   color: #ffffff;
   font-weight: 700;
   font-size: 11.5px;
@@ -97,7 +94,6 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 2px 8px rgba(12, 54, 54, 0.22);
   transition: transform 0.08s ease;
 
   &:active {
@@ -109,16 +105,16 @@
   display: flex;
   gap: 18px;
   flex-wrap: wrap;
-  margin-top: 12px;
-  padding-top: 10px;
-  border-top: 1px solid var(--global-border-subtle);
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border-hairline);
   font-size: 13px;
   font-variant-numeric: tabular-nums;
-  color: var(--global-colors-nevada);
+  color: var(--ink-muted);
 
   strong {
-    font-family: var(--global-block-family-code);
-    color: var(--global-colors-elephant);
+    font-family: var(--font-mono);
+    color: var(--ink-primary);
   }
 }
 
@@ -136,18 +132,16 @@
 
 .catCard {
   padding: 12px;
-  border-radius: var(--global-border-radius);
-  border: 1px solid var(--global-border-subtle);
-  background-color: var(--global-colors-white);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-hairline);
+  background-color: var(--surface-subtle);
 }
 
 .catLabel {
-  font-family: var(--global-block-family-code);
-  font-size: 11px;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  color: var(--global-colors-nevada);
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ink-muted);
   margin-bottom: 8px;
 }
 
@@ -155,9 +149,9 @@
   display: grid;
   grid-template-columns: repeat(4, 24px);
   padding: 18px;
-  border-radius: var(--global-border-radius);
-  background-color: var(--global-colors-white);
-  border: 1px solid var(--global-border-subtle);
+  border-radius: var(--radius-md);
+  background-color: var(--surface-subtle);
+  border: 1px solid var(--border-hairline);
   width: fit-content;
 }
 
@@ -170,8 +164,8 @@
 
 .contrastPreview {
   padding: 18px 20px;
-  border-radius: var(--global-border-radius);
-  border: 1px solid var(--global-border-subtle);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-hairline);
   margin-bottom: 12px;
 }
 
@@ -179,8 +173,72 @@
   width: 34px;
   height: 28px;
   padding: 0;
-  border: 1px solid var(--global-colors-sapling);
-  border-radius: 4px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
   cursor: pointer;
   background: transparent;
+}
+
+.monoDisplay {
+  padding: 20px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-hairline);
+  background-color: var(--surface-subtle);
+  font-family: var(--font-mono);
+  font-size: clamp(20px, 3vw, 28px);
+  letter-spacing: 0.04em;
+  color: var(--ink-primary);
+  text-align: center;
+}
+
+.rangeRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-bottom: 14px;
+}
+
+.rangeLabel {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1 1 200px;
+  font-size: 13px;
+  color: var(--ink-secondary);
+
+  strong {
+    font-family: var(--font-mono);
+    color: var(--ink-primary);
+  }
+}
+
+.rangeInput {
+  width: 100%;
+  accent-color: var(--accent-fill);
+}
+
+.disclosureCard {
+  padding: 16px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-hairline);
+  background-color: var(--surface-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.settingRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  font-size: 13.5px;
+  color: var(--ink-primary);
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border-hairline);
+
+  &:last-child {
+    padding-bottom: 0;
+    border-bottom: none;
+  }
 }

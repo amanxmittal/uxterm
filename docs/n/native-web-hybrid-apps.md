@@ -1,5 +1,6 @@
 ---
 id: native-web-hybrid-apps
+slug: /native-web-hybrid-apps
 title: Native, Web and Hybrid Apps
 tags:
   - Product Strategy
@@ -28,9 +29,9 @@ Each type of app has pros and cons, so the choice depends on your objectives and
 
 #### Related Terms
 
-* [Responsive Web Design (RWD)](/r/responsive-web-design)
-* [Mobile-First Design](/m/mobile-first-design)
-* [Omni-channel UX](/o/omni-channel-ux)
+* [Responsive Web Design (RWD)](/responsive-web-design)
+* [Mobile-First Design](/mobile-first-design)
+* [Omni-channel UX](/omni-channel-ux)
 
 #### Resources
 

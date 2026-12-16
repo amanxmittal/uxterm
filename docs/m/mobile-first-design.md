@@ -1,5 +1,6 @@
 ---
 id: mobile-first-design
+slug: /mobile-first-design
 title: Mobile-First Design
 tags:
   - UI & Visual Design
@@ -22,9 +23,9 @@ This approach can also be applied to content, contextual features, and developme
 
 #### Related Terms
 
-* [Responsive Web Design (RWD)](/r/responsive-web-design)
-* [Adaptive Web Design (AWD)](/a/adaptive-web-design)
-* [Progressive Enhancement](/p/progressive-enhancement)
+* [Responsive Web Design (RWD)](/responsive-web-design)
+* [Adaptive Web Design (AWD)](/adaptive-web-design)
+* [Progressive Enhancement](/progressive-enhancement)
 
 #### Resources
 

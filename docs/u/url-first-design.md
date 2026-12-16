@@ -1,5 +1,6 @@
 ---
 id: url-first-design
+slug: /url-first-design
 title: URL-First Design
 tags:
   - Information Architecture
@@ -26,9 +27,9 @@ URLs should be:
 
 #### Related Terms
 
-* [Information Architecture](/i/information-architecture)
-* [Sitemap](/s/sitemap)
-* [Findability](/f/findability)
+* [Information Architecture](/information-architecture)
+* [Sitemap](/sitemap)
+* [Findability](/findability)
 
 #### Resources
 

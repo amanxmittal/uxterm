@@ -1,5 +1,6 @@
 ---
 id: sitemap
+slug: /sitemap
 title: Sitemap
 tags:
   - Information Architecture
@@ -23,9 +24,9 @@ Note that this planning document is separate and distinct from the sitemap web p
 
 #### Related Terms
 
-* [Information Architecture](/i/information-architecture)
-* [Card Sorting](/c/card-sorting)
-* [URL-First Design](/u/url-first-design)
+* [Information Architecture](/information-architecture)
+* [Card Sorting](/card-sorting)
+* [URL-First Design](/url-first-design)
 
 #### Resources
 

@@ -1,5 +1,6 @@
 ---
 id: ab-testing
+slug: /ab-testing
 title: A/B Testing
 tags:
   - Testing & Validation
@@ -32,9 +33,9 @@ Through close, data-driven analysis, A/B testing removes the guesswork from webs
 
 #### Related Terms
 
-* [Multivariate Testing](/m/multivariate-testing)
-* [Data-Driven Design](/d/data-driven-design)
-* [User Testing](/u/user-testing)
+* [Multivariate Testing](/multivariate-testing)
+* [Data-Driven Design](/data-driven-design)
+* [User Testing](/user-testing)
 
 #### Resources
 

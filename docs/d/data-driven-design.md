@@ -1,5 +1,6 @@
 ---
 id: data-driven-design
+slug: /data-driven-design
 title: Data-Driven Design
 tags:
   - Testing & Validation
@@ -24,9 +25,9 @@ There are various techniques designers can use to test their builds on users, in
 
 #### Related Terms
 
-* [A/B Testing](/a/ab-testing)
-* [Multivariate Testing](/m/multivariate-testing)
-* [User Testing](/u/user-testing)
+* [A/B Testing](/ab-testing)
+* [Multivariate Testing](/multivariate-testing)
+* [User Testing](/user-testing)
 
 #### Resources
 

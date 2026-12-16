@@ -1,5 +1,6 @@
 ---
 id: cognitive-load
+slug: /cognitive-load
 title: Cognitive Load
 tags:
   - UX Laws & Psychology
@@ -22,9 +23,9 @@ Designers can reduce the cognitive load required of their users by reducing extr
 
 #### Related Terms
 
-* [Chunking](/c/chunking)
-* [Miller's Law](/m/millers-law)
-* [Hick's Law](/h/hicks-law)
+* [Chunking](/chunking)
+* [Miller's Law](/millers-law)
+* [Hick's Law](/hicks-law)
 
 #### Resources
 

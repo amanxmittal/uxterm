@@ -1,5 +1,6 @@
 ---
 id: modular-scale
+slug: /modular-scale
 title: Modular Scale
 tags:
   - UI & Visual Design
@@ -26,9 +27,9 @@ For example (where body text size = 16px):
 
 #### Related Terms
 
-* [Leading](/l/leading)
-* [Legibility vs Readability](/l/legibility-vs-readability)
-* [Grid](/g/grid)
+* [Leading](/leading)
+* [Legibility vs Readability](/legibility-vs-readability)
+* [Grid](/grid)
 
 #### Resources
 

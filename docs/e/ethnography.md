@@ -1,5 +1,6 @@
 ---
 id: ethnography
+slug: /ethnography
 title: Ethnography
 tags:
   - User Research
@@ -23,9 +24,9 @@ Ethnography enables researchers to go beyond demographics and gather rich data a
 
 #### Related Terms
 
-* [User Testing](/u/user-testing)
-* [Personas](/p/personas)
-* [User Journey](/u/user-journey)
+* [User Testing](/user-testing)
+* [Personas](/personas)
+* [User Journey](/user-journey)
 
 #### Resources
 

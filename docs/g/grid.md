@@ -1,5 +1,6 @@
 ---
 id: grid
+slug: /grid
 title: Grid
 tags:
   - UI & Visual Design
@@ -27,9 +28,9 @@ Modern web grid systems are often packaged with code libraries (together known a
 
 #### Related Terms
 
-* [Responsive Web Design (RWD)](/r/responsive-web-design)
-* [Gestalt Laws of Grouping](/g/gestalt-laws-of-grouping)
-* [Visual Weight](/v/visual-weight)
+* [Responsive Web Design (RWD)](/responsive-web-design)
+* [Gestalt Laws of Grouping](/gestalt-laws-of-grouping)
+* [Visual Weight](/visual-weight)
 
 #### Resources
 

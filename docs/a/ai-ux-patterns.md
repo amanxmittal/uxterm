@@ -1,5 +1,6 @@
 ---
 id: ai-ux-patterns
+slug: /ai-ux-patterns
 title: AI & LLM UX Patterns
 description: Interaction patterns for generative AI and machine learning products, covering trust, latency, transparency, and human-in-the-loop control.
 tags:
@@ -27,9 +28,9 @@ Core AI UX patterns include:
 
 #### Related Terms
 
-* [Cognitive Load](/c/cognitive-load)
-* [Cooperative Principle](/c/cooperative-principle)
-* [Progressive Disclosure](/p/progressive-disclosure)
+* [Cognitive Load](/cognitive-load)
+* [Cooperative Principle](/cooperative-principle)
+* [Progressive Disclosure](/progressive-disclosure)
 
 #### Resources
 

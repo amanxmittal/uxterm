@@ -1,5 +1,6 @@
 ---
 id: agile
+slug: /agile
 title: Agile
 tags:
   - Product Strategy
@@ -32,9 +33,9 @@ Agile frameworks are generally tailored to the needs of the organizations using 
 
 #### Related Terms
 
-* [Lean UX](/l/lean-ux)
-* [Iterative Design](/i/iterative-design)
-* [Minimum Viable Product (MVP)](/m/minimum-viable-product)
+* [Lean UX](/lean-ux)
+* [Iterative Design](/iterative-design)
+* [Minimum Viable Product (MVP)](/minimum-viable-product)
 
 #### Resources
 

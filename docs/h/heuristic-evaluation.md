@@ -1,5 +1,6 @@
 ---
 id: heuristic-evaluation
+slug: /heuristic-evaluation
 title: Heuristic Evaluation
 tags:
   - Testing & Validation
@@ -22,9 +23,9 @@ For example, a common heuristic states that the user must be able to determine t
 
 #### Related Terms
 
-* [Usability](/u/usability)
-* [User Testing](/u/user-testing)
-* [Learnability](/l/learnability)
+* [Usability](/usability)
+* [User Testing](/user-testing)
+* [Learnability](/learnability)
 
 #### Resources
 

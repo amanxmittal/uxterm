@@ -1,5 +1,6 @@
 ---
 id: anti-pattern
+slug: /anti-pattern
 title: Anti-Pattern
 tags:
   - UI & Visual Design
@@ -34,9 +35,9 @@ Common anti-patterns include:
 
 #### Related Terms
 
-* [Design Pattern](/d/design-pattern)
-* [Dark Patterns](/d/dark-patterns)
-* [Pattern Library](/p/pattern-library)
+* [Design Pattern](/design-pattern)
+* [Dark Patterns](/dark-patterns)
+* [Pattern Library](/pattern-library)
 
 #### Resources
 

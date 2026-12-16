@@ -1,5 +1,6 @@
 ---
 id: skeumorphism
+slug: /skeumorphism
 title: Skeumorphism
 tags:
   - UI & Visual Design
@@ -25,9 +26,9 @@ Advocates say the approach can help users understand new technologies by using s
 
 #### Related Terms
 
-* [Affordance](/a/affordance)
-* [Mental/Conceptual Model](/m/mental-conceptual-model)
-* [UX Versus UI](/u/ux-vs-ui)
+* [Affordance](/affordance)
+* [Mental/Conceptual Model](/mental-conceptual-model)
+* [UX Versus UI](/ux-vs-ui)
 
 #### Resources
 

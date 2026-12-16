@@ -1,5 +1,6 @@
 ---
 id: constraint
+slug: /constraint
 title: Constraint
 tags:
   - UI & Visual Design
@@ -32,9 +33,9 @@ The right constraints can improve usability by limiting user actions. The concep
 
 #### Related Terms
 
-* [Affordance](/a/affordance)
-* [Mapping](/m/mapping)
-* [Usability](/u/usability)
+* [Affordance](/affordance)
+* [Mapping](/mapping)
+* [Usability](/usability)
 
 #### Resources
 

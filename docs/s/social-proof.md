@@ -1,5 +1,6 @@
 ---
 id: social-proof
+slug: /social-proof
 title: Social Proof
 tags:
   - UX Laws & Psychology
@@ -41,9 +42,9 @@ Other examples include:
 
 #### Related Terms
 
-* [Persuasive Design](/p/persuasive-design)
-* [Dark Patterns](/d/dark-patterns)
-* [Cognitive Bias](/c/cognitive-bias)
+* [Persuasive Design](/persuasive-design)
+* [Dark Patterns](/dark-patterns)
+* [Cognitive Bias](/cognitive-bias)
 
 #### Resources
 

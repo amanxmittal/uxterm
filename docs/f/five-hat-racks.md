@@ -1,5 +1,6 @@
 ---
 id: five-hat-racks
+slug: /five-hat-racks
 title: Five Hat Racks
 tags:
   - Information Architecture
@@ -31,9 +32,9 @@ The name is derived from an analogy, where 'hats' represent information, and 'ra
 
 #### Related Terms
 
-* [Information Architecture](/i/information-architecture)
-* [Sitemap](/s/sitemap)
-* [Findability](/f/findability)
+* [Information Architecture](/information-architecture)
+* [Sitemap](/sitemap)
+* [Findability](/findability)
 
 #### Resources
 

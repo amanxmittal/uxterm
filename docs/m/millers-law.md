@@ -1,5 +1,6 @@
 ---
 id: millers-law
+slug: /millers-law
 title: Miller's Law
 tags:
   - UX Laws & Psychology
@@ -24,9 +25,9 @@ Most agree that Miller's Law encourages the "chunking" of information into small
 
 #### Related Terms
 
-* [Chunking](/c/chunking)
-* [Cognitive Load](/c/cognitive-load)
-* [Hick's Law](/h/hicks-law)
+* [Chunking](/chunking)
+* [Cognitive Load](/cognitive-load)
+* [Hick's Law](/hicks-law)
 
 #### Resources
 

@@ -1,5 +1,6 @@
 ---
 id: participatory-design
+slug: /participatory-design
 title: Participatory Design
 tags:
   - User Research
@@ -22,9 +23,9 @@ Quick, low-fidelity exercises like card sorting and paper prototyping are often 
 
 #### Related Terms
 
-* [User Centred Design](/u/user-centred-design)
-* [Brainstorming](/b/brainstorming)
-* [Card Sorting](/c/card-sorting)
+* [User Centred Design](/user-centred-design)
+* [Brainstorming](/brainstorming)
+* [Card Sorting](/card-sorting)
 
 #### Resources
 

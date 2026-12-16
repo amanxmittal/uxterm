@@ -1,5 +1,6 @@
 ---
 id: anchoring
+slug: /anchoring
 title: Anchoring
 tags:
   - UX Laws & Psychology
@@ -27,9 +28,9 @@ For example:
 
 #### Related Terms
 
-* [Cognitive Bias](/c/cognitive-bias)
-* [Persuasive Design](/p/persuasive-design)
-* [Dark Patterns](/d/dark-patterns)
+* [Cognitive Bias](/cognitive-bias)
+* [Persuasive Design](/persuasive-design)
+* [Dark Patterns](/dark-patterns)
 
 #### Resources
 
