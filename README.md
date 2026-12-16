@@ -1,6 +1,6 @@
 # UX Terms (`uxterm`)
 
-An A–Z glossary of common User Experience (UX) design, UI, research, and writing terms, built with [Docusaurus](https://docusaurus.io/) and hosted at [uxterm.amanmittal.me](https://uxterm.amanmittal.me).
+An A–Z glossary of common User Experience (UX) design, UI, research, and writing terms, built with [Astro](https://astro.build/) and React and hosted at [uxterm.amanmittal.me](https://uxterm.amanmittal.me).
 
 ## Local Development
 
@@ -24,9 +24,13 @@ An A–Z glossary of common User Experience (UX) design, UI, research, and writi
 
 ## Content Structure
 
-- `docs/welcome.md` — Home / introduction page served at `/`
-- `docs/<letter>/<term>.md` — Individual UX glossary entries with definitions and curated resources
-- `sidebars.js` — Alphabetical navigation configuration
+- `docs/<letter>/<term>.md`: one Markdown file per term, served at `/<term>`
+- `src/data/`: search index, examples, code notes and disciplines
+- `src/pages/`: home, term, topic and practice pages
+
+## Credits
+
+Many definitions are adapted from UX Companion, a UX glossary app by Cyber-Duck.
 
 ## License
 

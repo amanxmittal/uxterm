@@ -34,5 +34,5 @@ Web accessibility is not to be confused with web usability, which is the extent 
 * 📘 [Accessibility Handbook](https://www.oreilly.com/library/view/accessibility-handbook/9781449322847/) - Katy Cunningham
 * 📃 [My Web My Ways](https://www.w3.org/WAI/fundamentals/accessibility-intro/) - W3C WAI
 * 📃 [Web accessibility](https://en.wikipedia.org/wiki/Web_accessibility) - Wikipedia
-* 📃 [Web accessibility best practices](https://www.webaccessibility.com/best_practices.php) - Web accessibility
+* 📃 [Introduction to Web Accessibility](https://www.w3.org/WAI/fundamentals/accessibility-intro/) - W3C WAI
 * 📃 [Why bother with accessibility?](https://24ways.org/2013/why-bother-with-accessibility) - 24 Ways

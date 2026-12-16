@@ -130,6 +130,8 @@ export default function PracticeDeck() {
   useEffect(() => {
     const onKeyDown = (e) => {
       if (['INPUT', 'TEXTAREA', 'SELECT'].includes(e.target?.tagName)) return;
+      // Let focused buttons and links keep their native Space/Enter behaviour.
+      if ((e.code === 'Space' || e.key === 'Enter') && e.target?.closest?.('button, a')) return;
       if (mode === 'flashcards') {
         if (e.code === 'Space') {
           e.preventDefault();

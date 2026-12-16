@@ -30,6 +30,6 @@ For example, don't presume users are prepared to take additional steps to reach 
 
 #### Resources
 
-* 📘 [Administrative Behavior, Simon, Herbert A, 1947. Macmillan](https://www.amazon.co.uk/Adminstrative-Behavior-4th-Decision-making-Organisations/dp/0684835827%0A) - Herbert A. Simon
+* 📘 [Administrative Behavior, Simon, Herbert A, 1947. Macmillan](https://www.amazon.co.uk/Adminstrative-Behavior-4th-Decision-making-Organisations/dp/0684835827) - Herbert A. Simon
 * 📃 [Satisficing: Quickly Meet Users' Main Needs](https://www.nngroup.com/articles/satisficing/) - Kathryn Whitenton for Nielsen Norman Group
 * 📃 [The Glossary of Human Computer Interaction](https://www.interaction-design.org/literature/book/the-glossary-of-human-computer-interaction/satisficing) - Interaction Design Foundation
