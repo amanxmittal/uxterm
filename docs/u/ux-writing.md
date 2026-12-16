@@ -2,6 +2,7 @@
 id: ux-writing
 slug: /ux-writing
 title: UX Writing & Content Design
+summary: "Designing clear, concise, and helpful interface copy that helps users understand and complete tasks with confidence"
 description: Crafting clear, human, action-oriented interface copy—labels, buttons, error messages, and onboarding—that guides users effortlessly.
 tags:
   - Information Architecture

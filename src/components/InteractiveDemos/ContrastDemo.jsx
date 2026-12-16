@@ -42,7 +42,7 @@ export default function ContrastDemo() {
         Adjust text and background colors to test whether a combination meets WCAG AA (4.5:1) or AAA (7.0:1) readability standards.
       </p>
       <div className={styles.controlsRow}>
-        <label style={{ display: 'flex', alignItems: 'center', gap: 6, fontSize: 13 }}>
+        <label style={{ display: 'flex', alignItems: 'center', gap: 6, fontSize: 16 }}>
           <input
             type="color"
             className={styles.colorInput}
@@ -51,7 +51,7 @@ export default function ContrastDemo() {
           />
           Text ({fg})
         </label>
-        <label style={{ display: 'flex', alignItems: 'center', gap: 6, fontSize: 13 }}>
+        <label style={{ display: 'flex', alignItems: 'center', gap: 6, fontSize: 16 }}>
           <input
             type="color"
             className={styles.colorInput}

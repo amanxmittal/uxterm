@@ -36,7 +36,7 @@ export default function FittsLawDemo() {
         <span className={styles.demoBadge}>Fitts&apos;s Law</span>
       </div>
       <p className={styles.demoDesc}>
-        Switch between a small (28px) and large (64px) target and click the orange circle a few times to compare your average pointer movement time.
+        Switch between a small (28px) and large (64px) target and click the circle a few times to compare your average pointer movement time.
       </p>
       <div className={styles.controlsRow}>
         <button

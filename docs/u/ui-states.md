@@ -2,6 +2,7 @@
 id: ui-states
 slug: /ui-states
 title: UI States (Empty, Loading, Error)
+summary: "Designing the full lifecycle of a screen—including empty, loading, partial, error, and success states—not just the ideal populated view"
 description: Designing all interface states—empty, loading/skeleton, partial, error, and optimistic—rather than only the ideal populated screen.
 tags:
   - UI & Visual Design

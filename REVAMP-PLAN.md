@@ -1,0 +1,139 @@
+# UX Terms revamp plan
+
+## The goal
+
+When someone searches a UX term, on Google or in an AI answer, this page should be the one that makes it click. The site should also be good enough to submit to Awwwards and similar showcases.
+
+## The idea: a bazaar of UX terms
+
+Hick's Law is now a Delhi canteen. Extend that to the whole site:
+
+- **Each flagship term is a shop or place.** You learn the idea by doing something ordinary there.
+- **The homepage is the street** where those places stand side by side.
+- **The header, footer and search are the same everywhere**, and take on the colours of the place you are in.
+
+Rules that keep it clear:
+
+1. The answer comes first, in one plain sentence.
+2. One thing to do per page. Extras stay closed.
+3. A visitor from any country must understand the scene without help. Explain local words in a few words, as the canteen menu does.
+4. Every activity has to prove the idea. If it is only decoration, cut it.
+5. The page must still make sense without playing anything.
+
+## Where things stand
+
+| Part | State |
+|---|---|
+| Hick's Law page | Built |
+| Header, footer, search dialog | Built, recolours per page |
+| Standard term page (99 terms) | Built, one colour per topic |
+| Homepage | Old design: a wall of 100 cards, with about 14 controls before the first one |
+| Topics, Practice | Old design |
+| Text | Most long paragraphs are still word for word from UX Companion |
+| Live site | Still the March 2025 version |
+
+## Phase 1: Foundation (done)
+
+Everything later depends on this.
+
+- [x] Use Anek Latin for the whole shared site. Retire MarkPro (its licence is unclear) and IBM Plex Sans. Keep a monospace font for code only.
+- [x] Keep each definition in one place, `docs/`. Today it is copied into `glossaryIndex.js`, and 7 copies disagree.
+- [x] Generate `llms.txt` and `llms-full.txt` during the build, so they can't go out of date.
+- [x] Load search data only when someone opens search. Today every page loads the data for all 100 terms.
+- [x] Design the **standard term page** for the terms without a world: answer, a drawn example, how to use it, when it fails, related terms. Colour comes from the topic.
+
+**Done when** all 100 pages use the new standard page and MarkPro is gone.
+
+## Phase 2: Four more worlds
+
+Each one uses a different kind of action, to prove the system isn't one trick repeated.
+
+| Term | Place | What you do | What it proves |
+|---|---|---|---|
+| Fitts's Law | Ring toss at a village fair | Hit near and far, big and small targets | Small, distant targets take longer |
+| Anchoring | Bargaining at a street market | Guess a fair price after hearing the seller's first price | The first number pulls your guess |
+| Card Sorting | A corner grocery shop | Put products on shelves your way | People group the same things differently |
+| Design Systems | A block-printing workshop | Change one carved block and watch the whole cloth change | One source updates everything |
+
+**Done when** five people who don't work in UX can each explain the term after using its page.
+
+## Phase 3: Homepage
+
+- [ ] Open on the street, with the finished worlds as shops you can enter. New shops open as worlds are added.
+- [ ] One main control: search. Let people describe a situation as well as type a name, for example "people pick the middle price". This needs a short list of everyday phrases for each term.
+- [ ] A simple A to Z below for people who know what they want.
+- [ ] Remove the filter pills, poster/index switch, "Surprise me" and card badges.
+
+**Done when** a first-time visitor can find a named term in under 10 seconds on a phone.
+
+## Phase 4: Topics and Practice
+
+- [ ] Topics: seven lanes off the same street. Each lists its terms with one-line answers and says where to start.
+- [ ] Practice: ask with situations ("Which idea explains this?") instead of reciting definitions. One button to start.
+
+## Phase 5: Content
+
+Run this alongside phases 2 to 4, one topic at a time.
+
+- [ ] Rewrite all copied text in your own words. Start with the five worlds, then the most searched terms.
+- [ ] Check each claim against its original source, and link it.
+- [ ] Give every term: a one-sentence answer, a real example, when it doesn't apply, and an interview answer.
+- [ ] Merge or cut weak entries. 100 is not a target. UX Versus UI and User Experience overlap, as do Web Accessibility and Inclusive Design.
+- [ ] Add your own examples from public services such as DigiLocker, where you are allowed to share them. No other glossary has these.
+
+| Topic | Terms |
+|---|---|
+| UX Laws & Psychology | 24 |
+| UI & Visual Design | 31 |
+| Product Strategy | 12 |
+| User Research | 11 |
+| Information Architecture | 10 |
+| Testing & Validation | 8 |
+| Accessibility & Ethics | 4 |
+
+## Phase 6: Being found
+
+- [ ] A share image (PNG) for every term. The current one is an SVG, which most social apps don't show.
+- [ ] Permanent (301) redirects for the old `/h/hicks-law` style links. Today they are page refreshes.
+- [ ] Page titles that match what people type, for example "Hick's Law: meaning, formula and examples".
+- [ ] Links between related terms inside the text.
+- [ ] Set up Google Search Console and simple, cookie-free analytics.
+
+**What to expect:** Nielsen Norman Group, Laws of UX and Wikipedia have years of links behind them. Nobody can promise the top spot, and new pages usually take months to climb. The realistic way in is smaller searches ("Hick's Law example", "Hick's Law vs Miller's Law") and interactive pages that people choose to link to.
+
+## Phase 7: Launch
+
+- [ ] Lighthouse on phone: 95+ for performance, 100 for accessibility.
+- [ ] Try it on a real iPhone and a low-cost Android phone, with a screen reader, and with reduced motion on.
+- [ ] No copied text on any published page.
+- [ ] Merge to `main`, watch the Netlify deploy, test the old links.
+- [ ] Submit to Awwwards, CSS Design Awards and Godly.
+
+**Don't launch earlier.** Pushing `main` may replace the live site, and a half-changed site makes a weak first impression.
+
+## After launch
+
+- [ ] Add one or two worlds a month. Choose them from Search Console data.
+- [ ] Optional: show how other visitors did ("most people took twice as long with 24 dishes"). Original data earns links. It needs a small database and a clear privacy note.
+
+Ideas for later worlds:
+
+| Term | Place |
+|---|---|
+| Gestalt Laws | Dots joining into a rangoli floor pattern |
+| Mapping | A wall of unlabelled light switches |
+| Recognition over Recall | A spice box with and without labels |
+| Social Proof | Two tea stalls, one with a queue |
+| Color Theory | Mixing powders at Holi |
+| Chunking | Hearing a phone number read aloud |
+| Progressive Disclosure | Opening a tiffin, one layer at a time |
+| Peak-end Rule | Rating a long train journey |
+
+## Decisions made
+
+- The bazaar is the idea for the whole site.
+- "UX Terms" is the name and wordmark.
+
+## Still open
+
+- **Stay on `uxterm.amanmittal.me`?** Recommended: yes for now. Moving later is possible, but resets some search progress.

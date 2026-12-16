@@ -2,6 +2,7 @@
 id: inclusive-design
 slug: /inclusive-design
 title: Inclusive Design & WCAG 2.2
+summary: "A methodology for creating products that work well for people across diverse abilities, environments, and contexts"
 description: Designing products usable by the widest possible range of people across permanent, temporary, and situational disabilities under WCAG 2.2.
 tags:
   - Accessibility & Ethics

@@ -1,4 +1,35 @@
 // The canteen: one colour world for Hick's Law, with its own light and dark palette.
+// Recolours the shared header, footer, pager and search on this page.
+html[data-world='canteen'] {
+  --surface-canvas: #ffc2d4;
+  --surface-subtle: #ffd6e2;
+  --surface-elevated: #fff3f6;
+  --ink-primary: #8f0c1c;
+  --ink-secondary: #8f0c1c;
+  --ink-muted: #8f0c1c;
+  --border-hairline: #e58fa5;
+  --border-strong: #8f0c1c;
+  --accent-fill: #8f0c1c;
+  --accent-text: #8f0c1c;
+  --foot-bg: #8f0c1c;
+  --foot-ink: #fff3f6;
+  --foot-glow: #ffc2d4;
+}
+
+html[data-theme='dark'][data-world='canteen'] {
+  --surface-canvas: #2b060d;
+  --surface-subtle: #3d0a14;
+  --surface-elevated: #1b0307;
+  --ink-primary: #ffc2d4;
+  --ink-secondary: #ffc2d4;
+  --ink-muted: #f0a9bd;
+  --border-hairline: #5c0a18;
+  --border-strong: #ffc2d4;
+  --accent-fill: #ffc2d4;
+  --accent-text: #ffc2d4;
+  --foot-bg: #5c0a18;
+}
+
 .canteen {
   --page: #ffc2d4;
   --page-ink: #8f0c1c;
@@ -92,9 +123,9 @@ html[data-theme='dark'] .canteen {
 }
 
 .canteen .wrap {
-  max-width: 1248px;
+  max-width: 1320px;
   margin: 0 auto;
-  padding: 72px 24px 80px;
+  padding: 72px clamp(16px, 3vw, 32px) 80px;
 }
 
 .canteen .plate {
@@ -718,9 +749,10 @@ html[data-theme='dark'] .canteen {
 }
 
 .hicks-pager {
-  max-width: 1248px;
+  width: 100%;
+  max-width: 1320px;
   margin: 0 auto;
-  padding: 0 24px 64px;
+  padding: 0 clamp(16px, 3vw, 32px) 64px;
 }
 
 @keyframes canteen-land {

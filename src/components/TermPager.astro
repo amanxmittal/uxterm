@@ -10,18 +10,18 @@ const { prevTerm, nextTerm, topic } = Astro.props;
 
 <nav class="specimen-pager" aria-label="Concept Navigation">
   <a href={prevTerm.slug} class="pager-btn" data-nav="prev">
-    <span class="pager-btn__dir">← Previous</span>
+    <span class="pager-btn__dir">Previous</span>
     <span class="pager-btn__name">{prevTerm.title}</span>
   </a>
 
   <div class="pager-center">
     <a href={`/practice?topic=${encodeURIComponent(topic)}`} class="pager-practice">
-      Practice {topic} →
+      Practice this topic
     </a>
   </div>
 
   <a href={nextTerm.slug} class="pager-btn pager-btn--right" data-nav="next">
-    <span class="pager-btn__dir">Next →</span>
+    <span class="pager-btn__dir">Next</span>
     <span class="pager-btn__name">{nextTerm.title}</span>
   </a>
 </nav>
@@ -53,73 +53,74 @@ const { prevTerm, nextTerm, topic } = Astro.props;
 
 <style lang="scss">
   .specimen-pager {
-    margin-top: 56px;
-    padding-top: 24px;
-    border-top: 1px solid var(--border-hairline);
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 12px;
+    margin-top: clamp(52px, 7vw, 88px);
+    padding-top: 28px;
+    border-top: 2px solid var(--ink-primary);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
     align-items: center;
+    gap: 20px 32px;
+    font-family: var(--font-site);
+    color: var(--ink-primary);
+  }
 
-    @media (min-width: 720px) {
-      grid-template-columns: 1fr auto 1fr;
-    }
+  a {
+    color: inherit;
+    text-decoration: none;
   }
 
   .pager-btn {
-    padding: 14px 16px;
-    border-radius: var(--radius-md);
-    border: 1px solid var(--border-hairline);
-    background-color: var(--surface-elevated);
-    text-decoration: none;
     display: flex;
     flex-direction: column;
-    gap: 3px;
-    transition: border-color 0.15s ease;
+    gap: 2px;
 
-    &:hover {
-      border-color: var(--accent-fill);
-
-      .pager-btn__name {
-        color: var(--accent-text);
-      }
+    &:hover .pager-btn__name {
+      text-decoration: underline;
+      text-decoration-thickness: 2px;
+      text-underline-offset: 6px;
     }
   }
 
   .pager-btn--right {
-    @media (min-width: 720px) {
-      text-align: right;
-    }
+    text-align: right;
   }
 
   .pager-btn__dir {
-    font-family: var(--font-mono);
-    font-size: 11px;
-    color: var(--ink-muted);
+    font-size: 17px;
   }
 
   .pager-btn__name {
-    font-size: 15px;
-    font-weight: 600;
-    color: var(--ink-primary);
-  }
-
-  .pager-center {
-    display: flex;
-    justify-content: center;
+    font-size: clamp(21px, 2vw, 26px);
+    line-height: 1.2;
+    font-weight: 700;
   }
 
   .pager-practice {
-    padding: 10px 16px;
-    border-radius: var(--radius-md);
+    min-height: 48px;
+    padding: 0 22px;
+    border-radius: 999px;
     background-color: var(--ink-primary);
     color: var(--surface-canvas);
-    text-decoration: none;
-    font-size: 13.5px;
+    display: inline-flex;
+    align-items: center;
+    font-size: 18px;
     font-weight: 600;
+  }
 
-    &:hover {
-      opacity: 0.9;
+  @media (max-width: 719px) {
+    .pager-btn {
+      flex: 1 1 40%;
+    }
+
+    .pager-center {
+      order: 3;
+      flex: 1 0 100%;
+    }
+
+    .pager-practice {
+      width: 100%;
+      justify-content: center;
     }
   }
 </style>

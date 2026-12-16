@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PosterArtwork from '../../components/PosterArtwork/index.jsx';
-import { GLOSSARY_TERMS } from '../../data/glossaryIndex';
+import { getTerms } from '../../lib/terms';
 import { DISCIPLINES, getDisciplineTheme } from '../../data/disciplines';
 
 export function getStaticPaths() {
@@ -12,7 +12,7 @@ export function getStaticPaths() {
 }
 
 const { label, meta } = Astro.props;
-const terms = GLOSSARY_TERMS.filter((t) => t.tags.includes(label));
+const terms = (await getTerms()).filter((t) => t.tags.includes(label));
 const theme = getDisciplineTheme(label);
 ---
 
@@ -20,7 +20,7 @@ const theme = getDisciplineTheme(label);
   title={`${label} (${terms.length} Concepts)`}
   description={meta.description}
   canonicalPath={`/tags/${meta.slug}`}
-  activeNav="glossary"
+  activeNav="topics"
 >
   <main class="tag-detail-page">
     <a href="/tags" class="back-link">← All UX Disciplines</a>
@@ -119,7 +119,7 @@ const theme = getDisciplineTheme(label);
   }
 
   .tag-detail-count {
-    font-family: var(--font-mono);
+    font-family: var(--font-sans);
     font-size: 12.5px;
     color: var(--ink-muted);
   }
@@ -197,7 +197,7 @@ const theme = getDisciplineTheme(label);
   }
 
   .plate-no {
-    font-family: var(--font-mono);
+    font-family: var(--font-sans);
     font-size: 11px;
     letter-spacing: 0.05em;
   }

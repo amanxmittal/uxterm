@@ -1,0 +1,93 @@
+---
+import { curly, fitSign } from '../lib/signboard';
+
+interface Props {
+  title: string;
+}
+
+const title = curly(Astro.props.title);
+const wide = fitSign(title, { maxHeight: 31, maxLines: 3 });
+const narrow = fitSign(title, { maxHeight: 95, maxLines: 5 });
+
+const place = (sign) =>
+  sign.lines.flatMap((words, line) =>
+    words.map((_, i) => ({ stretch: sign.stretches[line], endsLine: i === words.length - 1 }))
+  );
+const [wideWords, narrowWords] = [place(wide), place(narrow)];
+const words = title.split(' ');
+---
+
+<div class="signboard">
+  <div class="signboard__face">
+    <h1 style={`--size: ${wide.size.toFixed(2)}; --size-narrow: ${narrow.size.toFixed(2)}`}>
+      {words.map((word, i) => (
+        <>
+          <span style={`--stretch: ${wideWords[i].stretch}%; --stretch-narrow: ${narrowWords[i].stretch}%`}>{word}{' '}</span>
+          {i < words.length - 1 && wideWords[i].endsLine && <br class="wide" />}
+          {i < words.length - 1 && narrowWords[i].endsLine && <br class="narrow" />}
+        </>
+      ))}
+    </h1>
+  </div>
+</div>
+
+<style lang="scss">
+  .signboard {
+    padding: clamp(8px, 1vw, 14px);
+    border-radius: clamp(14px, 1.6vw, 22px);
+    background-color: var(--sign-bg);
+    color: var(--sign-ink);
+  }
+
+  .signboard__face {
+    padding: clamp(18px, 2.6vw, 36px) clamp(14px, 2.4vw, 34px);
+    border: 2px solid currentColor;
+    border-radius: clamp(8px, 1vw, 12px);
+  }
+
+  h1 {
+    container-type: inline-size;
+    margin: 0;
+    font-family: var(--font-site);
+    font-weight: 800;
+    line-height: 0.92;
+    white-space: nowrap;
+  }
+
+  span {
+    font-size: calc(var(--size) * 1cqi);
+    font-stretch: var(--stretch);
+    animation: paint 0.9s cubic-bezier(0.2, 0.9, 0.2, 1);
+  }
+
+  .narrow {
+    display: none;
+  }
+
+  @container (max-width: 620px) {
+    span {
+      font-size: calc(var(--size-narrow) * 1cqi);
+      font-stretch: var(--stretch-narrow);
+    }
+
+    .wide {
+      display: none;
+    }
+
+    .narrow {
+      display: inline;
+    }
+  }
+
+  @keyframes paint {
+    from {
+      font-stretch: 75%;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    span {
+      animation: none;
+    }
+  }
+</style>

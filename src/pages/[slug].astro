@@ -1,31 +1,32 @@
 ---
 import { render } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import PosterArtwork from '../components/PosterArtwork/index.jsx';
-import LabMount from '../components/InteractiveDemos/LabMount.jsx';
+import Signboard from '../components/Signboard.astro';
 import TermPager from '../components/TermPager.astro';
-import { GLOSSARY_TERMS } from '../data/glossaryIndex';
-import { DISCIPLINES, getDisciplineTheme } from '../data/disciplines';
-import { TERM_SPECS } from '../data/termSpecs';
-import { FLAGSHIP_SLUGS, buildTermJsonLd, getTermPages } from '../lib/terms';
+import LabMount from '../components/InteractiveDemos/LabMount.jsx';
+import { DISCIPLINES } from '../data/disciplines';
+import { FLAGSHIP_SLUGS, buildTermJsonLd, getTermPages, splitSections } from '../lib/terms';
+import '../styles/topics.scss';
 
 export async function getStaticPaths() {
   const pages = await getTermPages();
   // Flagship terms have their own page file in src/pages.
   return pages
     .filter((page) => !FLAGSHIP_SLUGS.includes(page.slug))
-    .map(({ slug, ...props }) => ({ params: { slug: slug.slice(1) }, props }));
+    .map(({ slug, ...props }) => ({
+      params: { slug: slug.slice(1) },
+      props: { ...props, allTerms: pages.map((page) => page.term) },
+    }));
 }
 
-const { entry, plateNumber, prevTerm, nextTerm } = Astro.props;
-const { Content } = await render(entry);
+const { entry, term, allTerms, prevTerm, nextTerm } = Astro.props;
+await render(entry);
+const { meaning, resources, relatedSlugs } = splitSections(entry);
+const related = relatedSlugs.map((slug) => allTerms.find((t) => t.slug === slug)).filter(Boolean);
 
-const { id, slug, title, tags, description } = entry.data;
-const primaryTag = tags[0] || 'UI & Visual Design';
-const theme = getDisciplineTheme(primaryTag);
-const spec = TERM_SPECS[id] || null;
-const primaryTopicSlug = DISCIPLINES[primaryTag]?.slug;
-const jsonLd = buildTermJsonLd(entry.data);
+const { id, slug, title, tags, summary, example, interview, spec } = term;
+const topic = tags[0];
+const topicSlug = DISCIPLINES[topic].slug;
 
 const hasLab = [
   'fitts-law',
@@ -40,318 +41,189 @@ const hasLab = [
 ].includes(id);
 ---
 
-<BaseLayout
-  title={title}
-  description={description}
-  canonicalPath={slug}
-  activeNav="glossary"
->
-  <script
-    slot="head"
-    type="application/ld+json"
-    set:html={JSON.stringify(jsonLd)}
-  />
+<BaseLayout title={title} description={entry.data.description} canonicalPath={slug} world={topicSlug}>
+  <script is:inline slot="head" type="application/ld+json" set:html={JSON.stringify(buildTermJsonLd(entry))} />
 
-  <main class="specimen-page">
-    <nav class="specimen-crumb" aria-label="Breadcrumb">
-      <a href="/">All Posters</a>
+  <main class="term">
+    <nav class="crumb" aria-label="Breadcrumb">
+      <a href="/">Glossary</a>
       <span aria-hidden="true">/</span>
-      {primaryTopicSlug ? (
-        <a href={`/tags/${primaryTopicSlug}`}>{primaryTag}</a>
-      ) : (
-        <span>{primaryTag}</span>
-      )}
-      <span aria-hidden="true">/</span>
-      <span class="specimen-crumb__current">{title}</span>
+      <a href={`/tags/${topicSlug}`}>{topic}</a>
     </nav>
 
-    <section
-      class="specimen-hero"
-      style={`background-color: ${theme.posterBg}; color: ${theme.posterInk};`}
-    >
-      <div class="specimen-hero__copy">
-        <div class="specimen-hero__meta" style={`color: ${theme.posterMuted};`}>
-          <span class="specimen-plate">PLATE {plateNumber} / {GLOSSARY_TERMS.length}</span>
-          {spec?.metric && (
-            <span class="specimen-metric" style={`color: ${theme.posterAccent};`}>
-              {spec.metric}
-            </span>
-          )}
-        </div>
+    <Signboard title={title} />
 
-        <h1 class="specimen-hero__title">{title}</h1>
-        <p class="specimen-hero__thesis" style={`color: ${theme.posterMuted};`}>
-          {description}
-        </p>
-
-        <div class="specimen-hero__tags">
-          {tags.map((tag) => {
-            const tSlug = DISCIPLINES[tag]?.slug;
-            return tSlug ? (
-              <a
-                href={`/tags/${tSlug}`}
-                class="hero-tag"
-                style={`color: ${theme.posterInk}; border-color: rgba(255,255,255,0.22);`}
-              >
-                {tag}
-              </a>
-            ) : null;
-          })}
-        </div>
-      </div>
-
-      <div class="specimen-hero__art">
-        <PosterArtwork
-          id={id}
-          title={title}
-          plateNumber={plateNumber}
-          accent={theme.posterAccent}
-          ink={theme.posterInk}
-          muted={theme.posterMuted}
-        />
-      </div>
-    </section>
+    <p class="answer">{summary.replace(/\.$/, '')}.</p>
 
     {hasLab && (
-      <section class="specimen-lab" aria-label="Interactive Concept Lab">
-        <LabMount termId={id} client:load />
+      <section class="lab" aria-label="Try it">
+        <LabMount termId={id} client:visible />
+      </section>
+    )}
+
+    {example && (
+      <section class="example">
+        <h2>For example</h2>
+        <p>{example}</p>
+      </section>
+    )}
+
+    <section class="row">
+      <h2>What it means</h2>
+      <div class="prose" set:html={meaning} />
+    </section>
+
+    {spec?.trap && (
+      <section class="row">
+        <h2>Watch out</h2>
+        <div class="prose"><p>{spec.trap}</p></div>
+      </section>
+    )}
+
+    {interview && (
+      <section class="row">
+        <h2>In an interview</h2>
+        <div class="prose"><p>{interview}</p></div>
       </section>
     )}
 
     {spec && (
-      <section class="engineer-strip" aria-label="Engineering Specification">
-        <div class="engineer-card">
-          <div class="engineer-card__head">
-            <h2 class="engineer-card__title">In Code &amp; Production</h2>
-            {spec.metric && <code class="engineer-card__metric">{spec.metric}</code>}
-          </div>
-          <p class="engineer-card__body">{spec.inCode}</p>
-          {spec.snippet && (
-            <pre class="engineer-card__code"><code>{spec.snippet}</code></pre>
-          )}
-        </div>
-
-        {spec.trap && (
-          <div class="trap-card">
-            <h2 class="trap-card__title">Common Pitfall</h2>
-            <p class="trap-card__body">{spec.trap}</p>
-          </div>
-        )}
+      <section class="row">
+        <h2>In code</h2>
+        <details class="prose">
+          <summary>Show the developer notes</summary>
+          <p>{spec.inCode}</p>
+          {spec.metric && <p><code>{spec.metric}</code></p>}
+          {spec.snippet && <pre tabindex="0"><code>{spec.snippet}</code></pre>}
+        </details>
       </section>
     )}
 
-    <article class="specimen-prose">
-      <Content />
-    </article>
+    {related.length > 0 && (
+      <section class="row">
+        <h2>Next door</h2>
+        <ul class="neighbours">
+          {related.map((item) => (
+            <li>
+              <a href={item.slug} data-paint={DISCIPLINES[item.tags[0]].slug}>
+                <strong>{item.title}</strong>
+                <span>{item.summary}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
 
-    <TermPager prevTerm={prevTerm} nextTerm={nextTerm} topic={primaryTag} />
+    {resources && (
+      <section class="row">
+        <h2>Read more</h2>
+        <div class="prose" set:html={resources} />
+      </section>
+    )}
+
+    <TermPager prevTerm={prevTerm} nextTerm={nextTerm} topic={topic} />
   </main>
 </BaseLayout>
 
 <style lang="scss">
-  .specimen-page {
-    max-width: 1040px;
+  .term {
+    max-width: 1320px;
     margin: 0 auto;
-    padding: 24px clamp(16px, 3vw, 32px) 84px;
-  }
+    padding: 4px clamp(16px, 3vw, 32px) 64px;
+    font-size: 19px;
+    line-height: 1.55;
 
-  .specimen-crumb {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 8px;
-    margin-bottom: 18px;
-    font-size: 13px;
-    color: var(--ink-muted);
-
-    a {
-      color: var(--ink-secondary);
-      text-decoration: none;
-      font-weight: 500;
-
-      &:hover {
-        color: var(--accent-text);
-      }
+    h2,
+    p {
+      margin: 0;
     }
-  }
 
-  .specimen-crumb__current {
-    color: var(--ink-primary);
-    font-weight: 600;
-  }
-
-  .specimen-hero {
-    border-radius: var(--radius-poster);
-    padding: clamp(24px, 4vw, 40px);
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 24px;
-    align-items: center;
-    margin-bottom: 28px;
-
-    @media (min-width: 780px) {
-      grid-template-columns: 1.35fr 0.9fr;
-      gap: 36px;
-    }
-  }
-
-  .specimen-hero__meta {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px 18px;
-    align-items: center;
-    margin-bottom: 12px;
-    font-family: var(--font-mono);
-    font-size: 11.5px;
-    letter-spacing: 0.04em;
-  }
-
-  .specimen-hero__title {
-    margin: 0 0 10px;
-    font-family: var(--font-display);
-    font-size: clamp(2rem, 4.2vw, 3.1rem);
-    line-height: 1.06;
-    letter-spacing: -0.03em;
-    color: inherit;
-  }
-
-  .specimen-hero__thesis {
-    margin: 0 0 18px;
-    font-size: 17px;
-    line-height: 1.5;
-    max-width: 56ch;
-  }
-
-  .specimen-hero__tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-  }
-
-  .hero-tag {
-    padding: 4px 10px;
-    border-radius: var(--radius-sm);
-    border: 1px solid rgba(255, 255, 255, 0.24);
-    font-size: 12px;
-    font-weight: 600;
-    text-decoration: none;
-    transition: background-color 0.15s ease;
-
-    &:hover {
-      background-color: rgba(255, 255, 255, 0.12);
-    }
-  }
-
-  .specimen-hero__art {
-    width: 100%;
-    max-width: 340px;
-    margin: 0 auto;
-  }
-
-  .specimen-lab {
-    margin-bottom: 28px;
-  }
-
-  .engineer-strip {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 16px;
-    margin-bottom: 32px;
-
-    @media (min-width: 760px) {
-      grid-template-columns: 1.5fr 1fr;
-    }
-  }
-
-  .engineer-card,
-  .trap-card {
-    padding: 20px 22px;
-    border-radius: var(--radius-poster);
-    border: 1px solid var(--border-hairline);
-    background-color: var(--surface-elevated);
-  }
-
-  .trap-card {
-    background-color: var(--surface-subtle);
-  }
-
-  .engineer-card__head {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    align-items: baseline;
-    gap: 8px;
-    margin-bottom: 10px;
-  }
-
-  .engineer-card__title,
-  .trap-card__title {
-    margin: 0 0 8px;
-    font-family: var(--font-display);
-    font-size: 16px;
-    font-weight: 700;
-    color: var(--ink-primary);
-  }
-
-  .engineer-card__title {
-    margin-bottom: 0;
-  }
-
-  .engineer-card__metric {
-    font-size: 11.5px;
-    padding: 2px 7px;
-    border-radius: var(--radius-sm);
-    background-color: var(--surface-subtle);
-    color: var(--accent-text);
-  }
-
-  .engineer-card__body,
-  .trap-card__body {
-    margin: 0;
-    font-size: 14.5px;
-    line-height: 1.6;
-    color: var(--ink-secondary);
-  }
-
-  .engineer-card__code {
-    margin: 12px 0 0;
-    padding: 12px 14px;
-    border-radius: var(--radius-md);
-    border: 1px solid var(--border-hairline);
-    background-color: var(--surface-subtle);
-    font-size: 12.5px;
-    line-height: 1.5;
-    color: var(--ink-primary);
-    overflow-x: auto;
-  }
-
-  .specimen-prose {
-    max-width: 68ch;
-    font-size: 17px;
-    line-height: 1.68;
-    color: var(--ink-secondary);
-
-    :global(h4) {
-      margin: 34px 0 12px;
-      padding-bottom: 8px;
-      border-bottom: 1px solid var(--border-hairline);
-      font-family: var(--font-display);
-      font-size: 18px;
+    h2 {
+      font-size: clamp(27px, 2.8vw, 36px);
+      line-height: 1.1;
       font-weight: 700;
-      color: var(--ink-primary);
+      letter-spacing: -0.015em;
+    }
+  }
+
+  .crumb {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 10px;
+    margin-bottom: 8px;
+    font-size: 17px;
+    font-weight: 600;
+
+    a,
+    span {
+      padding: 9px 0;
+      color: inherit;
+      text-decoration: none;
     }
 
-    :global(p) {
+    a:hover {
+      text-decoration: underline;
+      text-underline-offset: 5px;
+    }
+  }
+
+  .term .answer {
+    max-width: 24em;
+    margin: clamp(28px, 4vw, 52px) 0 clamp(44px, 6vw, 80px);
+    font-size: clamp(27px, 3.5vw, 46px);
+    line-height: 1.2;
+    font-weight: 700;
+    letter-spacing: -0.015em;
+    text-wrap: pretty;
+  }
+
+  .lab {
+    margin-bottom: clamp(28px, 4vw, 48px);
+  }
+
+  .example {
+    padding: clamp(24px, 4vw, 52px);
+    border-radius: clamp(14px, 1.6vw, 22px);
+    background-color: var(--surface-elevated);
+    display: grid;
+    gap: 14px clamp(28px, 5vw, 72px);
+
+    p {
+      font-size: clamp(21px, 2.1vw, 27px);
+      line-height: 1.4;
+      text-wrap: pretty;
+    }
+  }
+
+  .row {
+    padding-top: clamp(44px, 6vw, 76px);
+    display: grid;
+    gap: 14px clamp(28px, 5vw, 72px);
+  }
+
+  @media (min-width: 860px) {
+    .row,
+    .example {
+      grid-template-columns: minmax(200px, 1fr) 2.6fr;
+    }
+  }
+
+  .prose {
+    max-width: 66ch;
+
+    :global(p),
+    :global(ul),
+    :global(ol) {
       margin: 0 0 16px;
     }
 
-    :global(strong) {
-      color: var(--ink-primary);
+    :global(> :last-child) {
+      margin-bottom: 0;
     }
 
     :global(ul),
     :global(ol) {
-      margin: 0 0 18px;
       padding-left: 22px;
     }
 
@@ -360,23 +232,79 @@ const hasLab = [
     }
 
     :global(a) {
-      color: var(--accent-text);
-      font-weight: 500;
-      text-decoration: underline;
-      text-decoration-color: rgba(200, 81, 0, 0.35);
-
-      &:hover {
-        color: var(--ink-primary);
-        text-decoration-color: var(--ink-primary);
-      }
+      color: inherit;
+      font-weight: 600;
+      text-underline-offset: 4px;
     }
 
     :global(code) {
-      font-size: 0.88em;
-      padding: 2px 6px;
-      border-radius: 4px;
-      background-color: var(--surface-subtle);
-      color: var(--ink-primary);
+      font-size: 0.86em;
+    }
+
+    summary {
+      min-height: 44px;
+      display: flex;
+      align-items: center;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: underline;
+      text-underline-offset: 5px;
+
+      &::-webkit-details-marker {
+        display: none;
+      }
+    }
+
+    pre {
+      margin: 0;
+      padding: 18px 20px;
+      border-radius: 12px;
+      background-color: var(--surface-elevated);
+      font-size: 15px;
+      line-height: 1.55;
+      overflow-x: auto;
+
+      code {
+        font-size: inherit;
+      }
+    }
+  }
+
+  .neighbours {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr));
+    gap: 14px;
+
+    a {
+      height: 100%;
+      padding: 22px 22px 24px;
+      border-radius: 14px;
+      background-color: var(--paint-ink);
+      color: var(--paint);
+      text-decoration: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    strong {
+      font-size: 27px;
+      line-height: 1.05;
+      font-weight: 800;
+      font-stretch: 82%;
+      transition: font-stretch 0.45s cubic-bezier(0.2, 0.9, 0.2, 1);
+    }
+
+    a:hover strong {
+      font-stretch: 108%;
+    }
+
+    span {
+      font-size: 17px;
+      line-height: 1.35;
     }
   }
 </style>

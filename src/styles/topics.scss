@@ -1,0 +1,55 @@
+@use "sass:list";
+// One pair of sign paints per topic: a bright paint and a deep ink of its own.
+// [data-paint] gives any element its topic's paints. html[data-world] recolours the whole page.
+$topics: (
+  'ux-laws-psychology': (#ffc233, #571c00),
+  'user-research': (#8fdd9d, #053b20),
+  'information-architecture': (#a6d3ff, #0c2763),
+  'ui-visual-design': (#ff9670, #4b0a14),
+  'testing-validation': (#d4bdff, #34106b),
+  'product-strategy': (#dbe553, #293300),
+  'accessibility-ethics': (#7ce2e6, #00343d)
+);
+
+@each $slug, $paints in $topics {
+  [data-paint='#{$slug}'],
+  html[data-world='#{$slug}'] {
+    --paint: #{list.nth($paints, 1)};
+    --paint-ink: #{list.nth($paints, 2)};
+  }
+
+  html[data-world='#{$slug}'] {
+    --surface-canvas: var(--paint);
+    --surface-subtle: color-mix(in oklab, var(--paint) 55%, white);
+    --surface-elevated: color-mix(in oklab, var(--paint) 16%, white);
+    --ink-primary: var(--paint-ink);
+    --ink-secondary: var(--paint-ink);
+    --ink-muted: var(--paint-ink);
+    --border-hairline: color-mix(in oklab, var(--paint-ink) 28%, var(--paint));
+    --border-strong: var(--paint-ink);
+    --accent-fill: var(--paint-ink);
+    --accent-text: var(--paint-ink);
+    --accent-tint: color-mix(in oklab, var(--paint) 55%, white);
+    --sign-bg: var(--paint-ink);
+    --sign-ink: var(--paint);
+    --foot-bg: var(--paint-ink);
+    --foot-ink: #fff;
+    --foot-glow: var(--paint);
+  }
+
+  html[data-theme='dark'][data-world='#{$slug}'] {
+    --surface-canvas: color-mix(in oklab, var(--paint-ink) 52%, black);
+    --surface-subtle: var(--paint-ink);
+    --surface-elevated: color-mix(in oklab, var(--paint-ink) 82%, black);
+    --ink-primary: color-mix(in oklab, var(--paint) 82%, white);
+    --ink-secondary: color-mix(in oklab, var(--paint) 62%, white);
+    --ink-muted: color-mix(in oklab, var(--paint) 62%, white);
+    --border-hairline: color-mix(in oklab, var(--paint) 25%, var(--paint-ink));
+    --border-strong: var(--paint);
+    --accent-fill: var(--paint);
+    --accent-text: var(--paint);
+    --accent-tint: var(--paint-ink);
+    --sign-bg: var(--paint);
+    --sign-ink: var(--paint-ink);
+  }
+}

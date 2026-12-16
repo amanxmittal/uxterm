@@ -1,7 +1,9 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PosterGallery from '../components/PosterGallery/index.jsx';
-import { GLOSSARY_TERMS } from '../data/glossaryIndex';
+import { getTerms } from '../lib/terms';
+
+const terms = await getTerms();
 
 const siteUrl = 'https://uxterm.amanmittal.me';
 const tagline =
@@ -30,7 +32,7 @@ const structuredData = {
       description: tagline,
       url: `${siteUrl}/`,
       inLanguage: 'en',
-      hasDefinedTerm: GLOSSARY_TERMS.map((term) => ({
+      hasDefinedTerm: terms.map((term) => ({
         '@type': 'DefinedTerm',
         name: term.title,
         description: term.summary,
@@ -46,7 +48,6 @@ const structuredData = {
   title="The Ultimate UX Design Glossary"
   description={tagline}
   canonicalPath="/"
-  activeNav="glossary"
 >
   <script
     slot="head"
@@ -64,7 +65,7 @@ const structuredData = {
       </div>
     </header>
 
-    <PosterGallery client:load />
+    <PosterGallery terms={terms} client:load />
 
     <section class="author-colophon" aria-label="About the Author">
       <h2 class="author-colophon__heading">About this guide</h2>

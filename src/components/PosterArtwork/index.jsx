@@ -42,7 +42,7 @@ export default function PosterArtwork({
             <circle cx="196" cy="60" r="36" fill="none" stroke={ink} strokeWidth="2" />
             <circle cx="196" cy="60" r="22" fill="none" stroke={ink} strokeWidth="1.5" opacity="0.45" />
             <circle cx="196" cy="60" r="10" fill={accent} />
-            <text x="24" y="26" fill={muted} fontSize="10" fontFamily="var(--font-mono)">D / W RATIO</text>
+            <text x="24" y="26" fill={muted} fontSize="10" fontFamily="var(--font-sans)">D / W RATIO</text>
           </>
         );
       case 'hicks-law':
@@ -53,7 +53,7 @@ export default function PosterArtwork({
             <circle cx="222" cy="22" r="5" fill={muted} opacity="0.55" />
             <circle cx="222" cy="60" r="8" fill={accent} />
             <circle cx="222" cy="98" r="5" fill={muted} opacity="0.55" />
-            <text x="24" y="24" fill={muted} fontSize="10" fontFamily="var(--font-mono)">log2(n + 1)</text>
+            <text x="24" y="24" fill={muted} fontSize="10" fontFamily="var(--font-sans)">log2(n + 1)</text>
           </>
         );
       case 'millers-law':
@@ -66,7 +66,7 @@ export default function PosterArtwork({
             <line x1="198" y1="40" x2="234" y2="40" stroke={muted} strokeWidth="2" />
             <line x1="198" y1="60" x2="234" y2="60" stroke={accent} strokeWidth="2" />
             <line x1="198" y1="80" x2="220" y2="80" stroke={muted} strokeWidth="2" />
-            <text x="90" y="65" fill={accent} fontSize="14" fontWeight="700" fontFamily="var(--font-mono)">7±2</text>
+            <text x="90" y="65" fill={accent} fontSize="14" fontWeight="700" fontFamily="var(--font-sans)">7±2</text>
           </>
         );
       case 'gestalt-laws-of-grouping':
@@ -87,8 +87,8 @@ export default function PosterArtwork({
           <>
             <rect x="24" y="42" width="168" height="36" rx="3" fill={ink} opacity="0.22" />
             <rect x="196" y="42" width="42" height="36" rx="3" fill={accent} />
-            <text x="28" y="32" fill={muted} fontSize="11" fontFamily="var(--font-mono)">80%</text>
-            <text x="196" y="32" fill={accent} fontSize="11" fontFamily="var(--font-mono)">20%</text>
+            <text x="28" y="32" fill={muted} fontSize="11" fontFamily="var(--font-sans)">80%</text>
+            <text x="196" y="32" fill={accent} fontSize="11" fontFamily="var(--font-sans)">20%</text>
           </>
         );
       case 'ab-testing':
@@ -107,8 +107,8 @@ export default function PosterArtwork({
             <path d="M26 84 C68 84, 96 24, 130 24 C166 24, 184 74, 232 34" fill="none" stroke={ink} strokeWidth="2.2" />
             <circle cx="130" cy="24" r="6" fill={accent} />
             <circle cx="232" cy="34" r="6" fill={accent} />
-            <text x="114" y="106" fill={muted} fontSize="9.5" fontFamily="var(--font-mono)">PEAK</text>
-            <text x="214" y="106" fill={accent} fontSize="9.5" fontFamily="var(--font-mono)">END</text>
+            <text x="114" y="106" fill={muted} fontSize="9.5" fontFamily="var(--font-sans)">PEAK</text>
+            <text x="214" y="106" fill={accent} fontSize="9.5" fontFamily="var(--font-sans)">END</text>
           </>
         );
       case 'cognitive-load':
@@ -144,7 +144,7 @@ export default function PosterArtwork({
             <rect x="44" y="20" width="172" height="80" fill="none" stroke={ink} strokeWidth="1.5" opacity="0.7" />
             <line x1="150" y1="20" x2="150" y2="100" stroke={ink} strokeWidth="1.5" opacity="0.7" />
             <line x1="150" y1="64" x2="216" y2="64" stroke={accent} strokeWidth="1.75" />
-            <text x="58" y="66" fill={accent} fontSize="18" fontWeight="700" fontFamily="var(--font-mono)">1 : 1.618</text>
+            <text x="58" y="66" fill={accent} fontSize="18" fontWeight="700" fontFamily="var(--font-sans)">1 : 1.618</text>
           </>
         );
       case 'atomic-design':
@@ -164,7 +164,7 @@ export default function PosterArtwork({
             <rect x="86" y="26" width="48" height="48" rx="4" fill={ink} opacity="0.85" />
             <rect x="146" y="26" width="88" height="20" rx="3" fill="none" stroke={ink} strokeWidth="1.5" />
             <rect x="146" y="54" width="88" height="20" rx="3" fill="none" stroke={muted} strokeWidth="1.5" />
-            <text x="26" y="96" fill={muted} fontSize="10" fontFamily="var(--font-mono)">--token-surface</text>
+            <text x="26" y="96" fill={muted} fontSize="10" fontFamily="var(--font-sans)">--token-surface</text>
           </>
         );
       case 'web-accessibility':
@@ -174,9 +174,9 @@ export default function PosterArtwork({
             <rect x="28" y="26" width="128" height="68" rx="4" fill="none" stroke={ink} strokeWidth="1.75" />
             <text x="48" y="69" fill={ink} fontSize="28" fontWeight="700" fontFamily="var(--font-display)">Aa</text>
             <rect x="170" y="26" width="64" height="30" rx="3" fill={accent} />
-            <text x="180" y="45" fill="#0B1113" fontSize="12" fontWeight="700" fontFamily="var(--font-mono)">4.5:1</text>
+            <text x="180" y="45" fill="#0B1113" fontSize="12" fontWeight="700" fontFamily="var(--font-sans)">4.5:1</text>
             <rect x="170" y="64" width="64" height="30" rx="3" fill="none" stroke={muted} strokeWidth="1.5" />
-            <text x="180" y="83" fill={ink} fontSize="12" fontFamily="var(--font-mono)">AA+</text>
+            <text x="180" y="83" fill={ink} fontSize="12" fontFamily="var(--font-sans)">AA+</text>
           </>
         );
       case 'ai-ux-patterns':
@@ -223,8 +223,8 @@ export default function PosterArtwork({
           <>
             <rect x="26" y="28" width="104" height="64" rx="3" fill={accent} />
             <rect x="148" y="28" width="86" height="64" rx="3" fill="none" stroke={muted} strokeWidth="1.5" strokeDasharray="3 3" opacity="0.55" />
-            <text x="48" y="65" fill="#0B1113" fontSize="13" fontWeight="700" fontFamily="var(--font-mono)">ACCEPT</text>
-            <text x="168" y="64" fill={muted} fontSize="10" fontFamily="var(--font-mono)">skip</text>
+            <text x="48" y="65" fill="#0B1113" fontSize="13" fontWeight="700" fontFamily="var(--font-sans)">ACCEPT</text>
+            <text x="168" y="64" fill={muted} fontSize="10" fontFamily="var(--font-sans)">skip</text>
           </>
         );
       case 'ui-states':
@@ -266,7 +266,7 @@ export default function PosterArtwork({
       case 'anchoring':
         return (
           <>
-            <text x="28" y="68" fill={muted} fontSize="22" fontFamily="var(--font-mono)" opacity="0.55">$999</text>
+            <text x="28" y="68" fill={muted} fontSize="22" fontFamily="var(--font-sans)" opacity="0.55">$999</text>
             <line x1="24" y1="60" x2="96" y2="60" stroke={accent} strokeWidth="2.5" />
             <text x="122" y="72" fill={ink} fontSize="34" fontWeight="700" fontFamily="var(--font-display)">$499</text>
           </>
@@ -277,7 +277,7 @@ export default function PosterArtwork({
             <text x="26" y="48" fill={ink} fontSize="28" fontWeight="700" fontFamily="var(--font-display)">Aa</text>
             <line x1="26" y1="56" x2="232" y2="56" stroke={accent} strokeWidth="1.5" />
             <line x1="26" y1="74" x2="232" y2="74" stroke={muted} strokeWidth="1.5" opacity="0.6" />
-            <text x="172" y="46" fill={accent} fontSize="11" fontFamily="var(--font-mono)">1.62em</text>
+            <text x="172" y="46" fill={accent} fontSize="11" fontFamily="var(--font-sans)">1.62em</text>
           </>
         );
       case 'grid':
@@ -306,7 +306,7 @@ export default function PosterArtwork({
                   {mono}
                 </text>
                 <rect x="176" y="40" width="44" height="44" rx="22" fill={accent} />
-                <text x="186" y="67" fill="#0B1113" fontSize="13" fontWeight="700" fontFamily="var(--font-mono)">
+                <text x="186" y="67" fill="#0B1113" fontSize="13" fontWeight="700" fontFamily="var(--font-sans)">
                   {plateNumber}
                 </text>
               </>

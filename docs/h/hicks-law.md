@@ -5,6 +5,7 @@ title: Hick's Law
 tags:
   - UX Laws & Psychology
   - UI & Visual Design
+summary: "The more choices you give someone, the longer they take to choose"
 description: "Hick's Law says the more choices you give someone, the longer they take to choose. In design, show fewer options at once, group similar ones and suggest a good default."
 ---
 

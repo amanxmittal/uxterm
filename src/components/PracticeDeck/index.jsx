@@ -1,30 +1,27 @@
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
-import { GLOSSARY_TERMS } from '../../data/glossaryIndex';
 import { DISCIPLINE_ORDER, getDisciplineTheme } from '../../data/disciplines';
-import { TERM_SPECS } from '../../data/termSpecs';
-import termInsights from '../../data/termInsights.json';
 import styles from './styles.module.scss';
 
 const TOPICS = ['All', ...DISCIPLINE_ORDER];
 
-function buildDeterministicQuestion(pool) {
-  const target = pool[0] || GLOSSARY_TERMS[0];
-  const distractors = GLOSSARY_TERMS.filter((t) => t.slug !== target.slug).slice(0, 3);
+function buildDeterministicQuestion(terms) {
+  const target = terms[0];
+  const distractors = terms.filter((t) => t.slug !== target.slug).slice(0, 3);
   return { target, options: [target, ...distractors] };
 }
 
-function buildQuestion(pool, excludeSlug) {
+function buildQuestion(terms, pool, excludeSlug) {
   const answerPool = pool.filter((t) => t.slug !== excludeSlug);
   const target =
     answerPool[Math.floor(Math.random() * answerPool.length)] || pool[0];
-  const distractors = GLOSSARY_TERMS.filter((t) => t.slug !== target.slug)
+  const distractors = terms.filter((t) => t.slug !== target.slug)
     .sort(() => Math.random() - 0.5)
     .slice(0, 3);
   const options = [target, ...distractors].sort(() => Math.random() - 0.5);
   return { target, options };
 }
 
-export default function PracticeDeck() {
+export default function PracticeDeck({ terms }) {
   const [mode, setMode] = useState('flashcards');
   const [topic, setTopic] = useState('All');
   const [cardIndex, setCardIndex] = useState(0);
@@ -32,12 +29,12 @@ export default function PracticeDeck() {
   const [knownSlugs, setKnownSlugs] = useState([]);
 
   const pool = useMemo(() => {
-    if (topic === 'All') return GLOSSARY_TERMS;
-    return GLOSSARY_TERMS.filter((t) => t.tags.includes(topic));
-  }, [topic]);
+    if (topic === 'All') return terms;
+    return terms.filter((t) => t.tags.includes(topic));
+  }, [terms, topic]);
 
   const [question, setQuestion] = useState(() =>
-    buildDeterministicQuestion(GLOSSARY_TERMS)
+    buildDeterministicQuestion(terms)
   );
   const [selectedSlug, setSelectedSlug] = useState(null);
   const [score, setScore] = useState({ correct: 0, total: 0 });
@@ -49,9 +46,9 @@ export default function PracticeDeck() {
     setTopic(validTopic);
     const initialPool =
       validTopic === 'All'
-        ? GLOSSARY_TERMS
-        : GLOSSARY_TERMS.filter((t) => t.tags.includes(validTopic));
-    setQuestion(buildQuestion(initialPool));
+        ? terms
+        : terms.filter((t) => t.tags.includes(validTopic));
+    setQuestion(buildQuestion(terms, initialPool));
 
     try {
       const saved = JSON.parse(localStorage.getItem('uxterm_known') || '[]');
@@ -62,10 +59,10 @@ export default function PracticeDeck() {
   }, []);
 
   const safeIndex = pool.length ? cardIndex % pool.length : 0;
-  const currentCard = pool[safeIndex] || GLOSSARY_TERMS[0];
+  const currentCard = pool[safeIndex] || terms[0];
   const currentTheme = getDisciplineTheme(currentCard?.tags?.[0]);
-  const currentSpec = TERM_SPECS[currentCard?.id];
-  const currentInsight = termInsights[currentCard?.slug];
+  const currentSpec = currentCard?.spec;
+  const currentInsight = currentCard;
 
   const handleTopicChange = (nextTopic) => {
     setTopic(nextTopic);
@@ -73,9 +70,9 @@ export default function PracticeDeck() {
     setRevealed(false);
     const nextPool =
       nextTopic === 'All'
-        ? GLOSSARY_TERMS
-        : GLOSSARY_TERMS.filter((t) => t.tags.includes(nextTopic));
-    setQuestion(buildQuestion(nextPool));
+        ? terms
+        : terms.filter((t) => t.tags.includes(nextTopic));
+    setQuestion(buildQuestion(terms, nextPool));
     setSelectedSlug(null);
   };
 
@@ -124,8 +121,8 @@ export default function PracticeDeck() {
 
   const nextQuestion = useCallback(() => {
     setSelectedSlug(null);
-    setQuestion(buildQuestion(pool, question.target.slug));
-  }, [pool, question]);
+    setQuestion(buildQuestion(terms, pool, question.target.slug));
+  }, [terms, pool, question]);
 
   useEffect(() => {
     const onKeyDown = (e) => {
@@ -162,7 +159,7 @@ export default function PracticeDeck() {
   const isKnown = knownSlugs.includes(currentCard?.slug);
   const progressPct =
     mode === 'flashcards'
-      ? Math.round((knownSlugs.length / GLOSSARY_TERMS.length) * 100)
+      ? Math.round((knownSlugs.length / terms.length) * 100)
       : score.total
       ? Math.round((score.correct / score.total) * 100)
       : 0;
@@ -185,7 +182,7 @@ export default function PracticeDeck() {
             className={`${styles.modeTab} ${mode === 'flashcards' ? styles.modeTabActive : ''}`}
             onClick={() => setMode('flashcards')}
           >
-            Flashcards ({knownSlugs.length}/{GLOSSARY_TERMS.length})
+            Flashcards ({knownSlugs.length}/{terms.length})
           </button>
           <button
             type="button"
@@ -208,7 +205,7 @@ export default function PracticeDeck() {
           >
             {TOPICS.map((t) => (
               <option key={t} value={t}>
-                {t === 'All' ? `All disciplines (${GLOSSARY_TERMS.length})` : t}
+                {t === 'All' ? `All disciplines (${terms.length})` : t}
               </option>
             ))}
           </select>

@@ -1,6 +1,9 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PracticeDeck from '../components/PracticeDeck/index.jsx';
+import { getTerms } from '../lib/terms';
+
+const terms = await getTerms();
 ---
 
 <BaseLayout
@@ -9,5 +12,5 @@ import PracticeDeck from '../components/PracticeDeck/index.jsx';
   canonicalPath="/practice"
   activeNav="practice"
 >
-  <PracticeDeck client:load />
+  <PracticeDeck terms={terms} client:load />
 </BaseLayout>

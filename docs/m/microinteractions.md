@@ -2,6 +2,7 @@
 id: microinteractions
 slug: /microinteractions
 title: Microinteractions
+summary: "Contained, single-purpose product moments that revolve around one small interaction or piece of feedback"
 description: Small, single-purpose interactive details that communicate system feedback, guide user actions, and add subtle polish.
 tags:
   - UI & Visual Design

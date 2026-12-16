@@ -2,6 +2,7 @@
 id: design-systems
 slug: /design-systems
 title: Design Systems & Design Tokens
+summary: "A shared ecosystem of design tokens, reusable UI components, and documentation that scales consistent product experiences"
 description: A single source of truth combining reusable UI components, design tokens, accessibility rules, and usage guidelines across teams.
 tags:
   - UI & Visual Design

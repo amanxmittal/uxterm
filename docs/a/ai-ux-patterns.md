@@ -2,6 +2,7 @@
 id: ai-ux-patterns
 slug: /ai-ux-patterns
 title: AI & LLM UX Patterns
+summary: "Interaction patterns designed to make AI-powered products transparent, controllable, and trustworthy"
 description: Interaction patterns for generative AI and machine learning products, covering trust, latency, transparency, and human-in-the-loop control.
 tags:
   - UI & Visual Design

@@ -1,10 +1,7 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Shuffle, Sparkles, Code2 } from 'lucide-react';
 import PosterArtwork from '../PosterArtwork';
-import { GLOSSARY_TERMS } from '../../data/glossaryIndex';
 import { DISCIPLINES, DISCIPLINE_ORDER, getDisciplineTheme } from '../../data/disciplines';
-import termInsights from '../../data/termInsights.json';
-import { TERM_SPECS } from '../../data/termSpecs';
 import styles from './styles.module.scss';
 
 const TOPICS = ['All', 'Core 10', ...DISCIPLINE_ORDER];
@@ -86,10 +83,9 @@ function getSearchScore(term, normalizedQuery, tokens) {
     return 2;
   }
 
-  const insight = termInsights[term.slug];
-  const spec = TERM_SPECS[term.id];
+  const { example, interview, spec } = term;
   const deepNorm = normalizeText(
-    `${insight?.example || ''} ${insight?.interview || ''} ${spec?.inCode || ''} ${spec?.metric || ''} ${spec?.snippet || ''}`
+    `${example} ${interview} ${spec?.inCode || ''} ${spec?.metric || ''} ${spec?.snippet || ''}`
   );
   if (deepNorm.includes(normalizedQuery) || includesAllTokens(deepNorm, tokens)) {
     return 1;
@@ -98,7 +94,7 @@ function getSearchScore(term, normalizedQuery, tokens) {
   return 0;
 }
 
-export default function PosterGallery() {
+export default function PosterGallery({ terms }) {
   const [query, setQuery] = useState('');
   const [selectedTopic, setSelectedTopic] = useState('All');
   const [viewMode, setViewMode] = useState('posters'); // 'posters' | 'index'
@@ -106,7 +102,7 @@ export default function PosterGallery() {
 
   const plateMap = useMemo(() => {
     const map = new Map();
-    GLOSSARY_TERMS.forEach((term, idx) => {
+    terms.forEach((term, idx) => {
       map.set(term.slug, String(idx + 1).padStart(3, '0'));
     });
     return map;
@@ -136,10 +132,10 @@ export default function PosterGallery() {
 
   const topicCounts = useMemo(() => {
     const counts = {
-      All: GLOSSARY_TERMS.length,
+      All: terms.length,
       'Core 10': CORE_SLUGS.length,
     };
-    for (const t of GLOSSARY_TERMS) {
+    for (const t of terms) {
       for (const tag of t.tags) {
         counts[tag] = (counts[tag] || 0) + 1;
       }
@@ -150,12 +146,12 @@ export default function PosterGallery() {
   const filteredTerms = useMemo(() => {
     const topicPool =
       selectedTopic === 'All'
-        ? GLOSSARY_TERMS
+        ? terms
         : selectedTopic === 'Core 10'
           ? CORE_SLUGS.map((slug) =>
-              GLOSSARY_TERMS.find((item) => item.slug === slug)
+              terms.find((item) => item.slug === slug)
             ).filter(Boolean)
-          : GLOSSARY_TERMS.filter((term) => term.tags.includes(selectedTopic));
+          : terms.filter((term) => term.tags.includes(selectedTopic));
 
     const baseNorm = normalizeText(query);
     if (!baseNorm) return topicPool;
@@ -197,7 +193,7 @@ export default function PosterGallery() {
   );
 
   const handleRandomTerm = () => {
-    const pool = filteredTerms.length > 0 ? filteredTerms : GLOSSARY_TERMS;
+    const pool = filteredTerms.length > 0 ? filteredTerms : terms;
     const pick = pool[Math.floor(Math.random() * pool.length)];
     if (pick) {
       window.location.href = pick.slug;
@@ -249,7 +245,7 @@ export default function PosterGallery() {
               </kbd>
             )}
             <span className={styles.countMeta}>
-              {filteredTerms.length} / {selectedTopic === 'Core 10' ? CORE_SLUGS.length : GLOSSARY_TERMS.length}
+              {filteredTerms.length} / {selectedTopic === 'Core 10' ? CORE_SLUGS.length : terms.length}
             </span>
           </div>
         </div>
@@ -370,7 +366,7 @@ export default function PosterGallery() {
             const theme = getDisciplineTheme(term.tags[0]);
             const plateNumber = plateMap.get(term.slug) || '001';
             const hasLab = LAB_IDS.has(term.id);
-            const hasSpec = Boolean(TERM_SPECS[term.id]);
+            const hasSpec = Boolean(term.spec);
 
             return (
               <a

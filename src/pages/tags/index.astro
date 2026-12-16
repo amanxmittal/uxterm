@@ -1,10 +1,10 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { GLOSSARY_TERMS } from '../../data/glossaryIndex';
+import { getTerms } from '../../lib/terms';
 import { DISCIPLINES, DISCIPLINE_ORDER } from '../../data/disciplines';
 
 const counts = {};
-for (const term of GLOSSARY_TERMS) {
+for (const term of await getTerms()) {
   for (const tag of term.tags) {
     counts[tag] = (counts[tag] || 0) + 1;
   }
@@ -15,7 +15,7 @@ for (const term of GLOSSARY_TERMS) {
   title="Explore by UX Discipline"
   description="Browse all 100 UX design, UI engineering, research, and accessibility terms organized into seven core disciplines."
   canonicalPath="/tags"
-  activeNav="glossary"
+  activeNav="topics"
 >
   <main class="tags-page">
     <header class="tags-header">
@@ -119,7 +119,7 @@ for (const term of GLOSSARY_TERMS) {
   }
 
   .tag-card__count {
-    font-family: var(--font-mono);
+    font-family: var(--font-sans);
     font-size: 11px;
     letter-spacing: 0.05em;
     opacity: 0.8;

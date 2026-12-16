@@ -2,6 +2,7 @@
 id: product-led-growth
 slug: /product-led-growth
 title: Product-Led Growth (PLG)
+summary: "A growth strategy where the product experience itself drives user acquisition, conversion, and expansion"
 description: A business and UX strategy where the product itself—through self-serve onboarding, free value, and viral loops—drives acquisition, retention, and expansion.
 tags:
   - Product Strategy
