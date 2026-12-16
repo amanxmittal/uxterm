@@ -119,9 +119,11 @@ Run this alongside phases 2 to 4, one topic at a time.
 
 ## Phase 7: Launch
 
-- [ ] Lighthouse on phone: 95+ for performance, 100 for accessibility.
-- [ ] Try it on a real iPhone and a low-cost Android phone, with a screen reader, and with reduced motion on.
-- [ ] No copied text on any published page.
+- [x] Lighthouse on phone: 95+ for performance, 100 for accessibility. Tested 12 page types on a local copy on 16 December 2026: 99 or 100 for speed, 100 for everything else.
+- [x] Automatic accessibility check (axe) on every page, light and dark, desktop and phone, and after pressing the buttons on every activity.
+- [x] Keyboard, 200% zoom and reduced motion tested in desktop Chrome. Known limit: forcing extra letter spacing can push a big painted title off the side.
+- [ ] Try it on a real iPhone and a low-cost Android phone, and with a screen reader.
+- [x] No copied text on any published page.
 - [ ] Merge to `main`, watch the Netlify deploy, test the old links. Also check that `/hicks-law` opens without a slash being added, and paste a link into a chat to see its picture.
 - [ ] Submit to Awwwards, CSS Design Awards and Godly.
 

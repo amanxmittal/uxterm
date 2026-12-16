@@ -21,7 +21,7 @@ const lanes = Object.entries(DISCIPLINES).map(([name, { slug, question }]) => ({
   activeNav="topics"
   world="street"
 >
-  <main class="crossing">
+  <main id="main" tabindex="-1" class="crossing">
     <div class="crossing__intro">
       <h1>Seven lanes. Which way?</h1>
       <p>Every UX term lives in one of these topics, and some live in two or three. Follow the question you have.</p>
@@ -126,7 +126,8 @@ const lanes = Object.entries(DISCIPLINES).map(([name, { slug, question }]) => ({
       }
 
       &:focus-visible {
-        outline: none;
+        // The board swaps its colours. The clear outline appears in high-contrast modes.
+        outline: 2px solid transparent;
 
         .board {
           background-color: var(--paint-ink);

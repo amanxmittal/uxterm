@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import Slide from './Slide';
+import useFocusOnChange from '../HicksCanteen/useFocusOnChange';
 
 const NUMBERS = [10, 40, 85, 25, 65, 5, 95, 50];
 const SLICE = 360 / NUMBERS.length;
@@ -10,16 +11,10 @@ export default function WheelTest({ children }) {
   const [landed, setLanded] = useState(null);
   const [turn, setTurn] = useState(0);
   const [guess, setGuess] = useState(0);
-  const stepRef = useRef(null);
+  const stepRef = useFocusOnChange(stage);
   const timer = useRef(0);
 
   useEffect(() => () => clearTimeout(timer.current), []);
-
-  useEffect(() => {
-    if (stage === 'compare' || stage === 'guess' || stage === 'done') {
-      stepRef.current?.focus({ preventScroll: true });
-    }
-  }, [stage]);
 
   const spin = () => {
     // Rigged like the original: it only ever stops at 10 or 65.

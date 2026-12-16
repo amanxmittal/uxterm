@@ -1,11 +1,10 @@
 .term-results {
   margin: 0;
   padding: 0 12px;
-  list-style: none;
   overflow-y: auto;
 
-  li:last-child {
-    padding-bottom: 14px;
+  a:last-child {
+    margin-bottom: 14px;
   }
 
   a {
@@ -16,7 +15,7 @@
     text-decoration: none;
   }
 
-  [aria-selected='true'] a {
+  [aria-selected='true'] {
     background-color: var(--surface-subtle);
   }
 

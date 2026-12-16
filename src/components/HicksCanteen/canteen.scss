@@ -119,7 +119,6 @@ html[data-theme='dark'] .canteen {
 }
 
 .canteen section {
-  scroll-margin-top: var(--header-height);
 }
 
 .canteen .wrap {
@@ -282,7 +281,6 @@ html[data-theme='dark'] .canteen {
 .canteen .stage {
   --ink: var(--page-ink);
   --on-ink: var(--paper);
-  scroll-margin-top: calc(var(--header-height) + 12px);
   min-height: 480px;
   padding: clamp(16px, 3vw, 32px);
   display: flex;

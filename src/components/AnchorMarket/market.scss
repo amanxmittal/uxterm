@@ -517,6 +517,7 @@ html[data-theme='dark'] .market .test {
 }
 
 .market .wheel__disc {
+  overflow: hidden; // the numbers' square boxes stick out past the round edge
   position: absolute;
   inset: 0;
   border-radius: 50%;

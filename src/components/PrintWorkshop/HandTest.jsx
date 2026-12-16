@@ -1,5 +1,6 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useRef, useState } from 'react';
 import Motif from './Motif';
+import useFocusOnChange from '../HicksCanteen/useFocusOnChange';
 
 const PRINTS = Array.from({ length: 12 }, (_, i) => i);
 
@@ -14,11 +15,7 @@ export default function HandTest({ children }) {
   const [changed, setChanged] = useState([]);
   const [time, setTime] = useState(0);
   const startedAt = useRef(0);
-  const panelRef = useRef(null);
-
-  useEffect(() => {
-    if (stage !== 'hand') panelRef.current?.focus({ preventScroll: true });
-  }, [stage]);
+  const panelRef = useFocusOnChange(stage);
 
   const paint = (i) => {
     if (changed.includes(i)) return;

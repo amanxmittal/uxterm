@@ -30,7 +30,7 @@ const topics = Object.entries(DISCIPLINES).map(([name, { slug }]) => ({ name, sl
   activeNav="practice"
   world="parrot"
 >
-  <main class="practice">
+  <main id="main" tabindex="-1" class="practice">
     <ParrotCards cards={cards} names={names} topics={topics} client:load>
       <h1>Which idea explains this?</h1>
     </ParrotCards>

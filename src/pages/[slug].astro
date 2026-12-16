@@ -43,7 +43,7 @@ const hasLab = [
 <BaseLayout title={entry.data.seoTitle} description={entry.data.description} canonicalPath={slug} world={topicSlug}>
   <script is:inline slot="head" type="application/ld+json" set:html={JSON.stringify(buildTermJsonLd(entry))} />
 
-  <main class="term">
+  <main id="main" tabindex="-1" class="term">
     <nav class="crumb" aria-label="Breadcrumb">
       <a href="/">Glossary</a>
       <span aria-hidden="true">/</span>

@@ -138,7 +138,7 @@ html[data-theme='dark'][data-world='parrot'] {
 
 .parrot__eye {
   transform-origin: 148px 54px;
-  animation: parrot-blink 5s infinite;
+  animation: parrot-blink 2.5s 2;
 }
 
 .parrot[data-mood='pick-a'] .parrot__bird {

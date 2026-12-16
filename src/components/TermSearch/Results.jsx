@@ -17,16 +17,23 @@ export default function Results({ idPrefix, search, onPick }) {
           <p className="term-results__note">Nothing for “{query.trim()}” yet. Try describing it in other words.</p>
         )}
       </div>
-      <ul className="term-results" id={`${idPrefix}-list`} role="listbox" aria-label="Terms">
+      <div className="term-results" id={`${idPrefix}-list`} role="listbox" aria-label="Terms">
         {results.map((term, i) => (
-          <li key={term.slug} role="option" id={`${idPrefix}-${i}`} aria-selected={i === activeIndex}>
-            <a href={term.slug} tabIndex={-1} onMouseEnter={() => setActiveIndex(i)} onClick={onPick}>
-              <strong>{term.title}</strong>
-              <span>{term.summary}</span>
-            </a>
-          </li>
+          <a
+            key={term.slug}
+            role="option"
+            id={`${idPrefix}-${i}`}
+            aria-selected={i === activeIndex}
+            href={term.slug}
+            tabIndex={-1}
+            onMouseEnter={() => setActiveIndex(i)}
+            onClick={onPick}
+          >
+            <strong>{term.title}</strong>
+            <span>{term.summary}</span>
+          </a>
         ))}
-      </ul>
+      </div>
     </>
   );
 }

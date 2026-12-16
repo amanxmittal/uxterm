@@ -30,6 +30,9 @@ A bazaar. Flagship terms are places (Hick's Law is a canteen), the homepage is t
 - Elevation once: a border or a colour change, not stacked shadows.
 - No small labels above headings and no one-sided coloured stripes.
 - Interactive targets are at least 44px. Text contrast is at least 4.5:1.
+- Movement that starts by itself stops within 5 seconds.
+- Every page's `<main>` has `id="main"` and `tabindex="-1"`, for the skip link.
+- When a press replaces the button that was pressed, move the focus (`useFocusOnChange`).
 
 ## Flagship Term Pages
 - Each flagship term gets its own visual world drawn from a real-life scene that explains the idea. Hick's Law is a Delhi canteen (`src/components/HicksCanteen/`): pink and maroon, Rozha One for display, Mukta for text, dishes drawn from simple shapes. Fitts's Law is a ring toss stall (`src/components/FittsFair/`): sky blue by day and indigo by night, Shrikhand for display, Anek Latin for text. Anchoring is a street market (`src/components/AnchorMarket/`): tangerine by day and plum by night, Rakkas for display. Card Sorting is a corner grocery (`src/components/SortingShop/`): leaf green by day and bottle green by night, Modak for display. Design Systems is a block-printing workshop (`src/components/PrintWorkshop/`): lilac by day and violet by night, Gajraj One for display.
