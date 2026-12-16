@@ -2,47 +2,63 @@
 id: job-stories
 slug: /job-stories
 title: Job Stories
+seoTitle: "Job Stories vs User Stories: Template and Examples"
 tags:
   - User Research
   - Product Strategy
-description: "Defining design problems based on user motivation and situation can facilitate team discussion about finding the best solution"
+summary: "A sentence that starts with the situation: when this happens, I want that, so I can"
+description: "A job story describes a need by its situation: when this happens, I want that, so I can. See the format, a clear example, and how it differs from a user story."
 situations:
+  - "Jobs to be done (JTBD)"
   - "Why do people use this product"
   - "Describe the situation and motivation behind a need"
 ---
 
-#### Define
+### What it means
 
-**Defining design problems based on user motivation and situation can facilitate team discussion about finding the best solution**
+A job story describes the moment when someone needs something.
 
-Writing job stories helps the team to discuss potential design solutions while building a product. Each job story explores a user's situation, motivations and goals, alongside the expected outcome of using a product. This becomes a specific design issue to solve.
+> **When** I'm running late, **I want to** see the next bus, **so I can** decide whether to walk.
 
-The structure is as follows:
+It has three parts: the situation, what the person wants, and what they hope will happen. It doesn't say what to build. That's for the team to work out.
 
-"When _____, I want to _____, so I can _____"
+### Where it comes from
 
-For example:
+The format first appeared on the blog of Intercom, a software company, in an article by Paul Adams. Alan Klement developed it and wrote more about it. It belongs to a way of thinking called "jobs to be done", which says that people use a product to get a job done.
 
-"When I find an interesting article but I don't have time to read it (situation), I want to save the link (motivation) so I can read it when I have some free time (expected outcome)."
+### Job story or user story?
 
-The challenge is described as a need that a user might have in a specific context / situation, then what outcome they expect. But, it doesn't indicate the specific implementation needed. In the example above, it doesn't specify the solution should be a mobile app, browser plugin or bookmark. This means the design issue is left open for discussion, so the team can find the best solution(s) without any initial restrictions. Refusing to specify a user type is another advantage of job stories. This helps avoid assumptions based on personas. Instead, the design issue is focused on the concrete causality of the user's need.
+* A [user story](/user-stories) starts with the person: "As a commuter…"
+* A job story starts with the situation: "When I'm running late…"
 
-Job stories are often presented as an alternative to user stories. But the two tools can be used together. Writing job stories can be used to define goals. Then, user stories help describe the features that will address each goal.
+The same person has different needs in different moments. If the moment matters more than the type of person, write a job story. You can use both on one project.
 
-Job Stories were first mentioned by Paul Adams on the Intercom blog.
+### How to write a good one
 
-#### In Practice & Interviews
+* Make the situation exact. "When I'm on the platform with one hand free" is better than "When I travel".
+* Put feelings in, if you heard them: worried, in a hurry, embarrassed.
+* Take it from real interviews.
 
-* **Example:** 'When I'm commuting on an unstable train connection, I want my saved articles available offline, so I can keep reading without frustration.'
-* **In an interview:** Compare Job Stories (`When [situation], I want to [motivation], so I can [outcome]`) to User Stories: Job Stories emphasize context and causality over persona labels.
+### Watch out
 
-#### Related Terms
+It's easy to hide a solution in the middle. "I want to press a red button" isn't a need. Ask why once more.
+
+### An example
+
+A team writes, "When my food is late, I want to know what's going on, so I can decide whether to cook." One sentence leads to a live map, an honest new time and an easy way to cancel. None of them was in the sentence.
+
+### In an interview
+
+Turn one user story into a job story, out loud, and say what the new version tells you that the old one didn't.
+
+### Related terms
 
 * [User Stories](/user-stories)
 * [Personas](/personas)
 * [User Journey](/user-journey)
 
-#### Resources
+### Resources
 
-* 📃 [Designing Features using Job Stories](https://www.intercom.com/blog/using-job-stories-design-features-ui-ux) - Alan Klement
-* 📃 [The Dribbblisation of Design](https://www.intercom.com/blog/the-dribbblisation-of-design) - Paul Adams
+* [Designing Features Using Job Stories](https://www.intercom.com/blog/using-job-stories-design-features-ui-ux), Alan Klement, Intercom
+* [The dribbblisation of design](https://www.intercom.com/blog/the-dribbblisation-of-design), Paul Adams, Intercom
+* [Personas vs. Jobs-to-Be-Done](https://www.nngroup.com/articles/personas-jobs-be-done/), Nielsen Norman Group

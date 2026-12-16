@@ -2,41 +2,55 @@
 id: lean-ux
 slug: /lean-ux
 title: Lean UX
+seoTitle: "Lean UX: What It Is and How to Write a Hypothesis"
 tags:
   - Product Strategy
   - Testing & Validation
-description: "A design practice which focuses on the end-goal and the elimination of unnecessary tasks"
+summary: "Make a guess, test it in the cheapest way, and keep only what works"
+description: "Lean UX means making a guess, testing it cheaply and keeping what works. Learn how to write a good guess, see an example, and know when you need more research."
 situations:
+  - "Write and test a hypothesis"
   - "Design with less documentation"
   - "Learn fast with small experiments"
 ---
 
-#### Define
+### What it means
 
-**A design practice which focuses on the end-goal and the elimination of unnecessary tasks**
+Most ideas are guesses. Lean UX says so openly. Instead of writing long documents about the idea, the team writes down the guess, finds the cheapest way to test it, and lets the result decide.
 
-Lean UX is inspired by lean and agile development theories. It places greater focus on the actual experience being designed, and less on the deliverables.
+Designers, developers and product people do this together, so there's less to hand over and explain.
 
-With this approach, traditional documents are stripped down to their bare components to provide the minimum amount of information necessary for very short, iterative, design cycles.
+### How to write a good guess
 
-A key element is feedback — early and often - both from the development team and users.
+> We believe that **reminding people the day before** will lead to **fewer missed visits** for **patients at the clinic**. We'll know it's true if **missed visits drop within a month**.
 
-Lean UX requires input from the whole team to ensure success, rather than relying on a solitary designer working to a specification.
+It has a change, a result, a group of people and a way to check. If you can't say how you'd know that you were wrong, it isn't ready.
 
-#### In Practice & Interviews
+### Where it comes from
 
-* **Example:** Testing a concierge 'manual' version of a meal-planning service using a simple Typeform and WhatsApp messages before writing any recommendation engine code.
-* **In an interview:** Frame Lean UX around hypotheses and outcomes over heavy deliverables: 'We believe [feature] for [users] will achieve [outcome]; we'll know we succeeded when [metric].'
+It mixes lean startup thinking with [agile](/agile) and design. Jeff Gothelf wrote about it in 2011, and later wrote the book *Lean UX* with Josh Seiden.
 
-#### Related Terms
+### Watch out
+
+Lean means less waste, not less thinking. Some teams use it as an excuse to skip research. If you don't know your users yet, talk to them first, or you'll test guesses that were never any good.
+
+Write down what you learned, even if it's short. Otherwise the team tests the same thing again next year.
+
+### An example
+
+A team wants to build an app that plans meals. Before writing any code, they plan the meals by hand for ten families and send them by text message. Six families stop reading after a week. The team has learned that in two weeks, not in six months.
+
+### In an interview
+
+Give one guess you tested that turned out to be wrong. Say how you tested it, what it cost, and what the team did differently afterwards.
+
+### Related terms
 
 * [Agile](/agile)
 * [Minimum Viable Product (MVP)](/minimum-viable-product)
 * [Iterative Design](/iterative-design)
 
-#### Resources
+### Resources
 
-* 📃 [A Simple Introduction to Lean UX](https://www.interaction-design.org/literature/article/a-simple-introduction-to-lean-ux) - Interaction Design Foundation
-* 📘 [Lean UX: Applying Lean Principles to Improve user Experience [Kindle Edition]](https://www.amazon.co.uk/Lean-UX-Applying-Principles-Experience/dp/B00F449QLG) - J. Gothelf, J. Selden
-* 📃 [Lean UX: Getting Out Of The Deliverables Business](https://www.smashingmagazine.com/2011/03/lean-ux-getting-out-of-the-deliverables-business/) - Smashing magazine
-* 📃 [user experience design](https://en.wikipedia.org/wiki/User_experience_design) - Wikipedia
+* [Lean UX: Getting Out of the Deliverables Business](https://www.smashingmagazine.com/2011/03/lean-ux-getting-out-of-the-deliverables-business/), Jeff Gothelf, Smashing Magazine
+* [A Simple Introduction to Lean UX](https://www.interaction-design.org/literature/article/a-simple-introduction-to-lean-ux), Interaction Design Foundation

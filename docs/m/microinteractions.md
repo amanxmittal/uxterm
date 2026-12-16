@@ -2,41 +2,59 @@
 id: microinteractions
 slug: /microinteractions
 title: Microinteractions
-summary: "Contained, single-purpose product moments that revolve around one small interaction or piece of feedback"
-description: Small, single-purpose interactive details that communicate system feedback, guide user actions, and add subtle polish.
+seoTitle: "Microinteractions: The Four Parts with Examples"
 tags:
   - UI & Visual Design
   - UX Laws & Psychology
+summary: "Small moments where the screen answers something you did"
+description: "Microinteractions are small moments of feedback, such as a like button that fills in. Learn the four parts of one, where they help, and when animation gets in the way."
 situations:
   - "Add small animations and feedback"
   - "Did my tap work"
   - "Like button animation"
 ---
 
-#### Define
+### What it means
 
-**Contained, single-purpose product moments that revolve around one small interaction or piece of feedback**
+You turn on silent mode and the phone buzzes once. You press the heart and it fills in. Each one is tiny, does one job, and tells you, "Yes, that worked."
 
-Coined and popularized by Dan Saffer, microinteractions are the subtle functional details inside an interface—such as a toggle switch sliding with tactile feedback, a "Copied!" tooltip appearing after clicking a share link, or an inline password-strength meter updating as you type.
+You rarely notice the good ones. You do notice when they're missing, because you press the button again.
 
-Every microinteraction has four parts:
+### The four parts
 
-* **Trigger:** What initiates it (user action like tapping "Like", or system state like low battery).
-* **Rules:** What happens once triggered.
-* **Feedback:** How the user perceives the result (visual motion, color change, sound, or haptic).
-* **Loops & Modes:** How it behaves over time or under special conditions.
+Dan Saffer described them in his book *Microinteractions*:
 
-#### In Practice & Interviews
+* **Trigger:** what starts it. It can be you, or the system, such as a low battery.
+* **Rules:** what happens next.
+* **Feedback:** what you see, hear or feel.
+* **Loops and modes:** what changes over time, or when you do it again.
 
-* **Example:** Turning a "Save" button briefly into a spinner and then a green "Saved ✓" state gives immediate confirmation without forcing an intrusive modal popup.
-* **In an interview:** Emphasize that microinteractions are *functional first, decorative second*—and always respect `prefers-reduced-motion` for users sensitive to animation.
+### Where they help
 
-#### Related Terms
+* Confirming that something was saved, copied or sent.
+* Showing that a switch is on.
+* Catching a mistake while it's still easy to fix.
+
+### Watch out
+
+A delightful animation is fun once. If someone sees it 40 times a day, it's a delay. Keep it short, and never make people wait for it.
+
+Motion makes some people feel ill, so respect the "reduce motion" setting. Don't say something with motion or sound alone.
+
+### An example
+
+You press "Copy link". The button changes to "Copied" for two seconds, then changes back. There's no pop-up to close, and you know you can paste.
+
+### In an interview
+
+Choose one small moment and go through its four parts. Start with the job it does, and leave the look of the animation for last.
+
+### Related terms
 
 * [Affordance](/affordance)
 * [UI States (Empty, Loading, Error)](/ui-states)
 * [Peak-end Rule](/peak-end-rule)
 
-#### Resources
+### Resources
 
-* 📃 [Microinteractions in User Experience](https://www.nngroup.com/articles/microinteractions/) - Nielsen Norman Group
+* [Microinteractions in User Experience](https://www.nngroup.com/articles/microinteractions/), Nielsen Norman Group

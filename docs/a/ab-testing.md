@@ -2,46 +2,62 @@
 id: ab-testing
 slug: /ab-testing
 title: A/B Testing
+seoTitle: "A/B Testing: How It Works, Steps and Mistakes"
 tags:
   - Testing & Validation
   - Product Strategy
-description: "Testing two targeted variations of a single page to analyse which one performs better"
+summary: "Show two versions to different people, and count which one works better"
+description: "A/B testing shows two versions to different people and counts which works better. Learn the steps, why you shouldn't stop early, and when not to use it."
 situations:
+  - "Conversion rate"
+  - "Split test"
   - "Which version works better"
   - "I can't decide between two designs"
   - "Prove a change improved sales or sign-ups"
 ---
 
-#### Define
+### What it means
 
-**Testing two targeted variations of a single page to analyse which one performs better**
+You have two ideas for a button, and the team can't agree. So you stop arguing. Half of the visitors see version A, half see version B, and you count what they do. People are put in a group by chance, so the only real difference is the button.
 
-A/B testing is also known as 'split testing'. Experimenters aim to discover whether changing specific elements can influence the performance of a website, app, advert or email campaign against a goal. From studying user behaviour (for example, website data), experimenters devise a hypothesis to test. They then produce a variation of a targeted element. Users are split between the 'control' (or original) and variant simultaneously, and left to interact with the product over a set period of time. Almost anything on your website, app or campaign can be tested, but some examples include:
+### How to do it
 
-* Headlines 
-* Subheadings
-* Paragraph Text
-* CTA's
-* Images
+1. **Write down your guess,** and why you believe it.
+2. **Choose one number** to judge it by, such as finished orders.
+3. **Work out how many people you need** before you begin. Free calculators do this.
+4. **Run both at the same time,** for at least a full week. People act differently on weekends.
+5. **Wait until the end,** then decide.
 
-Following close examination of how the user engages with the new design, experimenters use statistical analysis to determine which version (the control or the new) performs best against the pre-set goal. They usually focus on the overall conversion rate. For instance, experimenters could change the colour or layout of a certain element and test whether this has a positive, negative or no effect on visitor behaviour and conversion rates.
+### Don't stop early
 
-If a user's engagement with a variant is high, and the change boasts an excellent or improved conversion rate, experimenters select the version with higher performance. They use it for future iterations of a campaign (for example, emails) or implement it on a web page or app. A/B testing tools often have calculators to help experimenters ensure results are statistically significant and tests are not being concluded too early.
+This is the most common mistake. If you keep looking and stop as soon as B is ahead, you'll often choose a winner that isn't one. Evan Miller worked out that checking after every visitor can raise the chance of a false result from 5% to 26%.
 
-Through close, data-driven analysis, A/B testing removes the guesswork from website optimisation and ensures that changes yield positive results.
+### When not to use it
 
-#### In Practice & Interviews
+* You have few visitors. It could take months.
+* You want to know **why.** A test only tells you which. Watch people with [user testing](/user-testing).
+* The change could hurt people, or trick them into paying.
 
-* **Example:** Showing 50% of checkout visitors a single-page order summary and 50% a multi-step checkout to measure which completes more purchases without increasing support tickets.
-* **In an interview:** Emphasize that A/B testing answers 'which performs better' quantitatively, but should be paired with qualitative usability testing to understand 'why'.
+### Watch out
 
-#### Related Terms
+A better number isn't always a better product. A hidden "Cancel" link will keep more people this month. Watch a second number too, such as complaints or refunds.
+
+### An example
+
+In 2012, someone at Microsoft suggested a small change to how ads looked in Bing. It was seen as unimportant and waited for months. When they finally tested it, income went up 12%. That's worth over $100 million a year in the US alone. No one had seen how much it would matter.
+
+### In an interview
+
+Tell them about a test that changed nothing, or went the other way. Explain what you did next. It shows that you use tests to learn and not to prove you're right.
+
+### Related terms
 
 * [Multivariate Testing](/multivariate-testing)
 * [Data-Driven Design](/data-driven-design)
 * [User Testing](/user-testing)
 
-#### Resources
+### Resources
 
-* 📃 [A/B testing](https://en.wikipedia.org/wiki/A/B_testing) - Wikipedia
-* 📃 [The Complete Guide to A/B Testing](https://vwo.com/ab-testing/) - VWO
+* [The Surprising Power of Online Experiments](https://hbr.org/2017/09/the-surprising-power-of-online-experiments), Harvard Business Review, for the Bing story
+* [How Not To Run an A/B Test](https://www.evanmiller.org/how-not-to-run-an-ab-test.html), Evan Miller
+* [A/B Testing 101](https://www.nngroup.com/articles/ab-testing/), Nielsen Norman Group

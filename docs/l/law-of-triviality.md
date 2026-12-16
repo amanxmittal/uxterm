@@ -2,48 +2,53 @@
 id: law-of-triviality
 slug: /law-of-triviality
 title: Law of Triviality
+seoTitle: "Law of Triviality (Bikeshedding): Meaning and Fix"
 tags:
   - Product Strategy
   - UX Laws & Psychology
-description: "This principle refers to situations where trivial issues are given too much weight over more substantial ones"
+summary: "Groups spend the most time on small things, because everyone has an opinion on them"
+description: "The law of triviality, or bikeshedding, says groups spend too much time on small, easy topics. Learn why it happens and how to keep a design meeting on track."
 situations:
   - "Meetings waste time on small details"
   - "Everyone argues about the button colour"
   - "Bikeshedding"
 ---
 
-#### Define
+### What it means
 
-**This principle refers to situations where trivial issues are given too much weight over more substantial ones**
+A team spends 40 minutes on the colour of a button and five on whether the product solves the problem. It isn't because they're foolish. The button is easy to understand, so everyone can join in. The big question is hard, so people stay quiet and hope that someone else has checked it.
 
-This principle states that the amount of discussion around an issue is often inversely proportional to its complexity.
+### Where it comes from
 
-C. N. Parkinson was the first person to distill this principle. It's best explained by using the example of fictional committees who preferred spending more time discussing the refreshments or color of the bike shed, than considering the build of a nuclear reactor. This phenomenon is also known as the 'bike-shed effect' or 'bike- shedding' after the metaphor became popular in the 90s.
+C. Northcote Parkinson wrote about it in 1957. In his story, a committee approves a nuclear reactor in minutes, because hardly anyone understands it. Then they argue for much longer about a bicycle shed. That's why people call it "bikeshedding".
 
-There are several reasons this principle happens:
+### How to avoid it
 
-* People can find it easier to focus on smaller problems than what's most significant. The consequences of wrong decisions for trivial issues would have a smaller impact than bigger, complex problems.
-* Trivial issues are likely to engage more people in discussion. Everyone can relate to something they see and experience every day, so more people are likely to feel knowledgeable enough to share opinions. Naturally, this can end up creating very long debates.
-* A problem can be so simple that it puts extra stress on people. There are no logical criteria that can help make every decision. As they often come down to subjective elements, this can make people feel less confident. As a consequence, people spend more time considering than necessary, feeling overwhelmed by the amount of information to process.
+* Put the hardest question first, while people are fresh.
+* Say what kind of feedback you want. "Today we're deciding on the steps, not the colours."
+* Give small choices to one person.
+* Set a time limit for each topic.
+* Explain the hard part simply, so more people can take part.
 
-This principle is useful to consider so the most important issues and ideas are prioritised, either during group discussions or considering issues alone. Suggestions for how to avoid this situation include:
+### Watch out
 
-* Asking how significant the task is, and how much impact it will have on the bigger picture.
-* If a decision does not have a big impact in the long term, it may be necessary to opt for one of the options and stop worrying about the others.
-* Sometimes there is no need to involve too many people in a discussion. Also, it's good practice to ask for others' opinions only when you are ready for the feedback.
+Don't use the word to shut people up. Small things can matter. A confusing label looks trivial, but it can stop hundreds of people. Ask how many people it affects, and how easy it would be to change later.
 
-#### In Practice & Interviews
+### An example
 
-* **Example:** A product review spending 45 minutes debating the shade of a secondary icon while rushing past whether the core onboarding flow solves the user's actual problem in 5 minutes.
-* **In an interview:** Show facilitation maturity: mention how you keep design critiques focused on user goals and structural hierarchy before diving into micro-polish.
+At a review of a new hospital booking flow, the talk goes to the icon for "Doctor". The designer writes the question down for later and asks, "Can a patient in pain finish this in two minutes?" The room goes quiet, and the real work starts.
 
-#### Related Terms
+### In an interview
+
+Tell a story about a meeting that drifted and how you brought it back kindly. It shows that you can lead a room, not only draw screens.
+
+### Related terms
 
 * [Anti-Pattern](/anti-pattern)
 * [Ockham's Razor](/ockhams-razor)
 * [The KISS Principle](/the-kiss-principle)
 
-#### Resources
+### Resources
 
-* 📃 [Law of Triviality](https://en.wikipedia.org/wiki/Law_of_triviality) - Wikipedia
-* 📃 [The Bike Shed Effect](https://personalexcellence.co/blog/bike-shed-effect/) - Celestine Chua
+* [Law of triviality](https://en.wikipedia.org/wiki/Law_of_triviality), Wikipedia
+* [Why Should I Care What Color the Bikeshed Is?](https://bikeshed.com/), the note that made "bikeshed" popular with programmers

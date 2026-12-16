@@ -2,40 +2,55 @@
 id: omni-channel-ux
 slug: /omni-channel-ux
 title: Omni-channel UX
+seoTitle: "Omnichannel UX vs Multichannel: The Difference"
 tags:
   - Product Strategy
   - User Research
-description: "An experience including many touchpoints, with consistency and seamless movement between them"
+summary: "One experience that carries on when people move between phone, web and shop"
+description: "Omni-channel UX lets people move between app, website, phone and shop without starting again. See how it differs from multi-channel and where to begin."
 situations:
   - "Start on the phone and finish on the laptop"
   - "Shop and app should feel the same"
   - "Same experience in store and online"
 ---
 
-#### Define
+### What it means
 
-**An experience including many touchpoints, with consistency and seamless movement between them**
+You look at a sofa on your phone, ask about it in the shop and pay on your laptop. If each step knows about the last one, that's omni-channel. If you have to explain everything again, it isn't.
 
-Omni-channel UX is an approach seamless, integrated, consistent experience across all touchpoints, or "channels".
+### Multi-channel or omni-channel?
 
-A consumer might move between many channels in the lead up to a purchase: researching the product online, visiting a shop to try it, using a mobile device to check competitor pricing, then buying over the phone. With an omni- channel approach to UX, the retailer would examine all of these channels, looking for opportunities to ease the transition between channels, and to make information and messaging consistent.
+* **Multi-channel:** there's an app, a website, a shop and a phone line. Each one works on its own.
+* **Omni-channel:** they work together. They share the same facts, and you can stop in one and go on in another.
 
-An ideal omni-channel experience will make the same information available on all channels (e.g. inventory, promotions, customer account information, and purchase history) and allow customers to pause their task on one channel, then resume it on another.
+### What people need
 
-It is important to consider not only the experience of each channel, but also how they hand off to each other, and how they track and make use of customer's goals and details, to demonstrate continuity.
+* **The same facts everywhere:** prices, stock, orders.
+* **No starting over:** a saved cart, a form you can finish later.
+* **The right job for each place.** Phones are good for quick checks, and big forms are easier on a laptop. The same doesn't mean identical.
 
-#### In Practice & Interviews
+### Watch out
 
-* **Example:** A shopper adding shoes to their cart on mobile during a commute, picking up checkout seamlessly on desktop at home, and returning the wrong size in-store with the same receipt.
-* **In an interview:** Differentiate multi-channel (several touchpoints exist) from omni-channel (data, state, and tone stay synchronized across web, mobile, email, and physical touchpoints).
+It isn't mainly a design problem. The shop, the website and the call centre often have separate teams and systems. A lovely app can't show an order that the shop never recorded, so talk to those teams first.
 
-#### Related Terms
+Also ask before you connect things about a person. People may be glad that the shop can see their order, but not everything they've looked at.
+
+### An example
+
+A woman starts a bank loan form on the bus. At home, her laptop offers to carry on from page three. She gets stuck and calls. The person who answers can see the same page, so she doesn't have to spell out her address again.
+
+### In an interview
+
+Follow one person through two or three places and point to the moment where it used to break. Say who you had to work with to fix it.
+
+### Related terms
 
 * [User Journey](/user-journey)
 * [Native, Web and Hybrid Apps](/native-web-hybrid-apps)
 * [Adaptive Web Design (AWD)](/adaptive-web-design)
 
-#### Resources
+### Resources
 
-* 📃 [Omni-Channel Retailing](https://en.wikipedia.org/wiki/Omni-channel_Retailing) - Wikipedia
-* 📃 [The Omnichannel Shopper: Anytime, Anyplace, Anywhere](https://www.mytotalretail.com/article/the-omnichannel-shopper-anytime-anyplace-anywhere/) - Retail Online Integration
+* [Customer Journeys and Omnichannel User Experience](https://www.nngroup.com/articles/customer-journeys-omnichannel/), Nielsen Norman Group
+* [Consistency in the Omnichannel Experience](https://www.nngroup.com/articles/omnichannel-consistency/), Nielsen Norman Group
+* [Seamlessness in the Omnichannel User Experience](https://www.nngroup.com/articles/seamless-cross-channel/), Nielsen Norman Group

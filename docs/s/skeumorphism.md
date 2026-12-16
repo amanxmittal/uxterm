@@ -1,41 +1,54 @@
 ---
 id: skeumorphism
 slug: /skeumorphism
-title: Skeumorphism
+title: Skeuomorphism
+seoTitle: "Skeuomorphism in UI Design: Meaning and Examples"
 tags:
   - UI & Visual Design
-description: "The use of elements from an older design in a place where they are no longer necessary"
+summary: "Making digital things look or sound like the real ones they replace"
+description: "Skeuomorphism means making digital things look like real objects, such as a notes app that looks like paper. See when it helps people, and when it gets in the way."
 situations:
+  - "Often misspelt skeumorphism"
   - "Make an icon look like a real object"
   - "Digital things that copy physical ones"
 ---
 
-#### Define
+### What it means
 
-**The use of elements from an older design in a place where they are no longer necessary**
+A skeuomorph keeps the look of an older thing, even though the new thing doesn't need it. Your phone makes a shutter sound when it takes a photo, but there's no shutter inside.
 
-Skeuomorphic design makes use of elements from a previous form of an object, when those elements are no longer needed. Examples can be found in designs of all kinds. In digital design the term typically refers to a resemblance to real world objects.
+### Why designers use it
 
-On-screen examples include tabs that behave like tabbed folders, a button which appears to have depth, or a page-turning movement in an eBook. Skeuomorphs can also be audible, like the sound of a shutter on a digital camera which has no shutter.
+It gives people a head start. When touch screens were new, a button that looked raised said "press me", and a shelf of books said "these are books". You could guess what to do without any help.
 
-Critics of skeuomorphism say it creates forced metaphors, relies on nostalgic elements (e.g. address books) that are foreign to younger users, and can hinder creation of more useful designs that aren't constrained by the physical world or previous designs.
+### What happened to it
 
-Advocates say the approach can help users understand new technologies by using shared cultural understanding to quickly convey the purpose of an object.
+Early iPhone apps were full of it, with leather, torn paper and green felt. In 2013, iOS 7 replaced most of that with a flat look. By then, many people knew how touch screens worked.
 
-#### In Practice & Interviews
+It never fully left. The bin for deleted files, the envelope for email and soft shadows under buttons are still with us.
 
-* **Example:** Early Apple Notes looking like a yellow legal pad or modern audio plugins mimicking physical studio knobs to make unfamiliar digital controls intuitive.
-* **In an interview:** Offer a balanced view: while heavy skeuomorphism gave way to flat/neumorphic/spatial UI, subtle physical cues (shadows, depth, elevation) still help affordance.
+### Watch out
 
-#### Related Terms
+* A copy can bring old limits with it. A digital calculator doesn't need tiny buttons.
+* Some objects mean nothing to younger people. Many know the "save" icon, but have never held a floppy disk.
+* If it looks real, people expect it to act real.
+
+### An example
+
+A music app shows round knobs, like the ones on a real mixing desk. They look great, but turning a small circle with a mouse is hard. The team keeps the look and lets people drag up and down to change the value.
+
+### In an interview
+
+Don't call it old-fashioned. Say that it's a way to help people with something unfamiliar, and it can fade as they learn. Then name a place where you'd still use it.
+
+### Related terms
 
 * [Affordance](/affordance)
 * [Mental/Conceptual Model](/mental-conceptual-model)
 * [UX Versus UI](/ux-vs-ui)
 
-#### Resources
+### Resources
 
-* 📃 [Does Skeuomorphic Design Matter?](https://uxmag.com/articles/does-skeuomorphic-design-matter) - UX Magazine
-* 📃 [Skeuomorphism Will Never Go Away. And That's a Good Thing](https://gizmodo.com/skeuomorphism-will-never-go-away-and-thats-a-good-thin-1642089313) - Gizmodo
-* 📃 [What does Skeuomorphism mean?](https://en.wikipedia.org/wiki/Skeuomorph) - Wikipedia
-* 📃 [What is skeuomorphism?](https://www.bbc.co.uk/news/magazine-22840833) - BBC News Magazine
+* [Skeuomorphism](https://www.nngroup.com/articles/skeuomorphism/), Nielsen Norman Group
+* [What is skeuomorphism?](https://www.bbc.co.uk/news/magazine-22840833), BBC News
+* [Skeuomorph](https://en.wikipedia.org/wiki/Skeuomorph), Wikipedia

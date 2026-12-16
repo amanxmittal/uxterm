@@ -2,45 +2,53 @@
 id: persuasive-design
 slug: /persuasive-design
 title: Persuasive Design
+seoTitle: "Persuasive Design: Techniques and Examples"
 tags:
   - UX Laws & Psychology
   - Accessibility & Ethics
-description: "Designing interactions to influence the behaviour and decisions of users"
+summary: "Design that encourages people to do something, openly and by their own choice"
+description: "Persuasive design encourages people to act, using what we know about behaviour. Learn the common techniques and a simple test for when persuasion turns into a trick."
 situations:
   - "Influence what people do"
   - "Encourage people to buy or donate"
 ---
 
-#### Define
+### What it means
 
-**Designing interactions to influence the behaviour and decisions of users**
+Almost every screen asks for something: save more, finish your profile, drink water. Persuasive design does that on purpose. It uses what we know about how people decide, and it leaves the decision with them.
 
-Persuasive design considers the psychological principles of influence, decision-making, engagement, and social psychology at every stage of the production process, It highlights opportunities where interactions could be created as an emotional trigger, encouraging users to complete actions desired by the designer.
+### Where it comes from
 
-As opposed to dark patterns, persuasive design is used with best intentions in mind. For example, a service could compliment a user after completing an action, triggering an emotional response that could make them feel positive about themselves. Another example could be giving a user valuable information based on their inputs. This could improve the way they live and work.
+BJ Fogg studied how computers change what people think and do, and wrote *Persuasive Technology* in 2003. Much of the rest comes from Robert Cialdini's work on influence.
 
-From the designer's perspective, these triggers can increase user engagement with the service and help to build a stronger relationship with the user.
+### Common techniques
 
-Examples of persuasive design techniques are:
+* **Show progress:** "3 of 5 done" makes people want to finish.
+* **Show what others do:** this is [social proof](/social-proof).
+* **Give first:** a useful free tool earns goodwill. This is [reciprocity](/reciprocity).
+* **Choose good defaults:** most people keep them, so pick the one that helps the person.
+* **Pick the moment:** ask when it makes sense. This is [kairos](/kairos).
 
-* **Completeness** : when prompted, to fill in information.
-* **Positive Reinforcement** : telling users when they are doing well to keep them engaged.
-* **Loss Aversion** : telling users when they are about to miss out on something is a chance to hold their attention.
-* **The Power of Free** : users tend to go for items that are free, even if there is a price later on.
+### Watch out
 
-#### In Practice & Interviews
+Try this test. If people could see exactly what you did and why, would they still be happy with it? If not, it's a [dark pattern](/dark-patterns). Saying no should be as easy as saying yes.
 
-* **Example:** Pre-selecting a green eco-shipping default and showing community savings ('Join 12,000 paperless subscribers') while keeping opt-out equally prominent and easy.
-* **In an interview:** Draw the ethical line clearly: persuasive design nudges users toward goals *they* value transparently; dark patterns trick or trap users against their intent.
+### An example
 
-#### Related Terms
+A bank offers to round up each payment and save the difference. It shows how much you could save in a year, and you can switch it off with one tap. It's persuasive, honest and good for the person using it.
+
+### In an interview
+
+Don't stop at the technique. Say whose goal it served, how people could say no, and what you refused to do. That last part is what interviewers remember.
+
+### Related terms
 
 * [Fogg's Behaviour Model](/foggs-behaviour-model)
 * [Dark Patterns](/dark-patterns)
 * [Social Proof](/social-proof)
 
-#### Resources
+### Resources
 
-* 📃 [Persuasion Triggers In Web Design](https://www.smashingmagazine.com/2010/11/persuasion-triggers-in-web-design/) - David Travis
-* 📃 [Persuasive Technology](https://en.wikipedia.org/wiki/Persuasive_technology) - Wikipedia
-* 📘 [Persuasive Technology: using Computers to Change What We Think and Do](https://www.amazon.com/gp/product/1558606432/sr=8-1/qid=1147663338/ref=pd_bbs_1/002-4115977-8449660?%5Fencoding=UTF8) - B.J. Fogg
+* [Persuasion Triggers in Web Design](https://www.smashingmagazine.com/2010/11/persuasion-triggers-in-web-design/), Smashing Magazine
+* [Seven Principles of Persuasion](https://www.influenceatwork.com/7-principles-of-persuasion/), Robert Cialdini
+* [Deceptive Patterns in UX](https://www.nngroup.com/articles/deceptive-patterns/), Nielsen Norman Group

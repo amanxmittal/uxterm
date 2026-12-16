@@ -21,7 +21,7 @@ export async function getStaticPaths() {
 
 const { entry, term, allTerms, prevTerm, nextTerm } = Astro.props;
 await render(entry);
-const { meaning, resources, relatedSlugs } = splitSections(entry);
+const { rows, resources, relatedSlugs } = splitSections(entry);
 const related = relatedSlugs.map((slug) => allTerms.find((t) => t.slug === slug)).filter(Boolean);
 
 const { id, slug, title, tags, summary, example, interview, spec } = term;
@@ -40,7 +40,7 @@ const hasLab = [
 ].includes(id);
 ---
 
-<BaseLayout title={title} description={entry.data.description} canonicalPath={slug} world={topicSlug}>
+<BaseLayout title={entry.data.seoTitle} description={entry.data.description} canonicalPath={slug} world={topicSlug}>
   <script is:inline slot="head" type="application/ld+json" set:html={JSON.stringify(buildTermJsonLd(entry))} />
 
   <main class="term">
@@ -67,10 +67,12 @@ const hasLab = [
       </section>
     )}
 
-    <section class="row">
-      <h2>What it means</h2>
-      <div class="prose" set:html={meaning} />
-    </section>
+    {rows.map(({ heading, html }) => (
+      <section class="row">
+        <h2 set:html={heading} />
+        <div class="prose" set:html={html} />
+      </section>
+    ))}
 
     {spec?.trap && (
       <section class="row">

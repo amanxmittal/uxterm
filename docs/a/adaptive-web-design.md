@@ -2,38 +2,52 @@
 id: adaptive-web-design
 slug: /adaptive-web-design
 title: Adaptive Web Design (AWD)
+seoTitle: "Adaptive vs Responsive Web Design: The Difference"
 tags:
   - UI & Visual Design
   - Accessibility & Ethics
-description: "Adapting web pages for the capabilities of the device or browser used to view them"
+summary: "Design that fits itself to each person's device, screen and browser"
+description: "Adaptive web design fits a page to the device and browser someone is using. Learn its two meanings, how it differs from responsive design, and when to use it."
 situations:
   - "Serve a different layout to each device"
   - "My site needs separate layouts for phone and desktop"
 ---
 
-#### Define
+### What it means
 
-**Adapting web pages for the capabilities of the device or browser used to view them**
+People use this name for two different things, so check which one your team means.
 
-The term Adaptive Web Design (AWD) was coined by Aaron Gustafson to describe a way of optimising web pages for the device or browser used to view them. Beginning with principles of progressive enhancement, AWD seeks to create an appropriate experience for users no matter what device or platform they use.
+* **Several fixed layouts.** The team designs separate layouts, for example one for phones, one for tablets and one for laptops. The page picks the one that fits best.
+* **Adapting to what the device can do.** A phone can make calls, so the number becomes a button. A slow connection gets smaller images. The content stays the same for everyone.
 
-AWD uses techniques such as responsive web design (RWD) and feature detection to deliver an optimised version of the site. Though visuals will change, ideally functionality will be similar, and content should be consistent everywhere.
+### Where it comes from
 
-Optimisations may include increasing the size of controls to make them touch-friendly, integrating functionality like telephone calls or camera use when compatible hardware is detected, or sending smaller images to devices on slower internet connections.
+Aaron Gustafson wrote the book *Adaptive Web Design* about the second meaning. He builds on [progressive enhancement](/progressive-enhancement): start with a page that works everywhere, then add to it.
 
-#### In Practice & Interviews
+### Adaptive or responsive?
 
-* **Example:** Serving touch-friendly 48px targets and click-to-call actions to mobile visitors while offering keyboard shortcuts and multi-column tables on desktop.
-* **In an interview:** Contrast AWD with Responsive Web Design (RWD): AWD adapts both layout and capabilities per device context, whereas RWD primarily fluidly reflows layout via CSS.
+A [responsive](/responsive-web-design) page is one layout that stretches and rearranges itself to fit any width. An adaptive page, in the first meaning, jumps between layouts made in advance. Most new sites start responsive, because screens come in too many sizes to design each one.
 
-#### Related Terms
+### Watch out
+
+Separate layouts mean separate work. Each change must be made and tested several times, and sizes between your layouts can look wrong. Never give phone users less content because you assume they're in a hurry.
+
+### An example
+
+An airline site shows everyone the same flight details. On a phone, the boarding pass comes first and the help number starts a call. On a laptop, the full booking opens beside it.
+
+### In an interview
+
+Start by saying that the word has two meanings. Then say which one you would choose for the project in front of you, and what it would cost to look after.
+
+### Related terms
 
 * [Responsive Web Design (RWD)](/responsive-web-design)
 * [Progressive Enhancement](/progressive-enhancement)
 * [Mobile-First Design](/mobile-first-design)
 
-#### Resources
+### Resources
 
-* 📘 [Adaptive Web Design](https://adaptivewebdesign.info/) - Aaron Gustafson
-* 📃 [The Many Faces of 'Adaptive Design'](https://bradfrost.com/blog/post/the-many-faces-of-adaptive-design/) - Brad Frost
-* 📃 [The Principles of Adaptive Design](https://bradfrost.com/blog/post/the-principles-of-adaptive-design/) - Brad Frost
+* [Adaptive Web Design](https://adaptivewebdesign.info/), Aaron Gustafson
+* [The Many Faces of "Adaptive Design"](https://bradfrost.com/blog/post/the-many-faces-of-adaptive-design/), Brad Frost
+* [What is Adaptive Design?](https://www.interaction-design.org/literature/topics/adaptive-design), Interaction Design Foundation

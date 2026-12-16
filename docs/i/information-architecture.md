@@ -2,38 +2,65 @@
 id: information-architecture
 slug: /information-architecture
 title: Information Architecture
+seoTitle: "Information Architecture in UX: Meaning and Steps"
 tags:
   - Information Architecture
-description: "The organisation of a set of information to maximise the ease of locating each piece of information"
+summary: "Deciding what goes where and what it's called, so people can find it"
+description: "Information architecture means deciding what goes where and what it's called, so people can find things. Learn the main parts, the steps and a simple example."
 situations:
+  - "Fix a confusing menu"
   - "Structure a large website"
   - "Plan the navigation"
   - "Where should this page live"
 ---
 
-#### Define
+### What it means
 
-**The organisation of a set of information to maximise the ease of locating each piece of information**
+Think of a supermarket. Someone decided that milk goes next to yoghurt, and that the sign says "Dairy". Nobody notices when it works. Everybody notices when the milk has moved.
 
-Information architecture (IA) refers to the process of structuring and organising information to make it easily navigable by users. A well-considered structure is an important part of any system which allows users to browse and add to a large database of information.
+Information architecture, or IA, is the same job for a website or an app. It covers four things:
 
-A key consideration in IA is the taxonomy, which defines how all information in the system is categorised and labelled. Typically, the information 'set' in a system will be related to a specific topic, or 'domain'. For example, the information set for a stock system for a music store would be related only to the items they sell and its taxonomy would include labels like artists, releases, etc., and it would be categorised by genres, media formats, etc.
+* **Groups:** what belongs together.
+* **Labels:** what each group is called.
+* **Paths:** how people move from one place to another.
+* **Search:** how people find things without following a path.
 
-Researching the mental models of the information held by key user groups is crucial. A middle ground often has to be found between the mental models of domain experts and laymen, so the architecture can be grasped by both user groups. If the model used to structure the information does not match (or is not compatible with) the models of the key user groups, they will struggle to understand it.
+### Where it comes from
 
-#### In Practice & Interviews
+Richard Saul Wurman, who trained as an architect, is credited with the name. In 1998, Louis Rosenfeld and Peter Morville brought it to websites with a book that many people still learn from.
 
-* **Example:** Structuring a healthcare portal around patient tasks ('Book Visit', 'View Lab Results', 'Refill Prescription') instead of the hospital's internal org chart.
-* **In an interview:** Show how IA connects user research (card sorting, mental models) to tangible artifacts (sitemaps, navigation, taxonomy) before high-fidelity UI starts.
+### IA and navigation aren't the same
 
-#### Related Terms
+The menu is the part you can see. The architecture is the plan underneath it. You can redraw a menu in an afternoon, but if the groups are wrong, the new menu will fail too.
+
+### How to do it
+
+1. List everything you have.
+2. Learn the words people use for it.
+3. Ask people to group it, with [card sorting](/card-sorting).
+4. Draw the groups as a [sitemap](/sitemap).
+5. Check that people can find things in it before you design any screens. This is called tree testing.
+
+### Watch out
+
+Many sites copy the company's departments. Visitors don't know which department does what, and they shouldn't have to.
+
+### An example
+
+A hospital's website has menus called "Outpatient Services" and "Diagnostics". Patients want to book a visit and see their test results. The new menu says "Book a visit" and "Get my results". The pages behind it hardly change.
+
+### In an interview
+
+Show the structure before and after, and how you knew it was better. "More people found their results on the first try" says more than a tidy diagram.
+
+### Related terms
 
 * [Card Sorting](/card-sorting)
 * [Sitemap](/sitemap)
 * [Findability](/findability)
 
-#### Resources
+### Resources
 
-* 📃 [Conceptual model](https://en.wikipedia.org/wiki/Conceptual_model) - Wikipedia
-* 📃 [Mental models](https://www.interaction-design.org/literature/book/the-glossary-of-human-computer-interaction/mental-models) - Interaction Design Foundation
-* 📘 [The Design of Everyday Things](https://www.amazon.co.uk/Design-Everyday-Things-Donald-Norman/dp/0262640376) - Donald Norman
+* [The Difference Between Information Architecture and Navigation](https://www.nngroup.com/articles/ia-vs-navigation/), Nielsen Norman Group
+* [Tree Testing](https://www.nngroup.com/articles/tree-testing/), Nielsen Norman Group
+* [Information architecture](https://en.wikipedia.org/wiki/Information_architecture), Wikipedia

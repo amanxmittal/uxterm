@@ -2,42 +2,63 @@
 id: rapid-prototyping
 slug: /rapid-prototyping
 title: Rapid Prototyping
+seoTitle: "Rapid Prototyping in UX: Steps and Fidelity"
 tags:
   - Testing & Validation
   - UI & Visual Design
-description: "The rapid development and iteration of interactive prototypes, for testing purposes"
+summary: "Make a quick fake version, try it with people, and change it the same week"
+description: "Rapid prototyping means making a quick fake version, trying it with people and changing it. See how real it should look and when to stop polishing it."
 situations:
+  - "Make a Figma prototype"
   - "Build a quick clickable version"
   - "Test an idea before coding"
 ---
 
-#### Define
+### What it means
 
-**The rapid development and iteration of interactive prototypes, for testing purposes**
+A prototype is a pretend version. It looks like it works, but there's nothing behind it. "Rapid" means you make one in hours or days, learn from it, and make the next.
 
-Rapid prototyping is a cyclical approach towards design that focuses on quickly creating a functional, interactive prototype of a website or web application. The prototype is tested with potential users and stakeholders to check how the concept, usability and viability of the product are received. Based on the feedback gained through testing the prototype is then improved and iterated upon. The cycle of prototype, test and iterate is repeated rapidly until the developers are confident the prototype is ready to go into full production or release.
+The aim isn't a good prototype. It's an answer to a question.
 
-Rapid prototyping is an effective method for quickly communicating how a design might work. Though it cannot completely replace extended and more in-depth usability testing, it can help quickly identify major interaction, navigational, structural and presentation issues in a product.
+### How real should it be?
 
-As prototypes are produced and subsequently iterated upon quickly they can often be developed with minimal costs. Risk can also be mitigated as it enables designers to identify and resolve major issues during the prototyping process early on, rather than after time, resources and other costs have been invested.
+Choose the roughest kind that can answer your question.
 
-Despite this, a risk with rapid prototyping is that designers may not have sufficient time to properly consider the implications of their design and explore viable alternatives. Therefore it should not be seen as a silver bullet and should be employed when appropriate, particularly if there is a shortage of time and/or budget. 
+* **"Do people want this?"** A sketch or a single page.
+* **"Can they find their way?"** Simple screens they can click through.
+* **"Does it feel right?"** A detailed version with real movement.
+* **"Can we build it?"** A small piece of real code.
 
-#### In Practice & Interviews
+### How to do it
 
-* **Example:** Spending half a day building an interactive Figma prototype of a new navigation drawer to test with five target users the very next morning.
-* **In an interview:** Show judgment on fidelity: match prototype fidelity to the riskiest question—don't spend a week polishing micro-animations before testing if the core flow makes sense.
+1. Write down the question.
+2. Make only the screens you need for it.
+3. Use real words and believable content.
+4. Try it with a few people from your audience.
+5. Change it, and go again.
 
-#### Related Terms
+### Watch out
+
+* A polished prototype looks finished. Someone may ask why it isn't live on Monday. Say at the start that it's fake.
+* The more time you spend on it, the harder it is to throw away.
+* Speed can hide thinking. Try two different ideas before you improve one.
+* Code written for a prototype is usually too rough to keep.
+
+### An example
+
+A team wants to let people split a restaurant bill. On Monday they link together six simple screens. On Tuesday, five people try it, and nobody understands "Assign items". On Wednesday it says "Who had what?", and everyone gets it. No code has been written yet.
+
+### In an interview
+
+Name the question, the kind of prototype you chose for it, and what you decided because of it. If you chose a rough one on purpose, say why.
+
+### Related terms
 
 * [Paper Prototyping](/paper-prototyping)
 * [Iterative Design](/iterative-design)
 * [Wireframe](/wireframe)
 
-#### Resources
+### Resources
 
-* 🧑‍💻 [Axure](https://www.axure.com/) - Axure Software Solutions
-* 🧑‍💻 [Balsamiq](https://balsamiq.com/) - Balsamiq Studios
-* 🧑‍💻 [Pidoco](https://pidoco.com/en/) - Pidoco
-* 🧑‍💻 [Proto.io](https://proto.io/) - Protoio
-* 📃 [Wireframes are dead, long live rapid prototyping](https://www.uxforthemasses.com/rapid-prototyping/) - UX for the Masses
+* [UX Prototypes: Low Fidelity vs. High Fidelity](https://www.nngroup.com/articles/ux-prototype-hi-lo-fidelity/), Nielsen Norman Group
+* [Making prototypes](https://www.gov.uk/service-manual/design/making-prototypes), GOV.UK Service Manual

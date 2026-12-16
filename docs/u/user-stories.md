@@ -2,59 +2,59 @@
 id: user-stories
 slug: /user-stories
 title: User Stories
+seoTitle: "User Stories: How to Write Good Ones, with Examples"
 tags:
   - Product Strategy
   - User Research
-description: "In an Agile environment, this tool is used to describe a feature from the end user's perspective, in simple language"
+summary: "One short sentence that says who needs something, what they need and why"
+description: "A user story says who needs something, what they need and why, in one short sentence. Learn the format, how to write a good one, and how it differs from a job story."
 situations:
   - "Write requirements for developers"
   - "As a user I want to"
 ---
 
-#### Define
+### What it means
 
-**In an Agile environment, this tool is used to describe a feature from the end user's perspective, in simple language**
+A user story replaces a long list of requirements with one sentence that the whole team can understand.
 
-Writing user stories helps to gather all the requirements of a product's audience. Then, project managers can prioritize what order they should be solved, involving the production team and stakeholders. A user story contains a role or user type (the 'who'), a goal or desire (the 'what') and finally a benefit (the 'why'). They must be brief and written in plain language, so non-technical people can easily understand them. A user story is
-normally structured as follows:
+> As a **parent**, I want to **see today's homework**, so that **I can help my child finish it**.
 
-"As a _____ I want to _____ so that _____"
+It says who, what and why. The "why" is the part people skip, and it's the most useful one. When everyone knows the reason, they can suggest a better way to get there.
 
-For example:
+### Where it comes from
 
-"As a registered user, I want to select my topics of interest, so that my dashboard is personalized."
+Kent Beck used stories in software projects in the late 1990s. The "As a… I want… so that…" format came from a team at a company called Connextra in 2001.
 
-Sometimes stories also include acceptance criteria. These are conditions the product must have for the story to be considered complete. So, acceptance criteria are especially useful for testing.
+### What makes a good one
 
-User stories should be very specific. If they are more generic and describe a macro functionality, they are called epics. Epics should be recorded, then broken down into more granular user stories. These would work together to 'solve' the over-arching epic. User stories are told from the user's perspective. So, designers should write them after research, as they would have built sufficient knowledge about the audience. Some teams use personas and their goals to define what stories to write.
+Ron Jeffries gave it three parts:
 
-Some of the benefits of using user stories are:
+* **Card:** it's short enough for a small card.
+* **Conversation:** the team talks about it. The card is only a reminder.
+* **Confirmation:** you agree on how you'll know it's done, such as "Homework shows by 4 pm".
 
-* They are simple to understand
-* They help developers to estimate effort to build
-* They help communication between parties
-* They give an overview of the project requirements
+Keep it small enough to finish in a few days. Anything bigger is often called an epic, and it should be split.
 
-Some of the cons are:
+### Watch out
 
-* If created just by using personas, they could be based on assumptions. Job stories are an alternative tool
-* They do not address non-functional requirements
-* They can be too vague
+"As a user, I want a button" isn't a user story. It's a solution in disguise. And if the "who" and "why" were made up in a meeting, the format won't make them true. They should come from research.
 
-#### In Practice & Interviews
+### An example
 
-* **Example:** 'As a returning shopper, I want to reorder my past groceries in one click so I can finish weekly shopping in under two minutes'—paired with clear acceptance criteria.
-* **In an interview:** Explain how designers help refine user stories by grounding the 'who' and 'why' in research and comparing User Stories with context-rich Job Stories.
+A team writes, "As a shopper, I want filters." Nobody knows which filters. They talk to shoppers and write it again: "As someone with a nut allergy, I want to hide food with nuts, so that I can shop without reading every label." Now it's clear what to build.
 
-#### Related Terms
+### In an interview
+
+Show one weak story and how you improved it after research. If they ask about [job stories](/job-stories), say that a job story starts with the situation, and a user story starts with the person.
+
+### Related terms
 
 * [Job Stories](/job-stories)
 * [Agile](/agile)
 * [Personas](/personas)
 
-#### Resources
+### Resources
 
-* 📃 [10 tips for writing good user stories](https://www.romanpichler.com/blog/10-tips-writing-good-user-stories/) - Roman Pichler
-* 📃 [User Stories](https://www.agilealliance.org/glossary/user-stories/) - Agile Alliance
-* 📘 [User Stories applied](https://www.amazon.com/User-Stories-Applied-Software-Development/dp/0321205685) - Mike Cohn
-* 📃 [User stories: An agile introduction](https://agilemodeling.com/artifacts/userStory.htm) - Agile Modeling
+* [Essential XP: Card, Conversation, Confirmation](https://ronjeffries.com/xprog/articles/expcardconversationconfirmation/), Ron Jeffries
+* [Writing user stories](https://www.gov.uk/service-manual/agile-delivery/writing-user-stories), GOV.UK Service Manual
+* [User story](https://en.wikipedia.org/wiki/User_story), Wikipedia

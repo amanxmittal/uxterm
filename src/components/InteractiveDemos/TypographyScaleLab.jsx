@@ -8,15 +8,15 @@ export default function TypographyScaleLab() {
   return (
     <div className={styles.demoBox}>
       <div className={styles.demoHeader}>
-        <span className={styles.demoTitle}>Interactive Lab: Leading &amp; Reading Measure</span>
+        <span className={styles.demoTitle}>Try it: move the lines apart</span>
         <span className={styles.demoBadge}>Typography</span>
       </div>
       <p className={styles.demoDesc}>
-        Tune line-height and line length (ch) together to feel why 1.5–1.65 leading at ~60–72ch reads effortlessly while cramped leading or 100ch lines strain eye tracking.
+        Move both sliders and read the text each time. Notice when your eye loses its place.
       </p>
       <div className={styles.rangeRow}>
         <label className={styles.rangeLabel}>
-          <span>Line height (leading): <strong>{lineHeight.toFixed(2)}</strong></span>
+          <span>Space between lines: <strong>{lineHeight.toFixed(2)}</strong></span>
           <input
             type="range"
             min="1.05"
@@ -28,7 +28,7 @@ export default function TypographyScaleLab() {
           />
         </label>
         <label className={styles.rangeLabel}>
-          <span>Line length (measure): <strong>{measure}ch</strong></span>
+          <span>Line length: <strong>about {measure} characters</strong></span>
           <input
             type="range"
             min="36"
@@ -48,11 +48,11 @@ export default function TypographyScaleLab() {
           fontSize: '16px',
         }}
       >
-        Good leading gives the eye an unmistakable track back to the left edge of the next line. Too tight and descenders collide; too wide and readers accidentally re-read lines they already finished.
+        When you reach the end of a line, your eye has to travel back and find the start of the next one. If the lines are too close, it lands on the wrong one. If they are too far apart, the paragraph stops feeling like one piece.
       </div>
       <div className={styles.statsRow}>
-        <span>Body sweet spot: <strong>1.45–1.65</strong></span>
-        <span>Measure sweet spot: <strong>55–75ch</strong></span>
+        <span>Good start for paragraphs: <strong>about 1.5</strong></span>
+        <span>Comfortable line length: <strong>45 to 90 characters</strong></span>
       </div>
     </div>
   );

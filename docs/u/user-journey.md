@@ -2,50 +2,63 @@
 id: user-journey
 slug: /user-journey
 title: User Journey
+seoTitle: "User Journey Map: How to Make One, with an Example"
 tags:
   - User Research
   - Information Architecture
-description: "An outline of the overall scenario and subsequent steps a user will take while Interacting with a product or service"
+summary: "A map of every step someone takes to reach a goal, and how it feels"
+description: "A user journey maps every step someone takes to reach a goal, with what they think and feel. Learn what goes in one, how to make it, and how to make it useful."
 situations:
   - "People abandon the checkout or cart"
   - "Map every step a customer takes"
   - "Where do people drop off"
 ---
 
-#### Define
+### What it means
 
-**An outline of the overall scenario and subsequent steps a user will take while Interacting with a product or service**
+Screens show moments. A journey shows the whole trip. It starts before someone opens your product and ends after they close it, and it includes the parts you don't control, such as waiting for a letter.
 
-Designers create user journeys to explore how users currently (or potentially) interact with a product, service or website. Informing UX strategy and design, they are usually made during the requirements gathering phase of a project.
+It helps the team see where people get stuck, and where they leave.
 
-User journeys are beneficial for a few reasons. Firstly, they help communicate the project's vision - showing stakeholders what the work could achieve for users. Secondly, analyzing current user behaviour and needs helps designers map out required features and functions easily. Thirdly, they help designers formulate the information architecture and interface design required to deliver the steps users typically take.
+### What goes in it
 
-A user journey should be produced for each persona. Each one will tell a unique story from that user's perspective and help designers meet their overall needs.
+* **One person** and one goal.
+* **The stages,** from left to right.
+* For each stage: what they **do**, **think** and **feel**.
+* **Where** it happens: phone, website, office, post.
+* **What you could fix** at each stage.
 
-The layout, complexity and content of user journeys will depend on the project and product. But common elements include:
+### How to make one
 
-* Persona characteristics
-* Journey phases
-* Triggers
-* Channels
-* Context of use
-* User touch points
-* User activity & interactions
-* User thoughts, feelings and emotions
-* System actions
+1. Pick a goal, such as "Renew my passport".
+2. Talk to people who've done it lately. Ask them to tell it from the start.
+3. Put the steps on a wall, and mark the low points.
+4. Choose one or two low points to fix first.
 
-#### In Practice & Interviews
+### If people leave before paying
 
-* **Example:** Mapping a patient's end-to-end journey from symptom search → booking → waiting room → test results to uncover that the worst anxiety spike happens between lab draw and follow-up.
-* **In an interview:** Emphasize that journey maps track actions, thoughts, emotions, and pain points *across time and channels*—always highlight the opportunities/fixes uncovered.
+Find the exact step where most of them leave. Then watch a few people do that step. Numbers show you *where* it goes wrong, and people show you *why*. Surprise costs and having to make an account are good places to look first.
 
-#### Related Terms
+### Watch out
+
+A journey made only from the team's ideas shows how you hope it works. And don't aim for a beautiful poster. If nothing gets fixed, the map was a waste of time.
+
+### An example
+
+A clinic maps a blood test. The team thought that the booking was the hard part. Patients say that the worst part was the four days of silence before the result. A message saying "Your result comes on Thursday" costs almost nothing, and it fixes the lowest point.
+
+### In an interview
+
+Don't just show the map. Point to the lowest moment, say how you found it, and tell what changed.
+
+### Related terms
 
 * [User Experience](/user-experience)
 * [Omni-channel UX](/omni-channel-ux)
 * [Personas](/personas)
 
-#### Resources
+### Resources
 
-* 📃 [Journey Mapping 101](https://www.nngroup.com/articles/journey-mapping-101/) - Nielsen Norman Group
-* 📃 [How to Create a Customer Journey Map](https://uxmastery.com/how-to-create-a-customer-journey-map/) - UX Mastery
+* [Journey Mapping 101](https://www.nngroup.com/articles/journey-mapping-101/), Nielsen Norman Group
+* [UX Mapping Methods Compared](https://www.nngroup.com/articles/ux-mapping-cheat-sheet/), Nielsen Norman Group
+* [How to Create a Customer Journey Map](https://uxmastery.com/how-to-create-a-customer-journey-map/), UX Mastery

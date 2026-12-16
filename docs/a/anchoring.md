@@ -2,6 +2,7 @@
 id: anchoring
 slug: /anchoring
 title: Anchoring
+seoTitle: "Anchoring Bias in UX: Meaning and Examples"
 tags:
   - UX Laws & Psychology
   - Product Strategy

@@ -2,43 +2,59 @@
 id: five-hat-racks
 slug: /five-hat-racks
 title: Five Hat Racks
+seoTitle: "Five Hat Racks (LATCH): Five Ways to Organise"
 tags:
   - Information Architecture
-description: "Information can be organised in five ways: by category, time, location, alphabet, and continuum"
+summary: "There are only five ways to put information in order"
+description: "Five Hat Racks says there are only five ways to organise information: location, alphabet, time, category and hierarchy. See when to choose each, with examples."
 situations:
   - "Ways to sort or order a list"
   - "Should I sort by date, name or category"
 ---
 
-#### Define
+### What it means
 
-**Information can be organised in five ways: by category, time, location, alphabet, and continuum**
+You have a thousand photos. You could sort them by where you took them, by name, by date, by what's in them, or from best to worst. Try to think of a sixth way. It's hard.
 
-The organisation of information highly influences how it is understood by users. The Five Hat Racks design principle was originally developed as part of Richard Wurman's 1989 work *Information Anxiety*,, exploring how to increase the amount of information we can grasp, given the digital age's creation of a sharp increase in the volume of data available to us.
+The hats are your information. The racks are the ways to hang it up.
 
-Wurman highlighted that "while information may be infinite, the ways of structuring it are not"; regardless of the specific subject material, effective structures can increase the amount of information people can retain. The 'Five Hat Racks' design principle reveals the five ways to best organise information.
+### The five racks
 
-* **Location**: sorting by physical (geographic or spatial) location. It should be used when giving directions, or where position is important, such as landmarks on a map, or historic sites.
-* **Alphabet**: ordering by alphabetical sequence, such as dictionaries and encyclopaedias. It is most often used to increase efficiency when people need to access vast amounts of information, and exists as a back-up when it isn't clear which sorting strategy is most appropriate.
-* **Time**: ordering by chronological sequence, such as TV guides. It is most effective when users require a time-based sequence or presentation, such as cooking instructions or historical timelines.
-* **Category**: grouping by similarity or relatedness, such as by colour, shape, or model. It should be used when people would naturally look for something by category, like when looking to purchase a new fridge, they would expect it to be grouped with kitchen appliances.
-* **Continuum (or hierarchy)**: ordering by magnitude, such as highest to lowest, or best to worst. It is best used when users will naturally wish to compare the information.
+The first letters spell LATCH, which makes them easy to remember.
 
-The five methods are also known by the acronym ‘LATCH’.
+* **Location:** where it is. Use it for maps, shops near you, or parts of the body.
+* **Alphabet:** A to Z. Use it when people already know the name.
+* **Time:** by date or by step. Use it for news, messages and recipes.
+* **Category:** by type. Use it for shops and menus, when people know the kind of thing they want.
+* **Hierarchy:** from most to least. Use it for price, size, or rating.
 
-The name is derived from an analogy, where 'hats' represent information, and 'racks' are the organisation strategies on which they are hung.
+### Where it comes from
 
-#### In Practice & Interviews
+Richard Saul Wurman wrote about it in his book *Information Anxiety* in 1989. The last rack is called "continuum" in some versions and "hierarchy" in others. They mean the same here: an order from one end to the other.
 
-* **Example:** An e-commerce shoe store letting shoppers switch organization from Category (Running, Casual) to Price (Continuum) or Brand (Alphabetical).
-* **In an interview:** Reference Richard Saul Wurman's LATCH framework (Location, Alphabet, Time, Category, Hierarchy) when justifying how you structured navigation or filters.
+### How to choose
 
-#### Related Terms
+Ask what people know when they arrive. If they know the name, use the alphabet. If they know the date, use time. If they only know roughly what they want, use categories. Then let them change it.
+
+### Watch out
+
+A to Z looks neat and fair, but it only helps people who know the exact word. Is it under "Car", "Auto" or "Vehicle"?
+
+### An example
+
+A cinema app can list the same films by cinema near you, by title, by start time, by type, or by rating. It opens with start time, because most people are choosing for tonight.
+
+### In an interview
+
+Take any list on a phone, name its rack, and say which other one would help a different person. It's a quick way to show how you think.
+
+### Related terms
 
 * [Information Architecture](/information-architecture)
 * [Sitemap](/sitemap)
 * [Findability](/findability)
 
-#### Resources
+### Resources
 
-* ▶️ [The Five Hat Racks](https://www.youtube.com/watch?v=Tgi1JQGHENI) - W. Wong
+* [Richard Saul Wurman](https://en.wikipedia.org/wiki/Richard_Saul_Wurman), Wikipedia
+* [The Five Hat Racks](https://www.youtube.com/watch?v=Tgi1JQGHENI), a short video

@@ -2,39 +2,60 @@
 id: pattern-library
 slug: /pattern-library
 title: Pattern Library
+seoTitle: "Pattern Library vs Design System: The Difference"
 tags:
   - UI & Visual Design
   - Information Architecture
-description: "A collection of user interface (UI) design patterns"
+summary: "A shared collection of the interface parts a team uses again and again"
+description: "A pattern library is a shared collection of interface parts and when to use them. Learn what goes in one, how it differs from a design system, and how to start."
 situations:
+  - "Make a style guide"
   - "Collect our reusable interface parts"
   - "Where to keep shared UI patterns"
 ---
 
-#### Define
+### What it means
 
-**A collection of user interface (UI) design patterns**
+Without one, five teams build five date pickers. A pattern library keeps one good answer for each common need, with notes on when to use it and when not to.
 
-Design patterns provide standard, effective reference points. From the libraries, designers can build the elements required for common user interactions, as well as create solutions to usability problems.
+### What goes in it
 
-There are many different types of pattern libraries, which focus on different aspects of website or app design. These include navigation, gathering data, social media, user onboarding, typography and alerts. Specific examples of design patterns include calendar pickers, form input fields, search bars and social icons. These design patterns are generally tailored to match a company's visual design, as well as their website's specific usability needs.
+For each pattern:
 
-In large organisations where multiple disparate teams are working on a website, pattern libraries are an essential way to maintain consistency throughout. Applying a pattern library also means elements can be reused and updated centrally, thus reducing design and development time. 
+* A picture or a working sample.
+* The problem it solves.
+* When to use it, and what to use instead.
+* All its states, such as empty, error and loading.
+* The code, or a link to it.
 
-#### In Practice & Interviews
+### Is it a design system?
 
-* **Example:** Maintaining a shared library of documented date-pickers, modals, validation states, and empty states so five product squads ship consistent UI twice as fast.
-* **In an interview:** Explain how a pattern library differs from a full Design System: a pattern library catalogs reusable UI solutions, while a Design System also includes tokens, voice, and governance.
+It's one part of one. A [design system](/design-systems) also holds the principles, the colours and sizes, the writing style, and the people who look after it. Teams mix up the names all the time, so ask what's inside.
 
-#### Related Terms
+### How to start
+
+Take screenshots of every button, form and message in your product. Put the same kinds side by side. The mess will make the case for you. Then start with the five parts that people use most.
+
+### Watch out
+
+A library that nobody updates is worse than none, because people trust it and copy old mistakes. Name one person who looks after it. And don't add a pattern until it has been used for real at least once or twice.
+
+### An example
+
+A bank finds 11 different error messages in its app. It picks one layout, writes down how to use it, and puts the code beside it. The next team doesn't design an error message at all. They use that one.
+
+### In an interview
+
+Explain how you got other teams to use it, because that's harder than making it. Say what you left out, too.
+
+### Related terms
 
 * [Design Pattern](/design-pattern)
 * [Atomic Design](/atomic-design)
 * [Style Tiles](/style-tiles)
 
-#### Resources
+### Resources
 
-* 📃 [How and Why to Create a Pattern Library](https://boagworld.com/design/pattern-library) - Paul Boag
-* 📃 [How to use the Best UI Design Patterns](https://www.uxpin.com/studio/blog/use-right-ui-design-patterns/) - Jerry Cao
-* 🧑‍💻 [Real Life Pattern Libraries](http://styleguides.io/examples.html) - Style Guides
-* 🧑‍💻 [User Interface Design Pattern Library](https://ui-patterns.com/) - UI Patterns
+* [How to Create a Pattern Library](https://boagworld.com/design/pattern-library), Paul Boag
+* [Design Systems vs. Style Guides](https://www.nngroup.com/articles/design-systems-vs-style-guides/), Nielsen Norman Group
+* [Patterns](https://design-system.service.gov.uk/patterns/), GOV.UK Design System

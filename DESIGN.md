@@ -21,6 +21,10 @@ A bazaar. Flagship terms are places (Hick's Law is a canteen), the homepage is t
 - **The sign** (`src/components/Signboard.astro`): the name is fitted to its board at build time by `src/lib/signboard.js`. One letter height, each line stretched or squeezed to fill the width. Letter widths are in `src/lib/anekWidths.json`.
 - **Topic paints** (`src/styles/topics.scss`): two colours per topic, a bright paint and a deep ink. Everything else on the page, light and dark, is mixed from those two. Add `data-paint="<topic-slug>"` to give a single element its topic's paints.
 
+## Share Pictures
+- `src/lib/shareImage.js` draws a 1200 × 630 sign for every page at build time, with the site's own fonts and daytime paints. Paint values are repeated there, so change both places.
+- A new flagship page needs its world in `src/data/flagshipWorlds.js`, its paints in `PAINTS` and its lettering in `SIGN_FONTS`.
+
 ## Craft Rules
 - Semantic tokens from `src/styles/tokens.scss` for all shared parts, in light and dark.
 - Elevation once: a border or a colour change, not stacked shadows.

@@ -2,38 +2,55 @@
 id: chunking
 slug: /chunking
 title: Chunking
+seoTitle: "Chunking in UX: Meaning and Examples"
 tags:
   - UX Laws & Psychology
   - Information Architecture
-description: "Combining units of information into fewer units, to aid browsing and learning"
+summary: "Break information into small, meaningful groups so it's easier to take in and remember"
+description: "Chunking means breaking information into small, meaningful groups so people can read, understand and remember it. See how to chunk forms, numbers and long pages."
 situations:
   - "Too much text on the page"
   - "Make long numbers easier to read"
   - "Break content into smaller pieces"
 ---
 
-#### Define
+### What it means
 
-**Combining units of information into fewer units, to aid browsing and learning**
+A chunk is a group your mind treats as one thing. The letters P, D and F are three things to remember, but "PDF" is only one.
 
-A 'chunk' is a piece of information, like a word or a set of numbers, held in the short-term memory. The capacity of this memory is limited, believed to be between three and six, so by structuring information to fit these limitations, users' recollection of that information can be improved. The act of combining similar pieces of information into chunks is known as 'chunking'.
+Designers use the word in a wider way too. Chunking a page means splitting it into clear groups, with space and headings between them.
 
-Designers should consider chunking for tasks which are specifically related to memory, not for information that will be searched or scanned. In the latter case, reducing the number of groups information is sorted into can make it more difficult to find the information being searched for.
+### Where it comes from
 
-#### In Practice & Interviews
+George Miller made the idea famous in 1956, in his paper on the limits of short-term memory. He noticed that people remember more when they recode many small pieces into fewer, bigger ones.
 
-* **Example:** Formatting a 16-digit credit card number into four 4-digit groups (`4111 1111 1111 1111`) so users can verify it at a glance without losing their place.
-* **In an interview:** Pair Chunking with Miller's Law and Cognitive Load: explain how grouping complex forms or pricing tables into 3–5 scannable blocks cuts error rates.
+### How to use it
 
-#### Related Terms
+* Split long numbers, such as card and phone numbers, the way people say them aloud.
+* Group form fields by topic, such as "Your address" and "Payment", and give each group a heading.
+* Keep related things close, and leave clearly more space between groups than inside them.
+* Write short paragraphs, each with one idea.
+
+### Watch out
+
+A chunk needs a reason to exist. Cutting a list into random groups of five only adds headings to read. There is also no magic number of items: the right size depends on the content.
+
+### An example
+
+A bank shows an account number as `4111 1111 1111 1111`, not as 16 digits in a row. You can check it against your card one group at a time, without losing your place.
+
+### In an interview
+
+Say that chunking helps in two ways: groups are easier to remember, and they are easier to scan. Then show one of your own screens and explain why the groups fall where they do.
+
+### Related terms
 
 * [Miller's Law](/millers-law)
 * [Cognitive Load](/cognitive-load)
 * [Progressive Disclosure](/progressive-disclosure)
 
-#### Resources
+### Resources
 
-* 📃 [Chunking](https://www.interaction-design.org/literature/book/the-glossary-of-human-computer-interaction/chunking) - Interaction Design Foundation
-* 📃 [How to Chunk Content into Scannable Pages](https://uxmovement.com/content/how-to-chunk-content-into-scannable-pages/) - UX Movement
-* 📃 [The Magical Number Seven, Plus or Minus Two](https://en.wikipedia.org/wiki/The_Magical_Number_Seven,_Plus_or_Minus_Two) - Wikipedia
-* 📘 [Universal Principles of Design](https://www.amazon.co.uk/gp/product/1592535879) - Lidwell, Holden and Butler
+* [How Chunking Helps Content Processing](https://www.nngroup.com/articles/chunking/), Nielsen Norman Group
+* [The Magical Number Seven, Plus or Minus Two](https://psychclassics.yorku.ca/Miller/), George Miller's original paper
+* [Chunking (psychology)](https://en.wikipedia.org/wiki/Chunking_(psychology)), Wikipedia

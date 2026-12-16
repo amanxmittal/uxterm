@@ -2,39 +2,56 @@
 id: the-fold
 slug: /the-fold
 title: The Fold
+seoTitle: "Above the Fold: Do People Scroll?"
 tags:
   - UI & Visual Design
   - Testing & Validation
-description: "A theoretical horizontal line, below which the content of a web page is not visible without scrolling"
+summary: "The bottom edge of what people see before they scroll"
+description: "The fold is the bottom of the screen before you scroll. Learn if people really scroll, what belongs at the top of a page, and why the fold has no fixed position."
 situations:
   - "Do people scroll"
   - "What to put at the top of the page"
 ---
 
-#### Define
+### What it means
 
-**A theoretical horizontal line, below which the content of a web page is not visible without scrolling**
+Newspapers are sold folded in half, so the big story goes on the top half. On a website, "above the fold" is what you see before you scroll.
 
-This term is borrowed from the literal horizontal fold in the centre of broadsheet newspapers. In that medium, headlines and other eye- catching content are often placed above the fold line, to be visible when the newspaper is folded in half for display.
+There's no single fold. It moves with each phone, window and zoom level, so you can't design for one exact line.
 
-On the web, the 'above the fold' area is seen as the page first loads, before the user has scrolled down. Due to the many varied display sizes used to browse the web today, the exact location of the fold will differ between devices.
+### Do people scroll?
 
-The importance of the concept of the fold on the web, and how content is arranged relative to it, is still debated.
+Yes, but the top still gets the most attention. In a 2018 [eye-tracking](/eye-tracking) study, Nielsen Norman Group found that people spent about 57% of their viewing time above the fold. In 2010 it was 80%.
 
-#### In Practice & Interviews
+So both popular sayings are wrong. "Nobody scrolls" isn't true, and "the fold is dead" isn't either.
 
-* **Example:** Placing a crisp value proposition, primary CTA, and a peek of the next section's heading near the bottom of the initial viewport so visitors immediately know scrolling is worthwhile.
-* **In an interview:** Debunk the myth smartly: users DO scroll, so don't cram everything above the fold—just ensure the top viewport gives clear context and visual cues to scroll.
+### What goes at the top
 
-#### Related Terms
+* What this page is, in plain words.
+* Why it matters to the person reading.
+* The first step, if people are ready for it.
+* A hint that there's more, such as the top of the next section.
+
+### Watch out
+
+Don't squeeze everything in at the top. When everything is first, nothing is. And beware of a full-screen picture that ends exactly at the edge. It looks finished, so some people stop there.
+
+### An example
+
+A charity's page opens with a beautiful photo that fills the screen and no words. Many visitors leave. The team makes the photo shorter, so the title and the first line of the story can be seen. Now there's a reason to scroll.
+
+### In an interview
+
+If someone asks you to put it "above the fold", agree with the worry behind it, then share the numbers. The top has to earn the scroll. It doesn't have to hold everything.
+
+### Related terms
 
 * [Visual Weight](/visual-weight)
 * [Eye Tracking](/eye-tracking)
 * [Responsive Web Design (RWD)](/responsive-web-design)
 
-#### Resources
+### Resources
 
-* 📘 [Above the Fold: Understanding the Principles or Successful WebSite Design](https://www.amazon.co.uk/Above-Fold-Understanding-Principles-Successful/dp/144030842X) - Brian Miller
-* 📃 [How do you approach educating clients about the fold](https://ux.stackexchange.com/questions/6764/how-do-you-approach-educating-clients-about-the-fold-and-other-ux-myths) - Stack Exchange
-* 📃 [Above the fold](https://en.wikipedia.org/wiki/Above_the_fold) - Wikipedia
-* 📃 [Scrolling and attention](https://www.nngroup.com/articles/scrolling-and-attention/) - Nielsen Norman Group
+* [Scrolling and Attention](https://www.nngroup.com/articles/scrolling-and-attention/), Nielsen Norman Group
+* [The Fold Manifesto](https://www.nngroup.com/articles/page-fold-manifesto/), Nielsen Norman Group
+* [Above the fold](https://en.wikipedia.org/wiki/Above_the_fold), Wikipedia

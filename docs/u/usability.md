@@ -2,38 +2,69 @@
 id: usability
 slug: /usability
 title: Usability
+seoTitle: "What Is Usability? Meaning and How to Measure It"
 tags:
   - Testing & Validation
   - User Research
-description: "How easy — or hard — it is to use a site"
+summary: "How easily people can do what they came to do"
+description: "Usability is how easily people can do what they came to do. Learn its three parts, simple ways to measure them, and how it differs from user experience."
 situations:
+  - "Task success rate"
   - "Is my design easy to use"
   - "How to measure ease of use"
 ---
 
-#### Define
+### What it means
 
-**How easy — or hard — it is to use a site**
+Think of a door that you push when you should pull. It opens and closes, so it works. But it isn't easy to use.
 
-This judges whether a design helps users achieve specific goals in a particular context with effectiveness, efficiency, and satisfaction. It is often associated with the function of a product as well as being a characteristic of the definition of 'usefulness' alongside utility, and is composed of five main elements.
+The international standard, ISO 9241, describes usability with three questions:
 
-'Learnability' determines how easily users can navigate and operate a product, while 'efficiency' comes from how quickly they can perform those tasks once they have learned the design. The 'memorability' comes from the ease of returning to the design after not using it for a while, and there is the 'satisfaction' that comes from how pleasant the design is to use. It is also important to monitor how many 'errors' users make, taking into account the impact of these and how easy it is to recover.
+* **Can people do it?** (effectiveness)
+* **How much time and effort does it take?** (efficiency)
+* **How do they feel about it?** (satisfaction)
 
-There are two main ISO standards for usability: ISO/TR 16982:2002 on the ergonomics of human-system interaction - usability methods supporting human-centered design; and ISO 9241 on the Ergonomics of Human-System Interaction.
+It always depends on who, what and where. A cockpit is usable for a pilot, and not for you.
 
-#### In Practice & Interviews
+### Nielsen's five parts
 
-* **Example:** Measuring whether a new employee can submit an expense report on their first try (Effectiveness), how fast they finish (Efficiency), and how confident they felt (Satisfaction).
-* **In an interview:** Cite ISO 9241's three pillars (Effectiveness, Efficiency, Satisfaction) and Nielsen's five components (Learnability, Efficiency, Memorability, Errors, Satisfaction).
+Jakob Nielsen splits it differently. Is it easy to learn? Is it quick once you know it? Can you come back after a month and still remember it? How many mistakes do people make, and can they fix them? Is it pleasant?
 
-#### Related Terms
+### How to measure it
+
+Give five or more people a real task and write down:
+
+* how many finish without help
+* how long it takes
+* where they go wrong
+* how easy they say it was, from 1 to 7
+
+With only a few people, treat these as clues. You need many more before you can trust an exact percentage.
+
+### Usability isn't everything
+
+Something can be easy to use and still useless. Nielsen calls the other half **utility:** does it do what people need? [User experience](/user-experience) is wider again. It covers everything that happens around the product too.
+
+### Watch out
+
+"It looks simple" isn't proof. People forgive small problems in beautiful things, and they're polite when you ask them. Watch what they do.
+
+### An example
+
+A new employee has to claim back a train fare. On the old form, two out of six manage it alone. On the new one, all six do, in about half the time. They still say it's boring, but it's usable.
+
+### In an interview
+
+Give the three questions, then one real example with a number for each. Say what you changed, and which number moved.
+
+### Related terms
 
 * [User Experience](/user-experience)
 * [Learnability](/learnability)
 * [Heuristic Evaluation](/heuristic-evaluation)
 
-#### Resources
+### Resources
 
-* 📘 [Don't Make Me Think, Revisited: A Common Sense Approach to Web Usability](https://www.amazon.co.uk/Dont-Make-Think-Revisited-Usability-ebook/dp/B00HJUBRPG) - Steve Krug
-* 📃 [The History Of Usability: From Simplicity To Complexity](https://www.smashingmagazine.com/2012/05/the-history-of-usability-from-simplicity-to-complexity/) - Smashing magazine
-* 📃 [Usability](https://en.wikipedia.org/wiki/Usability) - Wikipedia
+* [Usability 101: Introduction to Usability](https://www.nngroup.com/articles/usability-101-introduction-to-usability/), Nielsen Norman Group
+* [Usability](https://en.wikipedia.org/wiki/Usability), Wikipedia, with the ISO definition
+* [The History of Usability](https://www.smashingmagazine.com/2012/05/the-history-of-usability-from-simplicity-to-complexity/), Smashing Magazine

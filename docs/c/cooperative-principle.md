@@ -2,38 +2,57 @@
 id: cooperative-principle
 slug: /cooperative-principle
 title: Cooperative Principle
+seoTitle: "Cooperative Principle in UX: Grice's Four Rules"
 tags:
   - UX Laws & Psychology
   - UI & Visual Design
-description: "Making the required contribution, at the appropriate time, as part of a normal exchange of information"
+summary: "Good conversation is truthful, relevant, clear and just long enough"
+description: "The cooperative principle says people expect conversation to be truthful, relevant, clear and the right length. Use its four maxims to improve forms, errors and chatbots."
 situations:
   - "Say only what is needed"
   - "Make a conversation or chatbot feel natural"
 ---
 
-#### Define
+### What it means
 
-**Making the required contribution, at the appropriate time, as part of a normal exchange of information**
+When two people talk, each expects the other to be helpful. They expect a true answer, to the point, in words they understand. An interface is a kind of conversation, so people bring the same expectations to it.
 
-Good communication boosts the design process through four considerations: quality, quantity, relation, and manner.
+### Where it comes from
 
-In practice, this means being open and truthful, only using the appropriate level of information, being relevant and orderly, and avoiding ambiguity and jargon. These are key ways to have an effective conversation, whether in person or as part of a design.
+The idea comes from Paul Grice, a philosopher of language. He described four maxims, or rules of thumb:
 
-The Cooperative Principle is particularly relevant to the design of forms.
+* **Quantity:** say as much as is needed, and no more.
+* **Quality:** say only what you believe is true.
+* **Relation:** be relevant.
+* **Manner:** be clear, brief and orderly.
 
-#### In Practice & Interviews
+### How to use it
 
-* **Example:** An error message saying 'Your password needs at least 12 characters' (helpful, clear, exact) instead of 'Invalid input 400' (obscure and unhelpful).
-* **In an interview:** Use Grice's four maxims (Quantity, Quality, Relation, Manner) to critique microcopy, chatbots, and form validation in portfolio walkthroughs.
+* **Quantity:** ask only for what you need now. Every extra form field breaks this rule.
+* **Quality:** don't say "almost done" when three steps are left.
+* **Relation:** show help about this step, not about everything.
+* **Manner:** replace codes and technical words with plain ones.
 
-#### Related Terms
+### Watch out
+
+People read meaning into breaks in the pattern. If you ask for a phone number and don't say why, they will guess, and the guess is often "they want to sell me something".
+
+### An example
+
+A sign-up form rejects a password with "Error 400: invalid input". That's neither clear nor enough. "Use at least 12 characters" is true, relevant, short and easy to act on.
+
+### In an interview
+
+Use the four maxims as a checklist. Pick one form, error message or chatbot reply, find the maxim it breaks, and rewrite it on the spot.
+
+### Related terms
 
 * [Content Strategy](/content-strategy)
 * [Usability](/usability)
 * [Learnability](/learnability)
 
-#### Resources
+### Resources
 
-* 📃 [Cooperative principle](https://en.wikipedia.org/wiki/Cooperative_principle) - Wikipedia
-* 📃 [Grice's Maxims: Do the right thing](https://aclanthology.org/W96-0501/) - Center for Machine Translation, Carnegie Mellon University
-* 📃 [UX design as a two way conversation](https://uxmag.com/articles/ux-design-as-a-two-way-conversation) - UX Magazine
+* [Paul Grice](https://plato.stanford.edu/entries/grice/), Stanford Encyclopedia of Philosophy
+* [Error-Message Guidelines](https://www.nngroup.com/articles/error-message-guidelines/), Nielsen Norman Group
+* [Cooperative principle](https://en.wikipedia.org/wiki/Cooperative_principle), Wikipedia

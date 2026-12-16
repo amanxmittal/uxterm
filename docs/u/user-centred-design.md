@@ -2,37 +2,61 @@
 id: user-centred-design
 slug: /user-centred-design
 title: User Centred Design
+seoTitle: "User-Centered Design: What It Is and How It Works"
 tags:
   - User Research
   - Product Strategy
-description: "An approach to design where user needs and desires are primary concerns"
+summary: "A way of working that checks with real users at every stage"
+description: "User-centred design means checking with real users at every stage of a project. Learn the four steps, where the idea comes from, and what to do if your boss disagrees."
 situations:
   - "My boss doesn't listen to users"
   - "Put users first"
   - "The boss decides everything without asking users"
 ---
 
-#### Define
+### What it means
 
-**An approach to design where user needs and desires are primary concerns**
+Many projects start with what the company wants to build. User-centred design starts with the people who'll use it, and keeps going back to them.
 
-While user experience (UX) is an overarching title, User-Centred Design (UCD) is a design process and methodology where the user and the user's experience are pivotal to the whole project. The core elements of UCD are visibility, accessibility, legibility, and language when designing a system, app or website.
+It isn't one round of research at the beginning. It's a loop with four steps:
 
-UCD was originally conceived by Donald Norman in his book Design of Everyday Things in 1986. He suggested that design should be based on the needs of the user, and slightly de-emphasized aesthetic concerns. When UCD is used in the most pure form, project stakeholders and target users are consulted via testing prototypes to identify issues early.
+1. **Understand** who the people are, and where and why they'd use it.
+2. **Decide** what they need.
+3. **Design** something for that need.
+4. **Test** it with them, and go back to any step that was wrong.
 
-#### In Practice & Interviews
+### Where it comes from
 
-* **Example:** Starting a banking redesign by interviewing elderly branch customers and observing mobile-app drop-offs rather than copying a competitor's dark-mode layout.
-* **In an interview:** Explain UCD as an iterative loop (Understand context → Specify user requirements → Design solutions → Evaluate against real users) rather than a single research phase.
+The idea spread through Don Norman's work. He and Stephen Draper edited a book called *User Centered System Design* in 1986, and *The Design of Everyday Things* followed in 1988. Today there's even an international standard for it, ISO 9241-210, which says "human-centred".
 
-#### Related Terms
+### If your boss doesn't listen to users
+
+* Invite them to watch one test. Ten minutes of a real person struggling does more than a long report.
+* Talk about what it costs: calls to support, returned orders, people who give up.
+* Start small. Test something they already care about.
+
+### Watch out
+
+It doesn't mean doing whatever users ask for. People are good at describing problems and less good at inventing the answer.
+
+Think about people who aren't users, too. A holiday rental site can suit its guests very well and still make life hard for the neighbours.
+
+### An example
+
+A bank wants a new design for its app. The team starts by sitting in a branch for two days. Older customers come in to ask one thing: "Did my pension arrive?" The new app answers that on the first screen.
+
+### In an interview
+
+Go through the four steps with one project, and be honest about a step you had to cut short. Say what risk that left.
+
+### Related terms
 
 * [User Experience](/user-experience)
 * [Participatory Design](/participatory-design)
 * [Iterative Design](/iterative-design)
 
-#### Resources
+### Resources
 
-* 📘 [The Design of Everyday Things](https://www.amazon.co.uk/Design-Everyday-Things-Donald-Norman/dp/0262640376) - Donald Norman
-* 📃 [Eight Golden Rules of Interface Design](https://faculty.washington.edu/jtenenbg/courses/360/f04/sessions/schneidermanGoldenRules.html) - Ben Shneiderman
-* 📃 [User-centered Design](https://en.wikipedia.org/wiki/User-centered_design) - Wikipedia
+* [What is User Centered Design?](https://www.interaction-design.org/literature/topics/user-centered-design), Interaction Design Foundation
+* [Notes on User Centered Design Process](https://www.w3.org/WAI/redesign/ucd), W3C
+* [User-centered design](https://en.wikipedia.org/wiki/User-centered_design), Wikipedia

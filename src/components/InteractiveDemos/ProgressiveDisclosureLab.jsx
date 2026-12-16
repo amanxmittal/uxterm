@@ -2,16 +2,16 @@ import React, { useState } from 'react';
 import styles from './styles.module.scss';
 
 const CORE_CONTROLS = [
-  { label: 'Export resolution', value: '2x Retina (PNG)' },
-  { label: 'Color profile', value: 'sRGB' },
+  { label: 'Copies', value: '1' },
+  { label: 'Pages', value: 'All' },
 ];
 
 const ADVANCED_CONTROLS = [
-  { label: 'Interlace progressive pass', value: 'Off' },
-  { label: 'Strip EXIF / camera metadata', value: 'On' },
-  { label: 'Chroma subsampling', value: '4:4:4' },
-  { label: 'Embedded ICC profile', value: 'Display P3' },
-  { label: 'Quantization pass limit', value: '256 colors' },
+  { label: 'Paper size', value: 'A4' },
+  { label: 'Print on both sides', value: 'Off' },
+  { label: 'Margins', value: 'Normal' },
+  { label: 'Pages per sheet', value: '1' },
+  { label: 'Scale', value: '100%' },
 ];
 
 export default function ProgressiveDisclosureLab() {
@@ -25,29 +25,31 @@ export default function ProgressiveDisclosureLab() {
   return (
     <div className={styles.demoBox}>
       <div className={styles.demoHeader}>
-        <span className={styles.demoTitle}>Interactive Lab: Core vs. Exhaustive Exposure</span>
+        <span className={styles.demoTitle}>Try it: a print window, two ways</span>
         <span className={styles.demoBadge}>Progressive Disclosure</span>
       </div>
       <p className={styles.demoDesc}>
-        Switch between exposing every engineering setting upfront versus staging rare tuning options behind a secondary reveal.
+        Most people only want to print. See how it feels when the rare settings wait one step away, and when everything is shown at once.
       </p>
       <div className={styles.controlsRow}>
         <button
           type="button"
+          aria-pressed={staged}
           className={`${styles.btn} ${staged ? styles.btnActive : ''}`}
           onClick={() => {
             setStaged(true);
             setExpanded(false);
           }}
         >
-          Progressive (Core First)
+          Main settings first
         </button>
         <button
           type="button"
+          aria-pressed={!staged}
           className={`${styles.btn} ${!staged ? styles.btnActive : ''}`}
           onClick={() => setStaged(false)}
         >
-          All Controls Exposed
+          Everything at once
         </button>
       </div>
 
@@ -64,9 +66,10 @@ export default function ProgressiveDisclosureLab() {
             <button
               type="button"
               className={styles.btn}
+              aria-expanded={expanded}
               onClick={() => setExpanded((v) => !v)}
             >
-              {expanded ? 'Hide advanced export options ↑' : 'Show 5 advanced export options ↓'}
+              {expanded ? 'Hide paper and layout settings' : 'Paper and layout settings'}
             </button>
           </div>
         )}
@@ -81,8 +84,7 @@ export default function ProgressiveDisclosureLab() {
       </div>
 
       <div className={styles.statsRow}>
-        <span>Visible options on initial load: <strong>{visibleCount} / 7</strong></span>
-        <span>Primary path noise: <strong>{staged && !expanded ? 'Minimal' : 'High'}</strong></span>
+        <span>Settings on show: <strong>{visibleCount} of 7</strong></span>
       </div>
     </div>
   );

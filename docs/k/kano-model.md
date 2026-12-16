@@ -2,41 +2,64 @@
 id: kano-model
 slug: /kano-model
 title: Kano Model
+seoTitle: "Kano Model: The Five Groups and How to Use It"
 tags:
   - Product Strategy
   - User Research
-description: "A product development theory that classifies features into five areas to aid prioritization"
+summary: "Sort features by how people feel with them, and how they feel without them"
+description: "The Kano model sorts features by how people feel when they have them and when they don't. Learn the five groups, the two questions to ask, and how to use them."
 situations:
   - "Which features should we build first"
   - "What features delight customers"
 ---
 
-#### Define
+### What it means
 
-**A product development theory that classifies features into five areas to aid prioritization**
+More features don't always make people happier. Some are simply expected, and some are a happy surprise. The Kano model helps you tell which is which before you build.
 
-By classifying features into five categories, designers can meet basic needs and deliver delightful innovation without scaring off users.
+### The five groups
 
-* **Must-have** features are the minimum expected functionality; they are taken for granted. Users will not be excited if they are present, but disappointed if they are absent.
-* **One-dimensional** received differently depending on how fully (or well) they are implemented. Users will be excited if they are implemented well, and disappointed if they are not.
-* **Attractive** features are unexpected. Users will be excited if they are present, but not disappointed if they are absent.
-* **Indifferent** features will neither excite nor disappoint users.
-* **Reverse** features are divisive; their reception depends on individual needs or desires. When present, some users will be excited, but others will be disappointed.
+* **Must-have:** nobody thanks you for it, but people are angry without it. A hotel room needs hot water.
+* **Performance:** the better it is, the happier people are. Faster Wi-Fi is one.
+* **Delighter:** people don't expect it and love it. Without it, they don't mind.
+* **Indifferent:** nobody cares either way.
+* **Reverse:** some people like the product less because of it.
 
-The model can also to be used to track the shift of features over time as innovative features become basic needs.
+### Where it comes from
 
-#### In Practice & Interviews
+Noriaki Kano, a professor in Japan, published it with his colleagues in 1984.
 
-* **Example:** In a video call app, clear audio is a Basic Must-have, HD screen-sharing is a Performance feature, and real-time noise cancellation was a Delighter until competitors copied it.
-* **In an interview:** Explain that Kano categories shift over time—yesterday's Delighters become today's baseline expectations—making it ideal for roadmap prioritization.
+### How to use it
 
-#### Related Terms
+For each feature, ask people two questions:
+
+1. How would you feel if it had this?
+2. How would you feel if it *didn't* have this?
+
+The two answers together show the group. Do the must-haves first, then improve performance, and add a delighter or two if there's time.
+
+### Watch out
+
+Groups change. A camera on a phone was once a delight, and now it's a must-have. So ask again every year or two.
+
+Different people give different answers, too. Look at each group of customers before you take an average.
+
+### An example
+
+A taxi app asks riders about three ideas. Seeing the car on the map turns out to be a must-have. Shorter waits are performance. Choosing the music is something nobody cares about, so the team drops it.
+
+### In an interview
+
+Use it to explain why you didn't build something. Give one feature from each of the first three groups, and say how you found out.
+
+### Related terms
 
 * [Minimum Viable Product (MVP)](/minimum-viable-product)
 * [The 'Good Enough' Principle](/the-good-enough-principle)
 * [Data-Driven Design](/data-driven-design)
 
-#### Resources
+### Resources
 
-* 📃 [Kano Model](https://en.wikipedia.org/wiki/Kano_model) - Wikipedia
-* 📘 [The Customer-Driven Organization: Employing the Kano Model](https://www.amazon.co.uk/Customer-Driven-Organization-Employing-Kano-Model/dp/1482217104) - Lance Coleman
+* [The Complete Guide to the Kano Model](https://foldingburritos.com/blog/kano-model/), Folding Burritos
+* [5 Prioritization Methods in UX Roadmapping](https://www.nngroup.com/articles/prioritization-methods/), Nielsen Norman Group
+* [Kano model](https://en.wikipedia.org/wiki/Kano_model), Wikipedia

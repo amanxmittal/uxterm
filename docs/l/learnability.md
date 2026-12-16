@@ -2,40 +2,52 @@
 id: learnability
 slug: /learnability
 title: Learnability
+seoTitle: "Learnability in UX: How to Measure and Improve It"
 tags:
   - UX Laws & Psychology
   - UI & Visual Design
-description: "Refers to the ease with which the use of a product can be picked up and understood by users."
+summary: "How quickly someone new can start doing things with your product"
+description: "Learnability is how quickly a new person can do basic tasks with your product. See how to measure it, how to improve it, and when experts need something different."
 situations:
   - "New users struggle at first"
   - "How quickly can someone learn the app"
   - "Onboarding beginners"
 ---
 
-#### Define
+### What it means
 
-**Refers to the ease with which the use of a product can be picked up and understood by users.**
+A learnable product makes sense on the first try and gets faster on the second and third. Nielsen Norman Group lists learnability as one of the five parts of [usability](/usability), with efficiency, memorability, errors and satisfaction.
 
-Learnability describes a platform's capability to help users become familiar with the functionality easily and quickly. If a product, website, app or software has high learnability, the amount of time (or training) a person needs to become familiar with the system is reduced. It's vital for the success of a platform!
+### How to measure it
 
-Considering learnability encourages designers to seek a balance between designing for first time users and experts. Intelligent design can ensure first time users get up to speed easily and quickly without hindering expert (or power) users who demand more from a product or service.
+Ask people to do the same task several times, with some time in between, and note how long each try takes. Draw the results as a line. A steep drop means people learn fast. Where the line goes flat, they have learned as much as they're going to.
 
-Ways to improve learnability include understanding how users expect similar products to work. Aim to provide functionality that match users' expectations, unless a different approach is found to be more intuitive. Usability testing is the key to proving great learnability in a product, as designers can see how users will interact with their product. That's why usability is closely linked to learnability.
+### How to improve it
 
-Progressive disclosure is another technique that's valuable for increasing learnability. Making products look simple to use helps to establish a good initial perception. De-cluttering the user interface is one way to achieve this. For example, showing users a selection of the most important options they might need, with specialised features for advanced users easily obtainable on request.
+* Use words and patterns people know from other products.
+* Let people do something real straight away, and teach as they go.
+* Show the basics first, and the rest when it's needed.
+* Make mistakes easy to undo, so trying things feels safe.
 
-#### In Practice & Interviews
+### Watch out
 
-* **Example:** Showing a clean 3-step interactive empty state on a user's first project board instead of a blank grid or a 10-slide mandatory carousel tutorial.
-* **In an interview:** Discuss the balance between first-time learnability and expert efficiency: progressive disclosure and keyboard shortcuts let novices start fast without slowing power users.
+Easy to learn isn't the same as fast to use. Someone who spends eight hours a day in a tool may prefer one that takes a week to learn and saves an hour every day. Decide who you're designing for.
 
-#### Related Terms
+### An example
+
+A new project app could open with a ten-screen tour. Instead, it opens with one sample project you can change. You learn how it works by moving a real card, and you can delete the sample when you're done.
+
+### In an interview
+
+Say how often people will use the product, because it decides how much learnability matters. A ticket machine must work on the first try. A hospital system needs to be fast on the hundredth.
+
+### Related terms
 
 * [Usability](/usability)
 * [Progressive Disclosure](/progressive-disclosure)
 * [Flexibility-Usability Tradeoff](/flexibility-usability-tradeoff)
 
-#### Resources
+### Resources
 
-* 📃 [Learnability: 5 Principles of Interaction Design to Supercharge Your UI](https://givegoodux.com/learnability-5-principles-interaction-design-supercharge-ui-3-5/) - Give Good UX
-* 📃 [Usability 101: Introduction to Usability](https://www.nngroup.com/articles/usability-101-introduction-to-usability/) - Nielsen Norman Group
+* [How to Measure Learnability of a User Interface](https://www.nngroup.com/articles/measure-learnability/), Nielsen Norman Group
+* [Usability 101: Introduction to Usability](https://www.nngroup.com/articles/usability-101-introduction-to-usability/), Nielsen Norman Group

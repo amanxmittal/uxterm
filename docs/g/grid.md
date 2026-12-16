@@ -2,42 +2,59 @@
 id: grid
 slug: /grid
 title: Grid
+seoTitle: "Grid in Web Design: Its Parts and How to Choose One"
 tags:
   - UI & Visual Design
-description: "A two-dimensional structure of guide lines used to structure web pages"
+summary: "Invisible lines that keep everything on a page lined up"
+description: "A grid is a set of invisible lines that keeps a layout neat and consistent. Learn about columns, gutters and margins, how to choose a grid, and when to break it."
 situations:
+  - "Align things on the page"
   - "Line things up"
   - "The layout looks messy"
   - "How many columns to use"
 ---
 
-#### Define
+### What it means
 
-**A two-dimensional structure of guide lines used to structure web pages**
+A grid is made of three things:
 
-Grids have long been used in visual design to add structure and consistency to a page. Objects on the page are sized and placed to fit a regular, two-dimensional system of lines, ensuring regularity and alignment. The guidelines themselves are invisible in the final product.
+* **Columns,** where the content goes.
+* **Gutters,** the gaps between the columns.
+* **Margins,** the space at the edges.
 
-For the web, grid systems can broadly be categorised as 'fixed' or 'responsive'.
+People never see the lines, but they feel the order. When edges line up, a page is easier to scan and looks cared for.
 
-Fixed grids have predetermined dimensions, often intended to suit the size of certain devices. For example, the popular 960 grid, named for its width of 960 pixels, is intended to fit neatly on computer monitors with a width of 1024 pixels. When viewed on a smaller device, the page must be panned or zoomed to be seen in its entirety.
+### Where it comes from
 
-Responsive grids restructure the page to suit the size of the device used to view. In this way page content appears to be optimised for a range of screen sizes. Though flexible grids are not new, the rise of smartphone and tablet devices has fuelled the growth of responsive technology.
+Printers have lined things up for centuries. After the Second World War, Swiss designers turned it into a clear method. Josef Müller-Brockmann's *Grid Systems in Graphic Design* is the well-known book about it.
 
-Modern web grid systems are often packaged with code libraries (together known as 'frameworks') to simplify development of pages designed to fit the accompanying grid system.
+### How to choose one
 
-#### In Practice & Interviews
+* Twelve columns are popular on wide screens, because 12 divides neatly into 2, 3, 4 and 6.
+* On phones, use fewer: often four, or just one for text.
+* Pick one unit for spacing, such as 8 pixels, and use multiples of it.
+* Start from your content. An article needs one good column, not twelve.
 
-* **Example:** Using a 12-column responsive grid on desktop that collapses cleanly to 8 columns on tablet and 4 columns on mobile with consistent `16px` gutters.
-* **In an interview:** Explain grids as visual rhythm and alignment systems—plus when to intentionally break the grid (e.g., full-bleed hero media) to create focal contrast.
+### Watch out
 
-#### Related Terms
+A grid is a helper, not a boss. If a line of text would be too long or a photo would be cut badly, change the grid. You can also break it on purpose to make one thing stand out, if you do it rarely.
+
+### An example
+
+A museum's event list looks messy, because dates, titles and prices each start in a different place. Nothing is added or removed. The team only lines them up in three columns, and people can now run an eye down the dates.
+
+### In an interview
+
+Say why you picked that number of columns, and show how the layout changes on a phone. Then point to one place where you broke the grid, and why.
+
+### Related terms
 
 * [Responsive Web Design (RWD)](/responsive-web-design)
 * [Gestalt Laws of Grouping](/gestalt-laws-of-grouping)
 * [Visual Weight](/visual-weight)
 
-#### Resources
+### Resources
 
-* 📃 [Designing With Grid-Based Approach](https://www.smashingmagazine.com/2007/04/designing-with-grid-based-approach/) - Smashing Magazine
-* 📃 [Fixed vs Fluid vs Elastic Layout: What's The Right One For You?](https://www.smashingmagazine.com/2009/06/fixed-vs-fluid-vs-elastic-layout-whats-the-right-one-for-you/) - Smashing Magazine
-* 📃 [Grid](https://en.wikipedia.org/wiki/Grid_(graphic_design)) - Wikipedia
+* [Using Grids in Interface Designs](https://www.nngroup.com/articles/using-grids-in-interface-designs/), Nielsen Norman Group
+* [Designing With Grid-Based Approach](https://www.smashingmagazine.com/2007/04/designing-with-grid-based-approach/), Smashing Magazine
+* [Grid (graphic design)](https://en.wikipedia.org/wiki/Grid_(graphic_design)), Wikipedia

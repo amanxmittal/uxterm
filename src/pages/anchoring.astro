@@ -22,7 +22,7 @@ const forms = [
 ];
 ---
 
-<BaseLayout title={title} description={description} canonicalPath={slug} world="market">
+<BaseLayout title={entry.data.seoTitle} description={description} canonicalPath={slug} world="market">
   <Fragment slot="head">
     <link rel="preload" href={displayFont} as="font" type="font/woff2" crossorigin />
     <script is:inline type="application/ld+json" set:html={JSON.stringify(buildTermJsonLd(entry))} />

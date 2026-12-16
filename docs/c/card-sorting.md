@@ -2,6 +2,7 @@
 id: card-sorting
 slug: /card-sorting
 title: Card Sorting
+seoTitle: "Card Sorting in UX: Open, Closed and How to Run It"
 tags:
   - Information Architecture
   - User Research

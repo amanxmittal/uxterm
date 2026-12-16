@@ -2,39 +2,55 @@
 id: url-first-design
 slug: /url-first-design
 title: URL-First Design
+seoTitle: "URL Design: What Makes a Good Web Address"
 tags:
   - Information Architecture
-description: "URLs should be designed in the early stages of website development, as users must be able to read, guess and edit them, and it helps designers to define site structure"
+summary: "Plan the web addresses early, because people read them too"
+description: "URL-first design means planning web addresses before you design the pages. See what makes a good address, what to avoid, and why it should never change."
 situations:
+  - "URL slug"
   - "What should the web address look like"
   - "Readable links"
 ---
 
-#### Define
+### What it means
 
-**URLs should be designed in the early stages of website development, as users must be able to read, guess and edit them, and it helps designers to define site structure**
+A web address is the first thing people see in a search result or a shared link. If it says `/returns`, they know what they'll get. If it says `/page?id=4471`, they don't.
 
-This principle advocates that URLs should be designed before creating the sitemap, wireframe, or code for any given website. This is because URLs are the 'one universal syntax' of the web (Kyle Neath, 2010), and remain the same across any browser. As users often attempt to memorise URLs and type them directly into a browser, users should be able to read, guess, and edit URLs. An example of a 'readable' URL is: http://www.amanmittal.me/.
+URL-first design means writing the addresses early, before the screens. It also tests your structure. If you can't give a page a clear address, you may not know what the page is for.
 
-URL-first design is an exercise which helps designers to explore potential ways to organize the information which is to be contained on the website. It ensures the site structure is defined with the content in mind, and duplication is avoided. This is better than letting the site structure define the URLs towards the end of the design process. This idea adheres to the 'Don't Repeat Yourself' (DRY) principle, which states that 'every piece of knowledge must have a single, unambiguous, authoritative representation within a system'. 
+### What makes a good one
 
-URLs should be:
-* Simple, avoiding mixed-case, using hyphens (-) between words where appropriate, and stripped of file extensions like .html, .php & .aspx.
-* Understandable, as people attempt to 'read' them, and will use them to determine how useful the page is to them.
-* Linked to permanent, unique resources on the website.
+* **Short, with real words:** `/recipes/lentil-soup`.
+* **Small letters,** with hyphens between words. Google recommends hyphens over underscores.
+* **No extra parts** such as `.php` or `index`.
+* **Easy to cut.** Remove the last part of `/recipes/lentil-soup` and `/recipes` should still work.
+* **Safe to share.** Never put a name, an email address or a password in it.
 
-#### In Practice & Interviews
+### Good addresses don't change
 
-* **Example:** Designing `/courses/ux-research/card-sorting` before building templates so URLs are memorable, hackable (removing `/card-sorting` goes up one level), and clean for SEO.
-* **In an interview:** Show systems thinking: URLs are part of the user interface—clean, predictable paths improve shareability, browser history lookup, and IA clarity.
+Tim Berners-Lee, who invented the web, wrote a short page about this in 1998. When an address changes, every saved link and every link from another site breaks. So leave out things that will change, such as the year or the name of a team. If you must move a page, send people from the old address to the new one.
 
-#### Related Terms
+### Watch out
+
+Most people search or tap a link. They rarely type a long address. So a good address helps, but it won't save a confusing site.
+
+### An example
+
+A college has a course at `/2023/dept7/crs_88b`. The year is wrong, and nobody can read it over the phone. It moves to `/courses/first-aid`, and the old address sends people there. It goes on posters too.
+
+### In an interview
+
+Write three addresses for the product you're discussing, and say what each one tells a visitor. It shows that you think about structure as well as screens.
+
+### Related terms
 
 * [Information Architecture](/information-architecture)
 * [Sitemap](/sitemap)
 * [Findability](/findability)
 
-#### Resources
+### Resources
 
-* 📃 [Responsive Design Begins With The URL](https://www.smashingmagazine.com/2014/05/responsive-design-begins-with-the-url/) - Smashing Magazine
-* 📃 [Sexy URLs don't end in .aspx?id=238](https://www.slideshare.net/mariansteinbach/sexy-urls-dont-end-in-aspx-principles-of-urldesign) - Marian Steinbach
+* [Cool URIs don't change](https://www.w3.org/Provider/Style/URI), Tim Berners-Lee, W3C
+* [URL structure best practices](https://developers.google.com/search/docs/crawling-indexing/url-structure), Google Search Central
+* [URL as UI](https://www.nngroup.com/articles/url-as-ui/), Nielsen Norman Group

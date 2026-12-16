@@ -2,37 +2,57 @@
 id: responsive-web-design
 slug: /responsive-web-design
 title: Responsive Web Design (RWD)
+seoTitle: "Responsive Web Design: What It Is and How to Do It"
 tags:
   - UI & Visual Design
-description: "Techniques and technologies for optimizing user experience on a wide range of devices"
+summary: "One page that rearranges itself to fit any screen"
+description: "Responsive web design is one page that rearranges itself to fit any screen. Learn the three parts it's built on, what has changed since, and how to test it."
 situations:
+  - "The site breaks on phones"
   - "Make a website fit every screen size"
   - "The site looks broken on mobile"
 ---
 
-#### Define
+### What it means
 
-**Techniques and technologies for optimizing user experience on a wide range of devices**
+There's one website, not a phone version and a computer version. As the screen gets narrower, columns stack, images shrink and menus fold. The content and the address stay the same.
 
-The growth of smartphone and tablet devices in recent years has seen the range of screen sizes and resolutions skyrocket. As it would be impractical to build many websites to suit every possible environment, responsive design has emerged as a method for creating single, flexible websites which can deliver an optimal experience throughout this huge range of devices.
+### Where it comes from
 
-Through use of CSS media queries, many device properties can be detected. By identifying the width, resolution, and display ratio of the screen (amongst other things) the layout and style of the page can be adjusted to suit.
+Ethan Marcotte gave it the name in 2010, in an article for A List Apart. He built it from three parts:
 
-It is important to note that responsive web design (RWD) only affects the layout and visual style of the page. Commonly confused with RWD is Adaptive design, a catch-all term which includes other techniques and technologies used to enhance the user experience to best suit the device. 
+* **Fluid grids:** columns sized in proportions, not fixed pixels.
+* **Flexible images:** pictures that never grow wider than their space.
+* **Media queries:** rules that change the layout at certain widths.
 
-#### In Practice & Interviews
+Today there are newer tools too. With container queries, a card can fit the space it's placed in, not just the whole screen.
 
-* **Example:** Using fluid CSS grids, flexible media, and breakpoints so a 3-column dashboard stacks cleanly into a single scrollable column on mobile without horizontal overflow.
-* **In an interview:** Explain RWD's three classic pillars (fluid grids, flexible images, media queries) and how modern CSS Grid/container queries make component-level responsiveness cleaner.
+### How to use it
 
-#### Related Terms
+* Let your content decide where the layout changes. Make the window narrower until it looks bad, and change it there.
+* Keep text lines short on wide screens.
+* Check tables, long words and translated text. They break first.
+
+### Watch out
+
+Fitting isn't the same as working. A page can stack neatly and still be slow, or have buttons too close to tap. Try it on a real phone, with one hand. Test the sizes in between too, not only the smallest and the largest.
+
+### An example
+
+A school site shows news, dates and contacts in three columns. On a phone they stack, and the team puts contacts first, because parents on phones are mostly looking for the number to call.
+
+### In an interview
+
+Name the three parts, then talk about a decision: what moved first on the small screen, and why. Anyone can stack columns. Choosing the order is the design work.
+
+### Related terms
 
 * [Mobile-First Design](/mobile-first-design)
 * [Adaptive Web Design (AWD)](/adaptive-web-design)
 * [Grid](/grid)
 
-#### Resources
+### Resources
 
-* 🧑‍💻 [Responsive Resources](https://bradfrost.github.io/this-is-responsive/resources.html) - Brad Frost
-* 📃 [Responsive Web Design](https://en.wikipedia.org/wiki/Responsive_web_design) - Wikipedia
-* 📃 [Responsive Web Design](https://alistapart.com/article/responsive-web-design) - A List Apart
+* [Responsive Web Design](https://alistapart.com/article/responsive-web-design), Ethan Marcotte's original article
+* [Learn Responsive Design](https://web.dev/learn/design/), web.dev
+* [Responsive web design](https://en.wikipedia.org/wiki/Responsive_web_design), Wikipedia

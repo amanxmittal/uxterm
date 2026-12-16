@@ -2,39 +2,53 @@
 id: millers-law
 slug: /millers-law
 title: Miller's Law
+seoTitle: "Miller's Law: Is It Really 7 Items?"
 tags:
   - UX Laws & Psychology
   - Information Architecture
-description: "The observation that the average human can hold around seven objects in working memory"
+summary: "We can hold only a few things in mind at once, so don't make people remember"
+description: "Miller's Law says we can hold about seven items in short-term memory. Newer research says nearer four. See what it means for design, and the menu myth to avoid."
 situations:
   - "How many items can people remember"
   - "Seven items in a menu"
   - "Short-term memory limit"
 ---
 
-#### Define
+### What it means
 
-**The observation that the average human can hold around seven objects in working memory**
+Short-term memory is small, and it empties fast. If people must carry something in their heads from one screen to the next, some of it will be lost on the way.
 
-Miller's Law (also known as The Magical Number Seven) is derived from a paper by cognitive psychologist George Miller, published in 1956. It states a human can have only 7 (plus or minus 2) pieces of information in their short-term memory at a single moment.
+### Where it comes from
 
-Miller's Law has been used to justify limiting the number of items in an interface or display, for example the number of links in a menu. However there is some disagreement around that application of the law. The law only applies when the options are held in memory rather than, for example, visible on screen. The exact number of items which can be held in working memory is also disputed.
+George Miller published "The Magical Number Seven, Plus or Minus Two" in 1956. He found that people could repeat back about seven items, whether they were digits, letters or words. In 2001, Nelson Cowan reviewed later research and argued that the real limit is closer to four [chunks](/chunking).
 
-Most agree that Miller's Law encourages the "chunking" of information into smaller, more logical groups, making it easier for users to remember, navigate, and choose between them.
+### How to use it
 
-#### In Practice & Interviews
+* Show information where people need it, so they don't have to remember it.
+* Group long numbers and long lists.
+* Keep choices, filters and totals in view while people compare.
+* Let people paste codes, or fill them in automatically.
 
-* **Example:** Splitting a long 18-field insurance form into 4 logical steps of 4–5 fields each rather than forcing users to hold everything in mind at once.
-* **In an interview:** Clarify the common myth: Miller's Law (`7 ± 2`) is about *working memory span*, not a rigid rule that navigation menus can never have more than 7 links—chunking is the real takeaway.
+### Watch out
 
-#### Related Terms
+It's a myth that a menu must have seven items or fewer. People read a menu, they don't memorise it. A clear menu with twelve good labels beats one with seven vague ones.
+
+### An example
+
+A bank app sends a six-digit code by text message. You have to switch apps, remember it and switch back. When the phone offers the code above the keyboard, your memory has nothing to do.
+
+### In an interview
+
+Interviewers often expect "seven items in a menu". Correct it politely: the law is about memory, not about how much you can show. Then talk about grouping, and about removing the need to remember.
+
+### Related terms
 
 * [Chunking](/chunking)
 * [Cognitive Load](/cognitive-load)
 * [Hick's Law](/hicks-law)
 
-#### Resources
+### Resources
 
-* 📃 [Miller's Law](https://en.wikipedia.org/wiki/Miller%27s_law) - Wikipedia
-* 📃 [Myth #23: Choices should always be limited to 7+/-2](https://uxmyths.com/post/931925744/myth-23-choices-should-always-be-limited-to-seven) - UX Myths
-* 📃 [Reducing reliance on superstition](https://www.humanfactors.com/newsletters/reducing_reliance_on_superstition.asp) - Human Factors International
+* [The Magical Number Seven, Plus or Minus Two](https://psychclassics.yorku.ca/Miller/), George Miller's original paper
+* [The magical number 4 in short-term memory](https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/magical-number-4-in-shortterm-memory-a-reconsideration-of-mental-storage-capacity/44023F1147D4A1D44BDC0AD226838496), Nelson Cowan
+* [Myth: choices should always be limited to seven](https://uxmyths.com/post/931925744/myth-23-choices-should-always-be-limited-to-seven), UX Myths

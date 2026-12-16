@@ -2,34 +2,57 @@
 id: style-tiles
 slug: /style-tiles
 title: Style Tiles
+seoTitle: "Style Tiles: What They Are and How to Use Them"
 tags:
   - UI & Visual Design
-description: "A sample of fonts, colors and interface elements, deliberately separate from page layout, used to explore graphic design options"
+summary: "A one-page sample of fonts, colours and buttons, used to agree on a look"
+description: "A style tile is a one-page sample of fonts, colours and interface parts. Learn how to use it to agree on a look early, before anyone designs full pages."
 situations:
   - "Agree on the look before designing pages"
   - "Show a client different visual styles"
 ---
 
-#### Define
+### What it means
 
-**A sample of fonts, colors and interface elements, deliberately separate from page layout, used to explore graphic design options**
+When you paint a room, you hold colour cards against the wall first. You don't paint it three times. A style tile is the colour card for a website.
 
-Somewhat like a textile swatch, a style tile is a small sample of a proposed graphic design direction. Wireframes are used to explore page layout separate from visual design, so style tiles are used to explore visual design separate from layout, helping stakeholders to focus their feedback only on the visuals.
+On one page it shows headings, text, colours, buttons, links and a picture or two. It isn't a layout, so nobody argues about where the menu goes.
 
-Another similarity style tiles share with wireframes is their simplicity and low fidelity, allowing multiple directions to be pursued and iterated on rapidly, at the same time, before settling on one to develop further. 
+### Where it comes from
 
-#### In Practice & Interviews
+Samantha Warren came up with style tiles and explained them in A List Apart.
 
-* **Example:** Presenting two 1-page mood boards of typography, color swatches, button treatments, and imagery to align with stakeholders on visual tone before designing 20 screens.
-* **In an interview:** Explain Style Tiles as a fast middle ground between vague mood boards and expensive full-page mockups during early visual exploration.
+### Where it fits
 
-#### Related Terms
+* A **mood board** collects feelings. It's broad and loose.
+* A **style tile** turns the feeling into real fonts, colours and buttons.
+* A **mockup** shows a whole page. It's slow to make and slow to change.
+
+### How to use it
+
+1. Ask for words, such as "friendly" or "serious", and what those words mean to the client.
+2. Make two or three tiles that show different answers.
+3. Talk about which parts feel right. Mix them, and make one more.
+
+### Watch out
+
+A tile can look lovely and still fail on a real page. Once you've chosen, try it on one real screen with real text. If your team already has a [design system](/design-systems), you probably don't need tiles at all.
+
+### An example
+
+A bakery asks for something "modern but homely". The designer brings two tiles. The owner likes the warm colours of one and the simple type of the other. They agree in 20 minutes, before a single page has been drawn.
+
+### In an interview
+
+Explain what it saved you, such as a round of full mockups. Then say how you turned vague words from a client into choices they could point at.
+
+### Related terms
 
 * [Color Theory](/color-theory)
 * [Pattern Library](/pattern-library)
 * [Wireframe](/wireframe)
 
-#### Resources
+### Resources
 
-* 📃 [Style Tiles: A Visual Web Design Process](https://styletil.es/) - Samantha Warren
-* 📃 [Style sheet (web development)](https://en.wikipedia.org/wiki/Style_sheet_(web_development)) - Wikipedia
+* [Style Tiles and How They Work](https://alistapart.com/article/style-tiles-and-how-they-work/), Samantha Warren, A List Apart
+* [Style Tiles](https://styletil.es/), the template

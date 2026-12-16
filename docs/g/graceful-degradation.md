@@ -2,40 +2,57 @@
 id: graceful-degradation
 slug: /graceful-degradation
 title: Graceful Degradation
+seoTitle: "Graceful Degradation vs Progressive Enhancement"
 tags:
   - UI & Visual Design
   - Accessibility & Ethics
-description: "Building an application for modern browsers while ensuring it remains functional in older browsers"
+summary: "When something is missing or breaks, the rest keeps working"
+description: "Graceful degradation means a page still works when a feature is missing or fails. Learn how to plan for it and how it differs from progressive enhancement."
 situations:
   - "Support old browsers"
   - "What happens when a feature is not supported"
 ---
 
-#### Define
+### What it means
 
-**Building an application for modern browsers while ensuring it remains functional in older browsers**
+An escalator that stops is still a staircase. You lose the comfort, but you reach the top.
 
-Graceful degradation is a practice which enables the use of modern internet browser features, without sacrificing accessibility in older browsers.
+Graceful degradation is the same idea for software. You build the full version, then ask what happens if a part doesn't load or an old browser can't show it. The page may look plainer, but people can still do what they came for.
 
-For example, rounded corners on elements can be achieved with simple CSS rules in modern browsers, and simply not shown in older browsers. A website which ‘gracefully degrades’ may not appear the same in older browsers, but will typically retain core functionality and usability.
+### How it differs from progressive enhancement
 
-Care should be taken that the user experience is not compromised. For example, telling users to upgrade their browser is not ‘graceful’.
+Both aim for a page that never leaves people stuck. They start from opposite ends.
 
-The approach is associated and compared to progressive enhancement. Both approaches can be combined to offer the best support for a variety of browsers.
+* **Graceful degradation** starts with the full version and adds safe fallbacks.
+* **[Progressive enhancement](/progressive-enhancement)** starts with a basic version that works everywhere and adds extras.
 
-#### In Practice & Interviews
+For something new, the second is usually safer. The first is useful when the full product already exists.
 
-* **Example:** A rich interactive data chart falling back to a clean, scrollable HTML data table if WebGL or third-party scripts fail to load on a slow connection.
-* **In an interview:** Pair Graceful Degradation (top-down fallback) with Progressive Enhancement (bottom-up layering) and note why resilience matters for low-bandwidth users.
+### How to use it
 
-#### Related Terms
+* List what could fail: scripts, images, maps, fonts, the connection.
+* For each one, decide what people will see in its place.
+* Turn each one off and try to finish the main task.
+
+### Watch out
+
+"Please update your browser" isn't graceful. Some people can't update, because the phone is old or belongs to their workplace.
+
+### An example
+
+A clinic's page shows a map. On a weak connection the map never loads, but the address, the phone number and the bus stop are there as plain text. People still find the clinic.
+
+### In an interview
+
+Pick one feature, say how it could fail, and describe what people would see. It shows that you think past the perfect screen.
+
+### Related terms
 
 * [Progressive Enhancement](/progressive-enhancement)
 * [Adaptive Web Design (AWD)](/adaptive-web-design)
 * [Web Accessibility](/web-accessibility)
 
-#### Resources
+### Resources
 
-* 📃 [Fault tolerance](https://en.wikipedia.org/wiki/Fault_tolerance) - Wikipedia
-* 📃 [Graceful degradation](https://developer.mozilla.org/en-US/docs/Glossary/Graceful_degradation) - MDN Web Docs
-* 📃 [Graceful degradation versus progressive enhancement](https://www.w3.org/wiki/Graceful_degradation_versus_progressive_enhancement) - W3C
+* [Graceful degradation](https://developer.mozilla.org/en-US/docs/Glossary/Graceful_degradation), MDN
+* [Graceful degradation versus progressive enhancement](https://www.w3.org/wiki/Graceful_degradation_versus_progressive_enhancement), W3C Wiki

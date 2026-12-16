@@ -2,47 +2,55 @@
 id: agile
 slug: /agile
 title: Agile
+seoTitle: "What Is Agile? How UX Design Fits In"
 tags:
   - Product Strategy
-description: "An iterative, incremental and highly flexible approach to designing and developing digital products"
+summary: "Build in small pieces, show them early, and change the plan as you learn"
+description: "Agile means building in small pieces, showing them early and changing the plan as you learn. See where it came from and how design work fits into sprints."
 situations:
+  - "Scrum, sprints and the backlog"
   - "Work in short sprints"
   - "Requirements keep changing during the project"
   - "How design fits with developers' sprints"
 ---
 
-#### Define
+### What it means
 
-**An iterative, incremental and highly flexible approach to designing and developing digital products**
+The old way was to write the whole plan, build for a year and show people at the end. By then, it was often the wrong thing. Agile teams build a small working piece, show it, learn from it and choose the next piece.
 
-The term Agile was coined in 2001 in the Agile Manifesto. Agile is a highly flexible and pragmatic approach to delivering digital projects. It anticipates and embraces unpredictability and emphasizes close collaboration of a cross-functional team, evolving requirements, incremental and iterative development and continuous testing.
+Agile is a set of values, not one method. **Scrum** is a popular way to do it. The team works in short rounds called sprints, often two weeks long.
 
-The approach aspires to deliver solutions that best meet customer needs with minimal costs, waste, and time. It contrasts with traditional waterfall approaches, which can be more linear, sequential and struggle to accommodate change.
+### Where it comes from
 
-There are multiple Agile frameworks. For instance, Dynamic System Model (DSDM) and Extreme Programming (XP) are frameworks that focus on software development. The popular Scrum framework suits software development and also broader project management.
+In 2001, seventeen software developers met in Snowbird, Utah, and wrote the Agile Manifesto. It values people over process, working software over long documents, working with customers over arguing about contracts, and responding to change over following a plan.
 
-Agile frameworks are generally tailored to the needs of the organizations using them, but tend to include:
+### How design fits in
 
-* Active customer involvement 
-* Frequent, usually daily, communication
-* Close collaboration between stakeholders
-* A team that's empowered to make decisions
-* Evolving requirements and minimal documentation cycles (or sprints) resulting in small, incremental releases
-* Testing early and often throughout the project
+The manifesto barely mentions design, so teams had to work it out. Two things help:
 
-#### In Practice & Interviews
+* **Work a little ahead.** Research and test the next piece while the current one is being built.
+* **Keep the big picture.** Small pieces built one by one can turn into a patchwork. Keep a simple map of the whole product in view.
 
-* **Example:** A cross-functional squad shipping a basic search filter in Sprint 1, testing it with five customers, and refining edge cases in Sprint 2 instead of writing a 6-month spec upfront.
-* **In an interview:** Explain how UX fits into Agile sprints—running lightweight discovery slightly ahead of engineering ('dual-track Agile') so insights arrive before code is locked.
+### Watch out
 
-#### Related Terms
+Daily meetings and sticky notes don't make a team agile. If nobody outside the team sees the work, and nothing ever changes because of what you learned, you're just following an old plan in two-week steps.
+
+### An example
+
+A library wants online booking. In the first two weeks, the team builds a page where you can reserve one book. Five readers try it. They all ask when the book will be ready, so that becomes the next piece, and the plan for a wish list waits.
+
+### In an interview
+
+Describe how you worked with developers in a real sprint: what you prepared ahead, what you changed halfway, and what you learned from the people who used it.
+
+### Related terms
 
 * [Lean UX](/lean-ux)
 * [Iterative Design](/iterative-design)
 * [Minimum Viable Product (MVP)](/minimum-viable-product)
 
-#### Resources
+### Resources
 
-* 📃 [Agile Management](https://en.wikipedia.org/wiki/Agile_management) - Wikipedia
-* 📃 [Agile Project Management Definition](https://www.techtarget.com/news/Agile-project-management-APM/847610/) - TechTarget
-* 📃 [Manifesto for Agile Software Development](https://agilemanifesto.org/) - Agilemanifesto.org
+* [Manifesto for Agile Software Development](https://agilemanifesto.org/), the original text
+* [Agile Development Projects and Usability](https://www.nngroup.com/articles/agile-development-and-usability/), Nielsen Norman Group
+* [Agile software development](https://en.wikipedia.org/wiki/Agile_software_development), Wikipedia

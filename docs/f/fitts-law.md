@@ -2,6 +2,7 @@
 id: fitts-law
 slug: /fitts-law
 title: Fitts's Law
+seoTitle: "Fitts's Law: Meaning, Formula and Examples"
 tags:
   - UX Laws & Psychology
   - UI & Visual Design

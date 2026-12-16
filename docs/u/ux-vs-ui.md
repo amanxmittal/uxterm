@@ -2,38 +2,58 @@
 id: ux-vs-ui
 slug: /ux-vs-ui
 title: UX Versus UI
+seoTitle: "UX vs UI: The Difference, with One Example"
 tags:
   - UI & Visual Design
   - User Research
-description: "UX refers to the whole User Experience, whereas User Interface (UI) is one element of this experience"
+summary: "UI is what you see and touch, and UX is how the whole thing goes for you"
+description: "UI is the screen you see and touch. UX is the whole experience around it. Learn the difference with one clear example, and who does what in a team."
 situations:
   - "What is the difference between UX and UI"
   - "Do I need a UX or a UI designer"
 ---
 
-#### Define
+### What it means
 
-**UX refers to the whole User Experience, whereas User Interface (UI) is one element of this experience** 
+**UI** means user interface: the buttons, text, colours and layout on the screen.
 
-User Experience (UX) is how users think and feel when interacting with a website or product. UX designers aim to improve customer satisfaction by enhancing the value, ease of use and pleasure experienced during these interactions.
+**UX** means user experience: everything that happens to you, before, during and after the screen.
 
-User Interface (UI) refers to the physical and technical ways that users interact with websites or products (e.g. clicking on a button). UI designers visually guide users through an interface, defining how elements look, work, where they are placed and how easy it is to understand them. Being at the front line of how users interact with many businesses, UI is one of the most important tools of UX.
+UI is one part of UX. It's a big part, but a lovely screen can't save a bad service.
 
-Some argue that UX and UI are synonymous as the output of UX is often manifested in the user interface. Most, however, agree that this overlooks the strategic nature of UX - utilizing research and user testing to ensure you build things that people actually want, need and will use. 
+### One example, both sides
 
-#### In Practice & Interviews
+You order food from an app.
 
-* **Example:** UX decides whether an e-commerce checkout should be guest-friendly and 2 steps instead of forcing registration; UI crafts the typography, spacing, input states, and button contrast.
-* **In an interview:** Give a crisp 15-second analogy: UX is the architecture, flow, and problem-solving behind why the house works for its residents; UI is the doors, lighting, handles, and visual craft you touch.
+* **UI:** the menu is easy to read, and the "Order" button is clear.
+* **UX:** the food arrived hot, the driver found your door, and a missing dish was refunded without a fight.
 
-#### Related Terms
+### Who does what
+
+* **UX work:** talking to people, finding the real problem, planning the steps, testing.
+* **UI work:** layout, type, colour, icons, states and motion.
+
+In small teams, one person often does both. Job titles vary a lot, so read what the job asks for, not only its name.
+
+### Watch out
+
+Don't think of UX as the thinking and UI as the decoration. A label that nobody can read is a UI choice that ruins the experience. Good UI needs just as much thought.
+
+### An example
+
+A film site has a beautiful, simple search, but it only lists films from the big studios. If you want a small independent film, the UI is perfect and the UX has failed. Nielsen Norman Group uses this one to explain the difference.
+
+### In an interview
+
+Say it in one line: "UI is the screen, and UX is how the whole thing goes for the person." Then tell one story where fixing the screen wasn't enough, and what you changed behind it.
+
+### Related terms
 
 * [User Experience](/user-experience)
 * [Usability](/usability)
 * [Aesthetic-Usability Effect](/aesthetic-usability-effect)
 
-#### Resources
+### Resources
 
-* 📃 [UI Versus UX: What's The Difference?](https://www.webdesignerdepot.com/2012/06/ui-vs-ux-whats-the-difference/) - WebdesignerDepot.com
-* 📃 [UX is not UI](https://www.uxisnotui.com/) - Erik Flowers
-* 📃 [Why You Shouldn't Hire a UI/UX Designer](https://www.usertesting.com/blog/2014/11/10/dont-hire-ui-ux-designer) - User Testing
+* [The Definition of User Experience (UX)](https://www.nngroup.com/articles/definition-user-experience/), Nielsen Norman Group
+* [UX is not UI](https://www.uxisnotui.com/), Erik Flowers

@@ -2,41 +2,61 @@
 id:  color-theory
 slug: /color-theory
 title: Color Theory
+seoTitle: "Color Theory for UI Design: Build a Simple Palette"
 tags:
   - UI & Visual Design
   - Accessibility & Ethics
-description: "A collection of guidelines and laws used to evoke emotion, set moods, and manage user attention through the application of color"
+summary: "Guidelines for choosing colours that work well together and mean something"
+description: "Color theory helps you choose colours that work together and carry meaning. Learn the basics, a simple 60-30-10 split, and how to keep colours readable for everyone."
 situations:
   - "Which colours go together"
   - "Pick a colour palette"
   - "What mood do colours give"
 ---
 
-#### Define
+### What it means
 
-**A collection of guidelines and laws used to evoke emotion, set moods, and manage user attention through the application of color**
+Every colour has three parts you can change:
 
-Color theory is a collection of laws, guidelines, and interpretations which guide the selection and use of colors. In user experience design, the meanings associated with certain colors and color groups is particularly significant.
+* **Hue:** the colour itself, such as red or blue.
+* **Saturation:** how strong or dull it is.
+* **Lightness:** how close it is to white or black.
 
-There are two broad color groups: warm and cool. Warm colors (e.g. red, orange, and yellow) convey happiness, enthusiasm and positivity. Cool colors (e.g. green, blue, and purple) can be used to create calming and relaxing environments.
+Most problems on a screen come from lightness, not hue. If two colours are equally light, text in one is hard to read on the other.
 
-Individual colors also have their own meanings. Red can be used to convey importance or danger; error messages and delete buttons are commonly red to make the user aware of this. Green can be used to reassure the user; success messages and primary buttons make good use of this color to tell the user that everything is fine or that they are safe to proceed.
+### How to build a simple palette
 
-Beyond concerns of clarity and visual appeal, designers can consider the perceived meaning of the colors they use to strengthen the messages they are trying to deliver.
+* Start with one main colour and a few greys.
+* Give one bright colour a job, such as "you can press this", and use it for nothing else.
+* Try 60-30-10: about 60% a main colour, 30% a second, and 10% an accent.
+* Colours close to each other on the colour wheel feel calm together. Opposite colours stand out.
 
-#### In Practice & Interviews
+### Colour and meaning
 
-* **Example:** Using neutral surfaces for 90% of a dashboard, a single brand color for primary actions, and pairing semantic red/green status colors with icons so color-blind users aren't left out.
-* **In an interview:** Always tie color choices to accessibility (WCAG contrast ratios) and meaning—never rely on color alone to communicate errors or required fields.
+Meanings aren't the same everywhere. White is for weddings in some places and for funerals in others. Red can mean danger, luck or love. Check with the people you're designing for.
 
-#### Related Terms
+### Watch out
+
+* Text needs enough contrast: at least 4.5 to 1 for normal text, and 3 to 1 for large text.
+* Don't use colour alone to say something. Some people can't tell red from green, so add a word or an icon.
+
+### An example
+
+A bus app shows late buses in red and buses on time in green. To some riders the two look the same. The app adds the words "5 min late" and "On time", and now everyone can tell.
+
+### In an interview
+
+Give each colour on your screen a reason. Then mention contrast and colour blindness before anyone asks, and say how you checked both.
+
+### Related terms
 
 * [Web Accessibility](/web-accessibility)
 * [Visual Weight](/visual-weight)
 * [Style Tiles](/style-tiles)
 
-#### Resources
+### Resources
 
-* 📘 [Color Theory for Designers, Part 1: The Meaning Of Color](https://www.smashingmagazine.com/2010/01/color-theory-for-designers-part-1-the-meaning-of-color/) - Smashing Magazine
-* 📃 [Color Theory](https://en.wikipedia.org/wiki/Color_theory) - Wikipedia
-* 📘 [Interaction of Color](https://www.amazon.co.uk/Interaction-Color-Josef-Albers/dp/0300179359) - Josef Albers
+* [Using Color to Enhance Your Design](https://www.nngroup.com/articles/color-enhance-design/), Nielsen Norman Group
+* [Understanding Contrast (Minimum)](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html), W3C
+* [Understanding Use of Color](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html), W3C
+* [Color theory](https://en.wikipedia.org/wiki/Color_theory), Wikipedia

@@ -2,47 +2,58 @@
 id: constraint
 slug: /constraint
 title: Constraint
+seoTitle: "Constraints in Design: The Four Types with Examples"
 tags:
   - UI & Visual Design
   - UX Laws & Psychology
-description: "The practice of limiting user actions on a system in order to make it easier to use"
+summary: "A limit that stops people from making a mistake before it happens"
+description: "A constraint is a limit that makes mistakes hard or impossible. Learn Don Norman's four kinds, see examples from forms and apps, and know when limits annoy people."
 situations:
   - "Stop people making mistakes"
   - "Prevent wrong input in a form"
   - "Disable options that don't apply"
 ---
 
-#### Define
+### What it means
 
-**The practice of limiting user actions on a system in order to make it easier to use**
+A SIM card has one cut corner, so it fits only one way. Nobody has to read the instructions. A good limit does the same on a screen: it removes the wrong choices, so the right one is easy.
 
-The right constraints can improve usability by limiting user actions. The concept was introduced by Don Norman, who suggested that the best way to avoid user errors is to prevent them from happening. There are two types of constraint, physical and psychological.
+### The four kinds
 
-**Physical constraints** physically limit the user. For example:
+Don Norman describes four in *The Design of Everyday Things*:
 
-* **Paths** that allow only linear or curvilinear action, like a scrollbar.
-* **Axes** that enforce rotary motion, like the wheels on a car.
-* **Barriers** that stop or slow down user actions, like "Are you sure?" dialogue boxes.
+* **Physical:** the shape only allows certain actions, like the SIM card.
+* **Cultural:** people share a habit, such as red meaning stop.
+* **Semantic:** the meaning of the situation tells you. A rider on a toy motorbike must face forwards.
+* **Logical:** only one option is left. If one part remains and there's one gap, that's where it goes.
 
-**Psychological constraints** use the way that people perceive things to improve the intuitiveness of a design. They can be:
+### How to use it
 
-* **Symbols** can be icons or sounds used to label, clarify, and warn users, like an error sound effect.
-* **Conventions** are based on learned practices, like the expectation that underlined text in the color blue will be a link.
-* **Mappings** create a perceived relationship between elements - based on prominence, position, and appearance - to illustrate possible actions, like a label adjacent to a radio button.
+* Show a calendar where past dates can't be picked.
+* Give a list of options when only a few answers are possible.
+* Accept only numbers in a field for a code, and fix the format yourself.
 
-#### In Practice & Interviews
+### Watch out
 
-* **Example:** Disabling past dates in a flight-booking calendar and disabling the 'Confirm' button—or validating inline—before an invalid date range is submitted.
-* **In an interview:** Describe constraints as error-prevention guardrails (Don Norman): well-placed constraints make invalid states impossible instead of scolding users afterward.
+Limits based on wrong guesses shut people out. Some people have one name, very long names or no postcode. If you're not sure, allow it.
 
-#### Related Terms
+And when something is switched off, say why. A grey button with no reason is a dead end.
+
+### An example
+
+On a hotel site, you pick 10 May as the first night. The calendar now greys out every earlier day for leaving. You can't choose a wrong date, so you never see an error.
+
+### In an interview
+
+Show an error message that you made unnecessary. Explain the limit that replaced it, and how you made sure it didn't block anyone with an unusual but correct answer.
+
+### Related terms
 
 * [Affordance](/affordance)
 * [Mapping](/mapping)
 * [Usability](/usability)
 
-#### Resources
+### Resources
 
-* 📃 [Design fundamentals: Constraints](https://www.webdesignerdepot.com/2013/02/design-fundamentals-constraints/) - Webdesigner Depot
-* 📘 [The Design of Everyday Things](https://www.amazon.co.uk/Design-Everyday-Things-Donald-Norman/dp/0262640376) - Donald Norman
-* 📘 [Universal Principles of Design](https://www.amazon.co.uk/gp/product/1592535879) - Lidwell, Holden and Butler
+* [Preventing User Errors: Avoiding Unconscious Slips](https://www.nngroup.com/articles/slips/), Nielsen Norman Group
+* [Poka-yoke](https://en.wikipedia.org/wiki/Poka-yoke), the same idea in factories, Wikipedia

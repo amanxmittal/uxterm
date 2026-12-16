@@ -2,42 +2,58 @@
 id: native-web-hybrid-apps
 slug: /native-web-hybrid-apps
 title: Native, Web and Hybrid Apps
+seoTitle: "Native vs Web vs Hybrid Apps: How to Choose"
 tags:
   - Product Strategy
   - UI & Visual Design
-description: "Different approaches used to deliver mobile apps"
+summary: "Three ways to build for phones: an installed app, a website, or a mix"
+description: "Native apps are made for one kind of phone, web apps run in a browser, and hybrid apps mix both. Compare them and use simple questions to choose the right one."
 situations:
+  - "What is a progressive web app (PWA)"
   - "Should I build an app or a website"
   - "iOS and Android or web"
 ---
 
-#### Define
+### What it means
 
-**Different approaches used to deliver mobile apps**
+* **Native app:** made for one system, such as iPhone or Android, and installed from a store. It can use everything the phone has, and it feels the smoothest.
+* **Web app:** a website that works like an app. Nothing to install, one version for everyone, and it's updated for all at once.
+* **Hybrid app:** installed from a store, but the screens inside are mostly web pages. One set of code can cover both kinds of phone.
 
-When creating an app a number of different approaches can be used:
+### The lines are blurring
 
-1. Native Apps Are installed through an app store and accessed via icons on the home screen. They are developed for a specific platform only (e.g. iOS or Android) and can take advantage of most of the device features (e.g. camera, contacts), incorporate gestures, use the device's notification system and work offline.
+* A **progressive web app** is a website that people can add to their home screen. It can work offline, too.
+* Tools such as **React Native** and **Flutter** let one team build apps for both systems from mostly the same code. People often call these cross-platform.
 
-2. Web Apps Are mobile- optimised webpages that look and sometimes behave like an app. They are accessed via a browser like any other web page. Web Apps are built in cross-platform web languages that enable some native-like functionality to be obtained in the browser, and work across all mobile platforms.
+### How to choose
 
-3. Hybrid apps Are web apps wrapped in a native apps to allow access to all device features and produce a better user experience. Like native apps, they are installed from an app store. 
+* Will people use it once a year? Make a website. Few people install an app for one visit.
+* Will they use it every day, or without a signal? An app makes sense.
+* Does it need the phone's hardware all the time, such as for running or games? Go native.
+* Small team or budget? Start with the web.
 
-Each type of app has pros and cons, so the choice depends on your objectives and audience needs.
+### Watch out
 
-#### In Practice & Interviews
+"We need an app" is often a wish, not a need. You'd have to look after it for years, follow the store's rules and get people to install it.
 
-* **Example:** Choosing a responsive web app for quick search discovery and broad reach vs. a native iOS/Android app when offline GPS, camera, or OS widgets are core.
-* **In an interview:** Frame platform choice around user context and constraints: cost/maintenance speed vs. platform conventions, offline reliability, and hardware access.
+And whatever you choose, respect the habits of each phone. People expect "back" to work the way it does everywhere else.
 
-#### Related Terms
+### An example
+
+A museum plans an app for visitors. Most people come once. The team makes a web page that opens from a code on the wall, with nothing to install, and spends the saved money on better audio.
+
+### In an interview
+
+Don't start with the technology. Start with how often people use it, where they are, and what the phone must do. Then say which choice follows.
+
+### Related terms
 
 * [Responsive Web Design (RWD)](/responsive-web-design)
 * [Mobile-First Design](/mobile-first-design)
 * [Omni-channel UX](/omni-channel-ux)
 
-#### Resources
+### Resources
 
-* 📃 [Can We Please Stop Fighting The Native vs. Web App Wars?](http://readwrite.com/2015/02/27/native-vs-web-apps-ceasefire/) - Readwrite
-* 📃 [Hybrid Mobile Apps: Providing A Native Experience With Web Technologies](https://www.smashingmagazine.com/2014/10/providing-a-native-experience-with-web-technologies/) - Smashing Magazine
-* 📃 [Mobile: Native Apps. Web Apps, and Hybrid Apps](https://www.nngroup.com/articles/mobile-native-apps/) - Nielsen Norman Group
+* [Mobile: Native Apps, Web Apps, and Hybrid Apps](https://www.nngroup.com/articles/mobile-native-apps/), Nielsen Norman Group
+* [What is a progressive web app?](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Guides/What_is_a_progressive_web_app), MDN
+* [Progressive Web Apps](https://web.dev/learn/pwa/progressive-web-apps), web.dev

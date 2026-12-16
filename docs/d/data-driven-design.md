@@ -2,36 +2,65 @@
 id: data-driven-design
 slug: /data-driven-design
 title: Data-Driven Design
+seoTitle: "Data-Driven Design vs Data-Informed Design"
 tags:
   - Testing & Validation
   - Product Strategy
-description: "The practice of creating a design in which every decision is driven by empirical findings on user preferences, goals and behaviours"
+summary: "Use what people really do to guide your design choices"
+description: "Data-driven design uses what people really do to guide choices. See what numbers can and can't tell you, which ones to watch, and how to avoid common traps."
 situations:
+  - "Look at metrics and KPIs"
+  - "Where do people drop off"
   - "Use analytics to make design decisions"
   - "Stakeholders want numbers, not opinions"
 ---
 
-#### Define
+### What it means
 
-**The practice of creating a design in which every decision is driven by empirical findings on user preferences, goals and behaviours**
+Every team has opinions, and the loudest one often wins. Data-driven design asks a different question: what did people do?
 
-Because they are invested in the success of a project, even the most experienced designers cannot reliably predict what users want. Data-driven design techniques are used to remedy this issue. Unlike other design methods where the designer uses their intuition to make decisions, data-driven designs are steered entirely by empirical findings regarding user preferences, goals and behaviours.
+Data isn't only numbers. Notes from five interviews are data too.
 
-Surveys, analytics and consumer research are all employed to see what design features perform well among users, instead of relying on the designer's intuition. Those features that don't perform well are discarded or altered in favour of more appealing ones.
+### Two kinds that need each other
 
-There are various techniques designers can use to test their builds on users, including A/B testing. It's also worth noting that the data designers collect can vary: it can be quantitative or qualitative, and collected on a large or small scale.
+* **Numbers** tell you what happened, and how often. "Four out of ten people leave on step 2."
+* **Watching and talking** tell you why. "They don't have their tax number with them."
 
-#### In Practice & Interviews
+With only the first, you know where it hurts but not how to help. With only the second, you don't know how many people it affects.
 
-* **Example:** Seeing a 45% funnel drop-off on Step 2 of signup in analytics, then running session replays and user interviews to discover why people abandon there.
-* **In an interview:** Distinguish 'data-driven' from 'data-informed': numbers tell you *what* is happening at scale, while qualitative research tells you *why* and prevents local-maxima traps.
+### How to use it
 
-#### Related Terms
+1. Start with a question. Don't start with a chart.
+2. Find where people stop or struggle.
+3. Watch a few people at that point, and ask them about it.
+4. Change one thing, then measure again.
+
+### Driven or informed?
+
+Some people prefer to say **data-informed.** The data is one voice in the room, next to experience, research and what's right. It shouldn't make the choice alone.
+
+### Watch out
+
+* It's easy to count the wrong thing. More time in an app might mean that people love it, or that they're lost.
+* Data only shows the people you have. Those who left, or never came, aren't in it.
+* Small tests make small steps. They polish what's there, but they won't invent something new.
+
+### An example
+
+Four out of ten people leave a sign-up form at step 2. The team wants to make it shorter. Then they watch six people. All of them stop to look for their tax number. The team moves that question to the end and adds "You can do this later".
+
+### In an interview
+
+Tell one story with both kinds: a number that showed you where to look, and a person who showed you why.
+
+### Related terms
 
 * [A/B Testing](/ab-testing)
 * [Multivariate Testing](/multivariate-testing)
 * [User Testing](/user-testing)
 
-#### Resources
+### Resources
 
-* 📃 [Six Myths About Data-Driven Design](https://uxmag.com/articles/six-myths-about-data-driven-design) - UX Mag
+* [Quantitative vs. Qualitative Usability Testing](https://www.nngroup.com/articles/quant-vs-qual/), Nielsen Norman Group
+* [Three Uses for Analytics in User-Experience Practice](https://www.nngroup.com/articles/analytics-user-experience/), Nielsen Norman Group
+* [Six Myths About Data-Driven Design](https://uxmag.com/articles/six-myths-about-data-driven-design), UX Magazine

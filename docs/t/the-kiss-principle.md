@@ -2,39 +2,55 @@
 id: the-kiss-principle
 slug: /the-kiss-principle
 title: The KISS Principle
+seoTitle: "KISS Principle in Design: Meaning and Examples"
 tags:
   - UI & Visual Design
   - UX Laws & Psychology
-description: "This principle states that simplicity should be a core aspect of any design, with complexity kept to a minimum"
+summary: "Keep it simple: don't add anything the job doesn't need"
+description: "KISS means \"keep it simple, stupid\". Learn where the saying comes from, how to use it on a busy screen, and how it differs from making things look empty."
 situations:
   - "Simplify a complicated screen"
   - "Keep it simple"
   - "The design is too complicated"
 ---
 
-#### Define
+### What it means
 
-**This principle states that simplicity should be a core aspect of any design, with complexity kept to a minimum**
+Simple things are easier to learn, fix and explain. So when you have a choice, choose fewer parts, fewer steps and plainer words.
 
-KISS is shorthand for 'Keep it simple, stupid', a design principle that prioritizes simplicity over complexity in all aspects of a design. It originates from the U.S. Navy in the 1960s, and is most associated with the aircraft engineer Kelly Johnson. Johnson aimed to encourage simplicity in aircraft design, to the point that the average mechanic could repair a jet with minimal tools even under combat conditions.
+The "stupid" isn't an insult to the user. It's a reminder to the person designing.
 
-Since Johnson first introduced his principle, KISS has been adopted across the engineering world, including software engineering and UX design. That's because the easier something is to understand and use, the greater chance it will catch on and users will engage with it. After all, if users can't understand a product it is unlikely to increase its market share, but one that is easier to understand will.
+### Where it comes from
 
-Importantly, the design must not be made so simple the user cannot complete their objective. If a complex design will enhance the user's experience it should be used, but complexity should be eradicated if its presence is unnecessary.
+The saying is usually credited to Kelly Johnson, an aircraft engineer at Lockheed. The story goes that he gave his team a handful of tools and said the plane must be repairable with only those, by an ordinary mechanic, in the middle of a war. The US Navy was using the phrase by 1960.
 
-#### In Practice & Interviews
+### How to use it
 
-* **Example:** Replacing a 5-dropdown advanced search modal with a single smart search bar and clean filter chips after results load.
-* **In an interview:** Pair KISS with Ockham's Razor and Einstein's caveat ('as simple as possible, but not simpler') so clarity never strips away essential user capability.
+* Say what the screen is for in one sentence. If you need two, it may be two screens.
+* Remove a step before you explain it.
+* Ask a new person to try it. What they ask about isn't simple yet.
 
-#### Related Terms
+### Watch out
+
+The work doesn't disappear. Someone has to do it, and it's better if that's you and not the user. Dates, taxes and refunds are complicated, and a good design deals with the hard part behind the scenes.
+
+Simple doesn't mean less power, either. If you remove what people need, you've only moved the problem.
+
+### An example
+
+A search page has five lists to fill in before you can press "Search". The team swaps them for one box and shows filters next to the results. People start with one word and narrow it down if they need to.
+
+### In an interview
+
+Describe what was complicated, who was paying for it, and where the work went. "We removed four fields because we already knew the answers" is a strong sentence.
+
+### Related terms
 
 * [Ockham's Razor](/ockhams-razor)
 * [Signal-to-Noise Ratio](/signal-to-noise-ratio)
 * [Progressive Disclosure](/progressive-disclosure)
 
-#### Resources
+### Resources
 
-* 📃 [KISS ('Keep It Simple, Stupid') - A Design Principle](https://www.interaction-design.org/literature/article/kiss-keep-it-simple-stupid-a-design-principle) - The Interaction Design Foundation
-* 📃 [KISS Principle](https://en.wikipedia.org/wiki/KISS_principle) - Wikipedia
-* 📃 [Keeping It Simple Doesn't Mean You're Stupid](https://www.forbes.com/sites/amyanderson/2014/02/27/keeping-it-simple-doesnt-mean-youre-stupid) - Forbes
+* [KISS: A Design Principle](https://www.interaction-design.org/literature/article/kiss-keep-it-simple-stupid-a-design-principle), Interaction Design Foundation
+* [KISS principle](https://en.wikipedia.org/wiki/KISS_principle), Wikipedia

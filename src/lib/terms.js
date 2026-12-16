@@ -1,17 +1,21 @@
 import { getCollection } from 'astro:content';
 import { DISCIPLINES } from '../data/disciplines';
+import { FLAGSHIP_WORLDS } from '../data/flagshipWorlds';
 import { TERM_SPECS } from '../data/termSpecs';
 
 export const SITE_URL = 'https://uxterm.amanmittal.me';
 
-// Terms with a hand-made page in src/pages/<slug>.astro.
-export const FLAGSHIP_SLUGS = ['/hicks-law', '/fitts-law', '/anchoring', '/card-sorting', '/design-systems'];
+export const FLAGSHIP_SLUGS = Object.keys(FLAGSHIP_WORLDS);
 
 // Markdown to plain text, for search data, structured data and llms files.
 const plain = (text) =>
   text
     .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
     .replace(/[*`]/g, '')
+    // Curly quotes, to match the rest of the page.
+    .replace(/(^|[\s(])"/g, '$1“')
+    .replace(/"/g, '”')
+    .replace(/(\w)'/g, '$1’')
     .replace(/\s+/g, ' ')
     .trim();
 
@@ -39,17 +43,30 @@ function toTerm({ data, body }) {
   };
 }
 
+// These sections have their own place on the page.
+const PLACED = /^(define|in practice .*|an example|in an interview|related terms|resources)$/;
+
 // Splits an entry's HTML at its headings so the page can place each part.
 // Call after render(entry), which fills entry.rendered.
 export function splitSections(entry) {
   const parts = entry.rendered.html.split(/<h[34][^>]*>(.*?)<\/h[34]>/);
   const sections = { intro: parts[0] };
-  for (let i = 1; i < parts.length; i += 2) sections[parts[i].toLowerCase()] = parts[i + 1].trim();
+  const rows = [];
+  for (let i = 1; i < parts.length; i += 2) {
+    const name = parts[i].toLowerCase();
+    sections[name] = parts[i + 1].trim();
+    if (!PLACED.test(name)) rows.push({ heading: parts[i], html: sections[name] });
+  }
+
+  // Entries not rewritten yet open with a "Define" section.
+  // Its first bold line repeats the answer already shown above it.
+  const older = (sections.define ?? sections.intro).replace(/^\s*<p><strong>[^<]*<\/strong><\/p>/, '').trim();
+  if (older) rows.unshift({ heading: 'What it means', html: older });
 
   const related = sections['related terms'] ?? '';
   return {
-    // The first bold line repeats the answer already shown above it.
-    meaning: (sections.define ?? sections.intro).replace(/^\s*<p><strong>[^<]*<\/strong><\/p>/, ''),
+    // The entry's own sections, in order: [{ heading, html }]
+    rows,
     // "📃 Link - Publisher" becomes "Link, Publisher".
     resources: (sections.resources ?? '')
       .replace(/<li>[^<\w]+<a/g, '<li><a')

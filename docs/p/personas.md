@@ -2,37 +2,64 @@
 id: personas
 slug: /personas
 title: Personas
+seoTitle: "User Personas: What to Include, with an Example"
 tags:
   - User Research
   - Product Strategy
-description: "Example characters who represent the user groups of a site, brand, or product"
+summary: "A made-up person, based on real research, who stands for a group of your users"
+description: "A persona is a made-up person based on real research who stands for a group of users. Learn what to put in, what to leave out, and why many personas fail."
 situations:
   - "Who are we designing for"
   - "Describe a typical user"
   - "The team disagrees about who the user is"
 ---
 
-#### Define
+### What it means
 
-**Example characters who represent the user groups of a site, brand, or product**
+"Our users" is too vague to design for. Everyone in the team imagines someone different, and it's often someone like themselves. A persona gives the team one person to think about: a name, a goal, a situation and the things that get in the way.
 
-Personas are created to better understand the goals, desires, and limitations of each key groups of users or stakeholders for a design. As part of a user-centred design, personas are useful in making design decisions, defining features, and refining interactions.
+The person is invented, but the facts shouldn't be.
 
-Personas are typically created from data collected from user interviews. This data can include user behaviour, aims. ambitions, abilities, and environment. Developers often use additional details to create a well-rounded character. More than one persona is usually created for each product or design to represent the key groups, but only the most relevant persona should be the primary focus.
+### Where it comes from
 
-#### In Practice & Interviews
+Alan Cooper, a software designer, started working this way in the 1980s and made it popular with a book in 1999.
 
-* **Example:** Creating two research-backed personas—'First-Time Homebuyer' and 'Repeat Investor'—focused on goals, anxieties, and context rather than fictional hobbies or stock photos.
-* **In an interview:** Mention common persona pitfalls: avoid 'proto-personas' left unvalidated, and focus on behaviors, triggers, and pain points rather than irrelevant demographics.
+### What to put in
 
-#### Related Terms
+* What they're trying to do.
+* Where and when they do it, and on what device.
+* What worries them or slows them down.
+* A real quote or two from your interviews.
+
+Leave out anything that doesn't change the design. If it doesn't matter that Anna loves jazz, delete it.
+
+### How many
+
+Few enough to remember: often three to five. Choose one to design for first. If you try to please all of them on each screen, you please nobody.
+
+### Watch out
+
+* **Guesses dressed up as facts.** A persona made in a meeting is called a proto persona. It's fine as a start, if you label it and check it later.
+* **Stereotypes.** Age, gender and a photo invite lazy guesses. Behaviour tells you more.
+* **The drawer.** A persona nobody uses is a waste. Use its name when you make decisions.
+
+### An example
+
+A banking team talks to 15 people. Two patterns appear. "Ravi" checks his balance five times a day, because money is tight. "Helen" opens the app once a month and forgets how it works. The team stops arguing about "the user" and asks, "Is this for Ravi or Helen?"
+
+### In an interview
+
+Say how many people you spoke to and how the groups showed up. Then give one decision that went a different way because of the persona.
+
+### Related terms
 
 * [Job Stories](/job-stories)
 * [User Stories](/user-stories)
 * [User Journey](/user-journey)
 
-#### Resources
+### Resources
 
-* 📃 [7 core ideas about personas and the user experience](https://measuringu.com/personas-ux/) - Measuring usability
-* 📃 [Personas (user experience)](https://en.wikipedia.org/wiki/Persona_(user_experience)) - Wikipedia
-* 📘 [Undercover User Experience Design (Voices That Matter)](https://www.amazon.co.uk/Undercover-Experience-Design-Voices-Matter-ebook/dp/B0045JKJ7G) - Cennydd Bowles. James Box
+* [Personas Make Users Memorable](https://www.nngroup.com/articles/persona/), Nielsen Norman Group
+* [3 Persona Types](https://www.nngroup.com/articles/persona-types/), Nielsen Norman Group
+* [Why Personas Fail](https://www.nngroup.com/articles/why-personas-fail/), Nielsen Norman Group
+* [Persona (user experience)](https://en.wikipedia.org/wiki/Persona_(user_experience)), Wikipedia

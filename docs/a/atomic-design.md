@@ -2,42 +2,55 @@
 id: atomic-design
 slug: /atomic-design
 title: Atomic Design
+seoTitle: "Atomic Design: The Five Levels with Examples"
 tags:
   - UI & Visual Design
   - Information Architecture
-description: "A methodology for designing interfaces by designing elements and their combinations rather than pages"
+summary: "Build screens from small parts that join into bigger and bigger ones"
+description: "Atomic Design builds interfaces from small parts: atoms, molecules, organisms, templates and pages. See what each level means, with one simple example."
 situations:
   - "Break an interface into small parts"
   - "How to organise components"
 ---
 
-#### Define
+### What it means
 
-**A methodology for designing interfaces by designing elements and their combinations rather than pages**
+Don't design page by page. Design the parts, and let pages come from putting the parts together. Change a part once, and it changes everywhere.
 
-Introduced by Brad Frost in 2013, Atomic Design is an approach to designing interfaces by creating systems of components instead of pages. It involves designing small, standalone, reusable elements and combining them to create the whole. This enables rapid production of scalable and consistent interfaces that are easier to maintain.
+### The five levels
 
-In Atomic Design, there are five components of an interface:
+* **Atoms:** the smallest parts, such as a label, a box to type in or a button.
+* **Molecules:** a few atoms doing one job. A label, a box and a button make a search form.
+* **Organisms:** bigger sections, such as a page header with a logo, a menu and that search form.
+* **Templates:** the layout of a page, with gaps where the content will go.
+* **Pages:** templates with real content in them. This is where you find out if it works.
 
-* Atoms: the smallest, most basic building blocks, that can't be broken down (e.g. buttons, input fields, checkboxes, links). They can also be abstract (e.g. colors, fonts).
-* Molecules: bonded atoms that function as a unit (e.g. an input field and button can combine to create a search box). Molecules can be simple or complex, built for reuse or one-off use.
-* Organisms: groups of similar or different molecules (and possibly atoms) joined to form a distinct section of an interface (e.g. a page header can be formed from a logo, navigation and search box).
-* Templates: organisms combined together to form pages. They are client facing and begin to demonstrate the page layout and flow.
-* Pages: specific instances of templates. They test how the templates work with real content, enabling designers to go back to modify the molecules, organisms, and templates if required.
+### Where it comes from
 
-#### In Practice & Interviews
+Brad Frost introduced it in 2013, borrowing the words from chemistry. His book is free to read online.
 
-* **Example:** Combining a text label + input + error message (atoms) into a Form Field (molecule), which pairs with a Submit button inside a Checkout Form (organism).
-* **In an interview:** Connect Atomic Design to modern Design Systems and component libraries (like Figma variants + React components) to show how you collaborate with frontend engineers.
+### Watch out
 
-#### Related Terms
+It's a way of thinking, not a list of steps. You don't finish all the atoms before you start on a page. You move back and forth between the parts and the whole.
+
+Don't lose an afternoon arguing about whether something is a molecule or an organism, either. Many teams just say "small parts", "big parts" and "pages", and it works fine.
+
+### An example
+
+A shop shows prices in its list, on the product page and in the cart. They're all one small "price" part. When the team adds the old price with a line through it, they change it once and all three places are right.
+
+### In an interview
+
+Use one part of a real product and follow it from atom to page. Then say how it helped your team, such as fewer odd copies or quicker changes.
+
+### Related terms
 
 * [Pattern Library](/pattern-library)
 * [Design Pattern](/design-pattern)
 * [Modular Scale](/modular-scale)
 
-#### Resources
+### Resources
 
-* 📃 [An introduction into Atomic Design, a super-clean way to style web applications](https://www.dev-metal.com/introduction-atomic-design) - Dev Metal
-* 📃 [Atomic Design](https://bradfrost.com/blog/post/atomic-web-design/) - Brad Frost
-* 📃 [The "Other" Interface: Atomic Design With Sass](https://www.smashingmagazine.com/2013/08/other-interface-atomic-design-sass/) - Robin Rendle
+* [Atomic Design](https://atomicdesign.bradfrost.com/), Brad Frost's free book
+* [Atomic Design Methodology](https://atomicdesign.bradfrost.com/chapter-2/), the chapter on the five levels
+* [Atomic Design](https://bradfrost.com/blog/post/atomic-web-design/), the first article

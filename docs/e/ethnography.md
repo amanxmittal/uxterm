@@ -2,37 +2,57 @@
 id: ethnography
 slug: /ethnography
 title: Ethnography
+seoTitle: "Ethnography in UX Research: How to Do a Small Study"
 tags:
   - User Research
-description: "A qualitative research method where behaviour is observed in its natural setting"
+summary: "Learn about people by watching them in their own place, doing real things"
+description: "Ethnography means learning about people by watching them in their own homes or workplaces. See what it shows that interviews miss, and how to do a small version."
 situations:
+  - "Plan a field study or contextual inquiry"
   - "Watch people in their real home or workplace"
   - "See how people really behave, not what they say"
 ---
 
-#### Define
+### What it means
 
-**A qualitative research method where behaviour is observed in its natural setting**
+Ask people how they cook, and they'll tell you the recipe. Stand in their kitchen, and you'll see the phone leaning on the sugar jar, with flour on the screen. Ethnography is about going there to see.
 
-Ethnography is a practice that emphasizes the detailed observation of people in naturally occurring settings. It originated in anthropology, with researchers studying a culture by spending long periods of time within it.
+People don't lie in interviews. They just don't notice their own habits, or think they're too small to mention.
 
-In user experience terms, ethnography is when researchers observe and/or interact with users in areas of their everyday lives. This contrasts with interview-based research which is usually more time limited, takes place outside the user's environment and is limited to a specific discussion format.
+### Where it comes from
 
-Ethnography enables researchers to go beyond demographics and gather rich data about users' lifestyles, attitudes, motivations and context that couldn't be achieved through other methods.
+It began in anthropology, where researchers live with a community for months or years. Design teams borrow the idea and make it much shorter, often a few hours or days. Those shorter visits are usually called field studies or contextual inquiry.
 
-#### In Practice & Interviews
+### How to do a small one
 
-* **Example:** Shadowing warehouse workers during a 2-hour shift to see how gloves, dim lighting, and loud scanners shape how they actually hold and tap a handheld inventory tablet.
-* **In an interview:** Highlight why contextual observation beats self-reported surveys: people omit workarounds and sticky notes when interviewed in a conference room.
+* Go where the thing really happens, at the normal time.
+* Ask people to do what they'd do anyway. Then be quiet.
+* Look for workarounds: sticky notes, lists, a second phone.
+* Ask, "Can you show me?" more often than "Why?"
+* Write down what you saw apart from what you think it means.
 
-#### Related Terms
+### Watch out
+
+People act differently when they're watched, so stay long enough for them to forget you. Ask permission, say what you'll record, and stop when they want you to.
+
+A few visits show you what happens and why. They can't tell you how common it is.
+
+### An example
+
+A team makes an app for delivery riders. In the office, it works well. On the road, they see riders in gloves, in the rain, with one hand free. They make the buttons bigger and read the next address aloud. No survey had mentioned gloves.
+
+### In an interview
+
+Tell one thing you saw that nobody had told you, and what changed because of it. That's the whole case for the method.
+
+### Related terms
 
 * [User Testing](/user-testing)
 * [Personas](/personas)
 * [User Journey](/user-journey)
 
-#### Resources
+### Resources
 
-* 📃 [Ethnography in UX](https://www.uxmatters.com/mt/archives/2010/06/ethnography-in-ux.php) - UX Matters
-* 📘 [Ethnography: Principles in Practice](https://www.amazon.co.uk/Ethnography-Principles-Practice-Martyn-Hammersley/dp/0415396050) - Martyn Hammersley
-* 📃 [Making the Most of Ethnographic Research](https://uxmag.com/articles/making-the-most-of-ethnographic-research) - UX Magazine
+* [Field Studies](https://www.nngroup.com/articles/field-studies/), Nielsen Norman Group
+* [Contextual Inquiry](https://www.nngroup.com/articles/contextual-inquiry/), Nielsen Norman Group
+* [Contextual research and observation](https://www.gov.uk/service-manual/user-research/contextual-research-and-observation), GOV.UK Service Manual

@@ -2,45 +2,56 @@
 id: cognitive-bias
 slug: /cognitive-bias
 title: Cognitive Bias
+seoTitle: "Cognitive Bias in UX: Types and Examples"
 tags:
   - UX Laws & Psychology
   - Accessibility & Ethics
-description: "The inherent thinking errors that people make when processing information"
+summary: "A mental shortcut that pushes our judgment in a predictable wrong direction"
+description: "A cognitive bias is a mental shortcut that bends our judgment in a predictable way. See the biases that matter most in UX, in users and in your own research."
 situations:
   - "Why do people make irrational decisions"
   - "My own opinions affect the research"
 ---
 
-#### Define
+### What it means
 
-**The inherent thinking errors that people make when processing information**
+We can't think carefully about everything, so our minds take shortcuts. Shortcuts are usually helpful. When one leads many people to the same kind of mistake, it's called a cognitive bias.
 
-Cognitive biases are flaws in judgement that shape how we perceive the world and how we behave. Some are so common you can use them to ensure your website achieves its goals.
+Being clever doesn't protect you. Designers and researchers have biases too.
 
-For example:
+### Where it comes from
 
-* **The bandwagon effect** is the tendency to do things because many other people do. It's why it's often recommended to state the number of customers you have or say how many people liked your content.
+Amos Tversky and Daniel Kahneman introduced the idea in 1972. Their experiments showed that people's judgments go wrong in regular patterns, not at random.
 
-* **Anchoring** is the tendency to over-rely on the first piece of information we receive when making decisions. You can define the anchor to your advantage (e.g. by saying a product 'was ₹100, now ₹80' you make ₹80 appear good value).
+### Biases to know in UX
 
-* **Loss aversion** is the tendency to overvalue losses and undervalue gains. This can be used to prompt user action with scarcity (e.g. 'only 2 left in stock') and time-limited offers.
+* **[Anchoring](/anchoring):** the first number we see pulls our judgment towards it.
+* **[Social proof](/social-proof):** when we're unsure, we copy others.
+* **Loss aversion:** losing something usually hurts more than gaining the same thing feels good.
+* **Confirmation bias:** we notice what agrees with us and miss what doesn't.
+* **Endowment effect:** we value a thing more once it's ours.
+* **Decoy effect:** adding a poor third option makes one of the other two look better.
 
-* **The decoy effect** gives people a third product option so that they'll choose the higher priced of two other options. The preferred option goes from being the expensive option to the one that's best value.
+### Watch out
 
-* **The endowment effect** is the tendency for people to demand much more to give up an object than they would be willing to pay to acquire it. It's the reason why free trials are often so effective.
+Knowing about a bias doesn't give you permission to use it against people. Fake scarcity and hidden costs work through biases as well, and they are [dark patterns](/dark-patterns).
 
-#### In Practice & Interviews
+### An example
 
-* **Example:** Confirmation bias leading a researcher to ask leading interview questions like 'Don't you love how fast this new dashboard is?' instead of observing neutral task behavior.
-* **In an interview:** Show self-awareness: discuss both how biases affect users (anchoring, social proof) and how researchers guard against interviewer/confirmation bias during studies.
+A researcher asks, "How useful was the new dashboard?" The question already assumes it was useful, so people politely agree. "Tell me about the last time you used the dashboard" gets a more honest answer.
 
-#### Related Terms
+### In an interview
+
+Talk about your own bias first. Describe how you guard against it: neutral questions, a second person reading the notes, and deciding what would prove you wrong before the study starts.
+
+### Related terms
 
 * [Anchoring](/anchoring)
 * [Social Proof](/social-proof)
 * [Dark Patterns](/dark-patterns)
 
-#### Resources
+### Resources
 
-* 📃 [Cognitive Bias](https://en.wikipedia.org/wiki/Cognitive_bias) - Wikipedia
-* 📃 [Neuro-marketing Web Design: 15 Ways to Connect With Visitors' Brains](https://www.orbitmedia.com/blog/neuromarketing-web-design/) - Web Designer Depot
+* [Confirmation Bias in UX](https://www.nngroup.com/articles/confirmation-bias-ux/), Nielsen Norman Group
+* [Prospect Theory and Loss Aversion](https://www.nngroup.com/articles/prospect-theory/), Nielsen Norman Group
+* [Cognitive bias](https://en.wikipedia.org/wiki/Cognitive_bias), Wikipedia

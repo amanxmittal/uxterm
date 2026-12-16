@@ -2,34 +2,53 @@
 id: mapping
 slug: /mapping
 title: Mapping
+seoTitle: "Mapping in UX Design: Meaning and Examples"
 tags:
   - UI & Visual Design
   - UX Laws & Psychology
-description: "The implied relationships between controls and their effects"
+summary: "How clearly a control matches the thing it changes"
+description: "Mapping is the link between a control and what it does. Learn why some switches and stove knobs confuse people, and how to make controls that need no explanation."
 situations:
   - "Which switch controls which light"
   - "Controls don't match what they do"
 ---
 
-#### Define
+### What it means
 
-**The implied relationships between controls and their effects**
+You want to turn on one of four stove burners. The knobs are in a row and the burners are in a square. Which knob is it? If you have to stop and look, the mapping is poor.
 
-Mapping implies the nature of the relationship between a control and the effect it will have when interacted with. If the actual effect of the control matches what the user expected, then the control has good mapping.
+Mapping is natural when the controls are laid out like the things they control, or move the way the things move. Push up for louder. Turn right to go right.
 
-For example, when a button for moving left in a series of images is aligned to the left of the current image, its placement implies how it will behave; it would be mapped well. If, on the other hand, the button was centred beneath the image, its placement would be ambiguous; it would not be mapped well.
+### Where it comes from
 
-#### In Practice & Interviews
+Don Norman made the stove example famous in *The Design of Everyday Things*.
 
-* **Example:** Laying out stove knobs in the exact 2×2 spatial grid as the burners they control—or placing 'Previous' on the left and 'Next' on the right.
-* **In an interview:** Use natural mapping to explain layout decisions in forms, media players, and multi-panel interfaces without needing extra instructional labels.
+### How to use it
 
-#### Related Terms
+* Put controls next to what they change.
+* Arrange them in the same order or shape as the real things.
+* Match the direction: up for more, down for less.
+* Put "Back" on the side people think of as back.
+
+### Watch out
+
+Some mappings are habits, not nature. In languages that read from right to left, such as Arabic and Urdu, "next" points to the left. Test with people who read that way.
+
+### An example
+
+A meeting room has six light switches in a row, and people press them all to find the right one. A small plan of the room, with each switch in the place of its light, ends the guessing.
+
+### In an interview
+
+The stove example takes ten seconds to tell and everyone understands it. Follow it with a screen of your own, where moving a control closer to its result removed the need for a label.
+
+### Related terms
 
 * [Affordance](/affordance)
 * [Constraint](/constraint)
 * [Mental/Conceptual Model](/mental-conceptual-model)
 
-#### Resources
+### Resources
 
-* 📃 [Natural Mapping](https://en.wikipedia.org/wiki/Natural_mapping_(interface_design)) - Wikipedia
+* [Natural Mappings and Stimulus-Response Compatibility](https://www.nngroup.com/articles/natural-mappings/), Nielsen Norman Group
+* [Natural mapping](https://en.wikipedia.org/wiki/Natural_mapping_(interface_design)), Wikipedia

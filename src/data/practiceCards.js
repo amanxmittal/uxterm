@@ -9,7 +9,7 @@ export const PRACTICE_CARDS = [
   card('anchoring', ['social-proof', 'reciprocity'], 'A shop shows you a $900 jacket first. After that, $400 feels cheap.', 'The first number pulls your idea of a fair price towards it.'),
   card('social-proof', ['anchoring', 'reciprocity'], 'Two restaurants stand side by side. Everyone joins the one that is already full.', 'When we’re unsure, we copy what other people do.'),
   card('reciprocity', ['social-proof', 'millers-law'], 'A bakery hands you a free sample. You buy a cake you hadn’t planned to.', 'When someone gives us something, we want to give something back.'),
-  card('peak-end-rule', ['satisficing', 'millers-law'], 'A trip goes well for five days, then the airline loses your bag on the way home. You remember the whole trip as terrible.', 'We judge an experience by its strongest moment and its ending.'),
+  card('peak-end-rule', ['satisficing', 'millers-law'], 'A dinner is lovely for two hours. Then the waiter is rude about the bill, and you remember the whole evening as awful.', 'We judge an experience by its strongest moment and its ending.'),
   card('chunking', ['hicks-law', 'leading'], 'A 16-digit card number is printed in four groups of four, so it’s easier to read and check.', 'Small groups are easier to take in than one long string.'),
   card('millers-law', ['fitts-law', 'satisficing'], 'Someone reads you a 12-digit number once. By the time you find a pen, half of it is gone.', 'We can only hold a few things in short-term memory at once.'),
   card('cognitive-load', ['mapping', 'aesthetic-usability-effect'], 'One screen asks you to compare five plans, remember a code and convert a currency. You give up.', 'It asks your mind to do too much at the same time.'),

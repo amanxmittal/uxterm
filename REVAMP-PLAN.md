@@ -33,7 +33,7 @@ Rules that keep it clear:
 | Topics signpost, seven lanes and Practice | Built |
 | Header, footer, search dialog | Built, recolours per page |
 | Standard term page (95 terms) | Built, one colour per topic |
-| Text | Most long paragraphs are still word for word from UX Companion |
+| Text | All 100 terms rewritten in plain words and fact-checked. A word-for-word check finds no copied UX Companion sentences |
 | Live site | Still the March 2025 version |
 
 ## Phase 1: Foundation (done)
@@ -79,29 +79,41 @@ Each one uses a different kind of action, to prove the system isn't one trick re
 
 Run this alongside phases 2 to 4, one topic at a time.
 
-- [ ] Rewrite all copied text in your own words. Start with the five worlds, then the most searched terms.
-- [ ] Check each claim against its original source, and link it.
-- [ ] Give every term: a one-sentence answer, a real example, when it doesn't apply, and an interview answer.
+- [x] Rewrite all copied text in your own words. Start with the five worlds, then the most searched terms.
+- [x] Check each claim against its original source, and link it.
+- [x] Give every term: a one-sentence answer, a real example, when it doesn't apply, and an interview answer.
 - [ ] Merge or cut weak entries. 100 is not a target. UX Versus UI and User Experience overlap, as do Web Accessibility and Inclusive Design.
 - [ ] Add your own examples from public services such as DigiLocker, where you are allowed to share them. No other glossary has these.
 
 | Topic | Terms |
 |---|---|
-| UX Laws & Psychology | 24 |
-| UI & Visual Design | 31 |
-| Product Strategy | 12 |
-| User Research | 11 |
-| Information Architecture | 10 |
-| Testing & Validation | 8 |
-| Accessibility & Ethics | 4 |
+| UX Laws & Psychology | 24, done |
+| UI & Visual Design | 31, done |
+| Product Strategy | 12, done |
+| User Research | 11, done |
+| Information Architecture | 10, done |
+| Testing & Validation | 8, done |
+| Accessibility & Ethics | 4, done |
+
+**How a rewritten term is laid out:** `summary` (the one-line answer), `description` (about 150 characters, for search results), then the sections "What it means", "Where it comes from", "How to use it", "Watch out", "An example", "In an interview", "Related terms" and "Resources". The page shows any other `###` section too, in order. Link free sources, not shops.
+
+**Mistakes corrected in the laws:** reciprocity is a gift before any request, not a trade for an email address; the peak-end rule is about memory, not expert reviews; Fogg's three parts must meet at one moment, they don't add up; continuity means we follow smooth lines; Ockham never wrote his famous line; Miller's seven is about memory, not menu length.
+
+**Mistakes corrected in UI & Visual Design:** Skeuomorphism was misspelt in its own title (the address `/skeumorphism` is unchanged); WCAG AA doesn't ask for a line height of 1.5, it asks that nothing breaks when a reader sets it; Don Norman describes four kinds of constraint, not two; colours don't mean the same thing everywhere; readability is about words as well as layout; adaptive design has two meanings; the five screen states are called the UI stack.
+
+**Mistakes corrected in Product Strategy and User Research:** *The Design of Everyday Things* is from 1988 (the 1986 book was *User Centered System Design*); 80 and 20 are not exact and needn't add up to 100; people have more ideas alone than in a brainstorming group; MVP was coined by Frank Robinson and made famous by Eric Ries; the fictional committee argued longer about the shed because hardly anyone understood the reactor.
+
+**Mistakes corrected in the last three topics:** surveys, card sorting and A/B tests aren't kinds of user testing; "five users" is for finding problems, not measuring them, and is per group of users; WCAG 2.2's focus appearance rule is the strictest level (AAA), not the usual one; an unchecked sales story about Tesco was removed; legal notes on dark patterns and privacy now have sources.
 
 ## Phase 6: Being found
 
-- [ ] A share image (PNG) for every term. The current one is an SVG, which most social apps don't show.
-- [ ] Permanent (301) redirects for the old `/h/hicks-law` style links. Today they are page refreshes.
-- [ ] Page titles that match what people type, for example "Hick's Law: meaning, formula and examples".
-- [ ] Links between related terms inside the text.
-- [ ] Set up Google Search Console and simple, cookie-free analytics.
+- [x] A share image (PNG) for every page, drawn at build time in the page's own paints (`src/lib/shareImage.js`). New terms get one automatically.
+- [x] Permanent (301) redirects for the old `/h/hicks-law` style links, written to `dist/_redirects` by `astro.config.mjs`. Tested with Netlify's own matching code.
+- [x] Pages are built as `/hicks-law.html`, so Netlify serves `/hicks-law` without adding a slash. A "page not found" page was added.
+- [x] Page titles that match what people type (`seoTitle` in each term's file).
+- [x] Links between related terms inside the text, where a term is clearly named.
+- [ ] Set up Google Search Console and simple, cookie-free analytics. A Google verification file is already in `public/`, so the site may be registered.
+- [ ] Remove or redirect the second public copy at `uxterm.vercel.app`, so it doesn't compete with the real address.
 
 **What to expect:** Nielsen Norman Group, Laws of UX and Wikipedia have years of links behind them. Nobody can promise the top spot, and new pages usually take months to climb. The realistic way in is smaller searches ("Hick's Law example", "Hick's Law vs Miller's Law") and interactive pages that people choose to link to.
 
@@ -110,7 +122,7 @@ Run this alongside phases 2 to 4, one topic at a time.
 - [ ] Lighthouse on phone: 95+ for performance, 100 for accessibility.
 - [ ] Try it on a real iPhone and a low-cost Android phone, with a screen reader, and with reduced motion on.
 - [ ] No copied text on any published page.
-- [ ] Merge to `main`, watch the Netlify deploy, test the old links.
+- [ ] Merge to `main`, watch the Netlify deploy, test the old links. Also check that `/hicks-law` opens without a slash being added, and paste a link into a chat to see its picture.
 - [ ] Submit to Awwwards, CSS Design Awards and Godly.
 
 **Don't launch earlier.** Pushing `main` may replace the live site, and a half-changed site makes a weak first impression.

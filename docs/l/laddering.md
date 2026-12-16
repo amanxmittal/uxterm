@@ -2,43 +2,61 @@
 id: laddering
 slug: /laddering
 title: Laddering
+seoTitle: "Laddering Interviews: Ask Why, with an Example"
 tags:
   - User Research
-description: "A one-to-one interview technique to uncover the underlying reason behind a user's behaviour or decision"
+summary: "Keep gently asking why, until you reach what really matters to someone"
+description: "Laddering is an interview method: ask why a few times to get from what people like to what they value. Learn how to do it gently, with a full example."
 situations:
+  - "The five whys (5 whys)"
   - "Find the real reason behind an answer"
   - "Keep asking why in an interview"
 ---
 
-#### Define
+### What it means
 
-**A one-to-one interview technique to uncover the underlying reason behind a user's behaviour or decision**
+The first answer is usually about a feature. "I like the dark mode." Ask why that matters, and the next answer goes deeper. After a few steps, you reach something the person really cares about. Each question is one rung of the ladder.
 
-Laddering is a technique that helps interviewers gain deeper insight into the behaviour and rationale behind the participant's decisions. It can also be used to extract more detailed responses from conservative participants.
+There are usually three levels:
 
-Interviewers often start with a simple, broad question. Listening closely to the participant's response, they would follow-up with another question to probe further. An example of this format would be:
+* **The feature:** what it has.
+* **The result:** what that does for me.
+* **The value:** why that matters in my life.
 
-Question: Why did you choose that pattern?
+### Where it comes from
 
-Answer: It was really simple.
+Psychologists started using it in the 1960s to understand what people believe. Later, Thomas Reynolds and Jonathan Gutman brought it to market research.
 
-Question: Why is a simple pattern important to you?
+### How to ask without annoying people
 
-There are issues associated with this technique. As interviewers probe deeper, their questions can become more personal for the participant. If they are uncomfortable, participants could answer untruthfully to divert the focus elsewhere, or avoid the question completely. Alternatively, participants may genuinely not know the answer to a question.
+"Why? Why? Why?" sounds like a police interview. Try these:
 
-#### In Practice & Interviews
+* "What does that help you do?"
+* "Tell me about the last time that mattered."
+* "What would happen if you couldn't?"
 
-* **Example:** When a user says 'I want dark mode', asking 'Why does that matter when you use the app?' → 'My eyes hurt at night' → 'I review reports in bed before sleep'—uncovering deeper context.
-* **In an interview:** Use Laddering to demonstrate strong interviewing skills: moving past surface feature requests ('means') to underlying motivations and emotional values ('ends').
+Leave a silence after the answer. People often fill it with the most useful part.
 
-#### Related Terms
+### Watch out
+
+People don't always know why. If you push, they'll invent a reason to be helpful. Stop when the answers start going in circles, or when it gets too personal.
+
+### An example
+
+Someone asks for a dark mode. The researcher asks what that would help with. "I use the app in bed, and it's too bright." And what are they doing at that time? "Checking that tomorrow's shifts are covered. If they aren't, I can't sleep." So the real need is to go to bed without worrying, and an evening message saying "All shifts are covered" would help more than dark mode.
+
+### In an interview
+
+Use a short ladder like that one from your own research. Show the first answer and the last one, and what you designed because of the difference.
+
+### Related terms
 
 * [Ethnography](/ethnography)
 * [Job Stories](/job-stories)
 * [User Testing](/user-testing)
 
-#### Resources
+### Resources
 
-* 📃 [Laddering Questions: Drilling Down Deep and Moving Sideways in UX Research](https://www.interaction-design.org/literature/article/laddering-questions-drilling-down-deep-and-moving-sideways-in-ux-research) - Interaction Design Foundation
-* 📃 [Ladder Interview](https://en.wikipedia.org/wiki/Ladder_interview) - Wikipedia
-* 📃 [Laddering: A Research Interview Technique for Uncovering Core Values](https://www.uxmatters.com/mt/archives/2009/07/laddering-a-research-interview-technique-for-uncovering-core-values.php) - UX Matters
+* [Laddering Questions](https://www.interaction-design.org/literature/article/laddering-questions-drilling-down-deep-and-moving-sideways-in-ux-research), Interaction Design Foundation
+* [Laddering: A Research Interview Technique](https://www.uxmatters.com/mt/archives/2009/07/laddering-a-research-interview-technique-for-uncovering-core-values.php), UXmatters
+* [Ladder interview](https://en.wikipedia.org/wiki/Ladder_interview), Wikipedia

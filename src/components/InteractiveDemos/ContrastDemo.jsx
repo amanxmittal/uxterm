@@ -35,11 +35,11 @@ export default function ContrastDemo() {
   return (
     <div className={styles.demoBox}>
       <div className={styles.demoHeader}>
-        <span className={styles.demoTitle}>Interactive Demo: WCAG Color Contrast Checker</span>
+        <span className={styles.demoTitle}>Try it: can people read this?</span>
         <span className={styles.demoBadge}>WCAG 2.2</span>
       </div>
       <p className={styles.demoDesc}>
-        Adjust text and background colors to test whether a combination meets WCAG AA (4.5:1) or AAA (7.0:1) readability standards.
+        Change the two colours and see if the text still passes the contrast rules.
       </p>
       <div className={styles.controlsRow}>
         <label style={{ display: 'flex', alignItems: 'center', gap: 6, fontSize: 16 }}>
@@ -68,22 +68,22 @@ export default function ContrastDemo() {
             setBg('#FFFFFF');
           }}
         >
-          Test Brand Orange (#F16B0C)
+          Try orange on white
         </button>
       </div>
       <div className={styles.contrastPreview} style={{ color: fg, backgroundColor: bg }}>
         <div style={{ fontSize: 18, fontWeight: 700, marginBottom: 4 }}>
-          Sample Heading &amp; Interactive Label
+          Last bus leaves at 11:40
         </div>
         <div style={{ fontSize: 14 }}>
-          Normal body copy needs at least 4.5:1 contrast under WCAG AA to remain legible across screens and lighting conditions.
+          Could you read this on your phone in bright sun? Normal text needs a contrast of at least 4.5 to 1.
         </div>
       </div>
       <div className={styles.statsRow}>
-        <span>Contrast Ratio: <strong>{ratio.toFixed(2)}:1</strong></span>
-        <span>AA Normal (4.5:1): <strong>{passAA ? 'PASS' : 'FAIL'}</strong></span>
-        <span>AA Large (3.0:1): <strong>{passAALarge ? 'PASS' : 'FAIL'}</strong></span>
-        <span>AAA (7.0:1): <strong>{passAAA ? 'PASS' : 'FAIL'}</strong></span>
+        <span>Contrast: <strong>{ratio.toFixed(2)}:1</strong></span>
+        <span>Normal text (4.5:1): <strong>{passAA ? 'Pass' : 'Fail'}</strong></span>
+        <span>Large text (3:1): <strong>{passAALarge ? 'Pass' : 'Fail'}</strong></span>
+        <span>Strictest level (7:1): <strong>{passAAA ? 'Pass' : 'Fail'}</strong></span>
       </div>
     </div>
   );

@@ -2,6 +2,7 @@
 id: hicks-law
 slug: /hicks-law
 title: Hick's Law
+seoTitle: "Hick's Law: Meaning, Formula and Examples"
 tags:
   - UX Laws & Psychology
   - UI & Visual Design

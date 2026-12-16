@@ -2,46 +2,57 @@
 id: modular-scale
 slug: /modular-scale
 title: Modular Scale
+seoTitle: "Modular Type Scale: A Scale You Can Copy"
 tags:
   - UI & Visual Design
-description: "A series of numbers used to create consistency and rhythm"
+summary: "A set of sizes that grow by the same step, so they look right together"
+description: "A modular scale is a set of sizes made by multiplying by the same number each time. See how to build one for headings and text, with numbers you can copy."
 situations:
   - "Choose font sizes that go together"
   - "Heading sizes"
 ---
 
-#### Define
+### What it means
 
-**A series of numbers used to create consistency and rhythm**
+Choosing heading sizes by eye gives you 17, 19, 22, 23 and 30, and nobody remembers why. A modular scale gives you a rule: pick a starting size, then multiply by the same number each time.
 
-Modular scales are ratios that are used to determine the size of elements in a design. A harmonious scale ensures that sizes will be consistent and proportional. This makes the overall design more pleasing to the eye and easier to read.
+Because the steps grow evenly, the sizes look related, and each one is clearly different from the next.
 
-When applying a modular scale to the web, a base number is required. In typography, this is usually the value of the body text size. The base value is multiplied (or divided) by the ratio to find the next value above (or below), Continue finding new values sequentially, by multiplying (or dividing) using the ratio.
+### A scale you can copy
 
-For example (where body text size = 16px):
-16 * 1.618 = 25.888
-25.888 * 1.618 = 41.887
-41.887 * 1.618 = 67.773
+Start at 16 pixels and multiply by 1.25:
 
-#### In Practice & Interviews
+`16 → 20 → 25 → 31 → 39`
 
-* **Example:** Using a `1.25` (Major Third) type scale (`16px`, `20px`, `25px`, `31px`, `39px`) so heading hierarchy feels naturally harmonious across breakpoints.
-* **In an interview:** Mention how typographic scales translate directly into Design System tokens (`--font-size-sm/md/lg/xl`), reducing arbitrary one-off pixel values.
+Use 16 for text, 20 for small headings, and so on up to 39 for the page title.
 
-#### Related Terms
+### Which number to use
+
+* **1.125 to 1.2:** small steps. Good for apps and dashboards, with lots on the screen.
+* **1.25 to 1.333:** clear steps. Good for articles.
+* **1.5 and up:** big jumps. Good for posters and simple home pages.
+
+You'll often hear that the golden ratio, 1.618, is the most beautiful. There's no need for it. It grows so fast that you run out of useful sizes.
+
+### Watch out
+
+The scale suggests sizes, but your eyes decide. Round the numbers, and change one if it looks wrong. A big ratio that looks good on a laptop is often too much for a phone, so use a smaller one there.
+
+### An example
+
+A news site has 14 text sizes that grew over the years. The team moves to five sizes from one scale. Headings are easier to tell apart, and nobody argues about 22 or 23 any more.
+
+### In an interview
+
+Say how many sizes you ended up with and why you chose that ratio. Then mention that the sizes became named tokens, so designers and engineers use the same ones.
+
+### Related terms
 
 * [Leading](/leading)
 * [Legibility vs Readability](/legibility-vs-readability)
 * [Grid](/grid)
 
-#### Resources
+### Resources
 
-* 🧑‍💻 [Modular Scale](https://www.modularscale.com/) - Scott Kellum and Tim grown
-* 📃 [More Meaningful Typography](https://alistapart.com/article/more-meaningful-typography) - Tim Brown
-* 📘 [The Elements of Typographic style](https://www.amazon.co.uk/Elements-Typographic-Style-Robert-Bringhurst/dp/0881792063) - Robert Bringhurst
-
-Web Designer Depot
-
-Universal Principles of Design
-
-Lidwell, Holden and Butler
+* [More Meaningful Typography](https://alistapart.com/article/more-meaningful-typography), Tim Brown, A List Apart
+* [Modular Scale](https://www.modularscale.com/), a calculator by Scott Kellum and Tim Brown

@@ -2,38 +2,67 @@
 id: foggs-behaviour-model
 slug: /foggs-behaviour-model
 title: Fogg's Behaviour Model
+seoTitle: "Fogg Behavior Model (B=MAP): Meaning and Examples"
 tags:
   - UX Laws & Psychology
   - Product Strategy
-description: "Motivation, ability and a successful trigger are all necessary, in a single moment, before an action will be carried out"
+summary: "People act when they want to, they can, and something prompts them at that moment"
+description: "Fogg's Behaviour Model says people act when motivation, ability and a prompt meet at the same moment. Use B = MAP to find out why people aren't taking action."
 situations:
   - "People don't take action"
   - "How to get users to build a habit"
   - "Users want to but never do it"
 ---
 
-#### Define
+### What it means
 
-**Motivation, ability and a successful trigger are all necessary, in a single moment, before an action will be carried out**
+Three things must be there at the same moment:
 
-At its simplest, this model helps designers to identify what stops users from performing particular actions. Named for its developer BJ Fogg, it states that a lack of motivation, an inability to carry out the task, or the absence of a trigger can each be responsible. Each of the three elements has a collection of sub-components which can assist the designer in identifying the exact issue.
+* **Motivation:** the person wants to do it.
+* **Ability:** it's easy enough to do right now.
+* **Prompt:** something tells them to do it now.
 
-It is important to note that the model states all three elements must align simultaneously for the action to be taken.
+Take one away and nothing happens. The first two can make up for each other. People will do hard things they care about, and easy things they barely care about.
 
-#### In Practice & Interviews
+### The formula
 
-* **Example:** Sending a push notification ('Your language streak is 1 tap away!') right after dinner (Prompt) when motivation is moderate and the lesson takes 60 seconds (high Ability).
-* **In an interview:** Explain `B = MAP` (Behavior = Motivation × Ability × Prompt): when users drop off, increasing Ability (making the step simpler) usually beats trying to manufacture Motivation.
+`B = MAP`
 
-#### Related Terms
+Behaviour happens when Motivation, Ability and a Prompt come together.
+
+### Where it comes from
+
+BJ Fogg created the model at Stanford University. Older articles say "trigger", but Fogg now says "prompt".
+
+### How to use it
+
+When people don't act, check in this order:
+
+1. Did they notice a prompt?
+2. Was it easy enough to do at that moment?
+3. Do they want to do it at all?
+
+The first two are usually cheaper to fix than the third.
+
+### Watch out
+
+A prompt sent to someone who can't or won't act is just noise. Send enough of them and people turn off your notifications for good.
+
+### An example
+
+A language app sends a reminder at 8 pm, when you're usually on the sofa. The lesson takes one minute. You were only mildly interested, but it's easy and the timing is right, so you do it.
+
+### In an interview
+
+Take a real drop-off and work through the three parts in order. Interviewers like to hear that you made the step easier before you tried to persuade people harder.
+
+### Related terms
 
 * [Hook Model](/hook-model)
 * [Persuasive Design](/persuasive-design)
 * [Kairos](/kairos)
 
-#### Resources
+### Resources
 
-* 📃 [A Methodology for Designing Behavior Change](https://www.microassist.com/learning-dispatch/mlearncon-2012-bj-fogg-a-methodology-for-designing-behavior-change/) - MicroAssist
-* 📃 [BJ Fogg](https://en.wikipedia.org/wiki/B._J._Fogg) - Wikipedia
-* 📃 [BJ Fogg's Behavior Model ](https://www.behaviormodel.org/) - Behaviormodel.org
-* 📘 [Persuasive Technology: Using Computers to Change What We Think and Do](https://www.amazon.co.uk/Persuasive-Technology-Computers-Interactive-Technologies-ebook/dp/B000VO18UQ) -  BJ Fogg
+* [Fogg Behavior Model](https://www.behaviormodel.org/), BJ Fogg
+* [BJ Fogg](https://en.wikipedia.org/wiki/B._J._Fogg), Wikipedia

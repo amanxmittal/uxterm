@@ -2,38 +2,59 @@
 id: multivariate-testing
 slug: /multivariate-testing
 title: Multivariate Testing
+seoTitle: "Multivariate Testing vs A/B Testing"
 tags:
   - Testing & Validation
   - Product Strategy
-description: "Comparing complex multi-variable systems, especially for understanding market perceptions"
+summary: "Test several changes at once, to find the best mix"
+description: "Multivariate testing tries several changes at once to find the best mix. See how fast the versions add up, and when a simple A/B test is the better choice."
 situations:
   - "Test many changes at the same time"
   - "Test combinations of headline and image"
 ---
 
-#### Define
+### What it means
 
-**Comparing complex multi-variable systems, especially for understanding market perceptions**
+An [A/B test](/ab-testing) compares whole versions. A multivariate test changes several parts of one page and tries every mix of them. It tells you which mix wins, and how much each part matters.
 
-A process for comparing the effects of multiple components of a website in a live environment. This is essentially many comparison tests performed on one page at the same time.
+Sometimes two parts only work well together. A funny headline may need a funny picture. You'd miss that if you tested them one by one.
 
-A dynamic website can be used to serve up different versions of a page in equal proportions to visitors. The key is then to gather the statistics on how all the different elements performed and what each visitor went on to do after seeing the elements under test. With many variants this can be a complex statistical challenge.
+### The numbers grow fast
 
-Numerous factors impact customer behaviour; this process can be used to test alternative text, form layouts, images, background colors, and so on. Not all elements have the same impact, so by comparing results from different tests, it is possible to identify the combination of elements that consistently produces the most desirable effect. Carrying out multivariate testing on sites with low traffic can be time consuming as it then takes a considerable time to expose a significant number of people to each variation.
+* 2 headlines × 2 pictures = 4 versions
+* 2 headlines × 2 pictures × 2 buttons = 8 versions
+* 3 headlines × 3 pictures × 3 buttons = 27 versions
 
-#### In Practice & Interviews
+Your visitors are shared between all of them. With 27 versions, each one gets only a small slice, so the test takes far longer.
 
-* **Example:** Simultaneously testing 2 headlines × 2 hero images × 2 CTA button copies (8 combinations) on a high-traffic landing page to see which combination interacts best.
-* **In an interview:** Explain when NOT to use multivariate testing: low-traffic products won't reach statistical significance across many combinations—stick to A/B testing instead.
+### When to use it
 
-#### Related Terms
+Use it when the page has a lot of visitors, the design is mostly settled, and you want to polish a few parts.
+
+Use an A/B test when you have fewer visitors, or when you're comparing two very different ideas. For most teams, that's most of the time.
+
+### Watch out
+
+It can only find the best mix of the parts you gave it. If all three headlines are weak, you'll find the best weak headline.
+
+With many versions, one can also look like a winner by luck. Run the winner against the old page once more before you celebrate.
+
+### An example
+
+A travel site tests two photos and two headlines. The beach photo wins with "Rest for a week". The city photo wins with "See it all". On average, the two photos do equally well. If the team had only compared photos, they'd have seen no difference.
+
+### In an interview
+
+Knowing when not to use it is the best answer. Say how many visitors the page has, multiply the versions, and show why you'd choose a simpler test.
+
+### Related terms
 
 * [A/B Testing](/ab-testing)
 * [Data-Driven Design](/data-driven-design)
 * [User Testing](/user-testing)
 
-#### Resources
+### Resources
 
-* 📃 [Multivariate Testing 101: A Scientific Method Of Optimizing Design](https://www.smashingmagazine.com/2011/04/multivariate-testing-101-a-scientific-method-of-optimizing-design/) - Smashing Magazine
-* 📃 [Multivariate testing](https://en.wikipedia.org/wiki/Multivariate_testing) - Wikipedia
-* 📃 [What is Multivariate Testing?](https://www.optimizely.com/optimization-glossary/multivariate-testing/) - Optimizely
+* [Multivariate vs. A/B Testing](https://www.nngroup.com/articles/multivariate-testing/), Nielsen Norman Group
+* [Multivariate Testing 101](https://www.smashingmagazine.com/2011/04/multivariate-testing-101-a-scientific-method-of-optimizing-design/), Smashing Magazine
+* [Multivariate testing](https://www.optimizely.com/optimization-glossary/multivariate-testing/), Optimizely

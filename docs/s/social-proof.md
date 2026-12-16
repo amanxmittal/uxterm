@@ -2,55 +2,59 @@
 id: social-proof
 slug: /social-proof
 title: Social Proof
+seoTitle: "Social Proof in UX: Types and Examples"
 tags:
   - UX Laws & Psychology
   - Product Strategy
-description: "A persuasive phenomenon where a person's decision is based upon the observations of a group"
+summary: "When we're not sure what to do, we copy other people"
+description: "Social proof means people follow others when they're unsure. See the main types, such as reviews and numbers, and how to use them without losing trust."
 situations:
   - "Show reviews and ratings"
   - "Customers don't trust a new shop"
   - "Use testimonials"
 ---
 
-#### Define
+### What it means
 
-**A persuasive phenomenon where a person's decision is based upon the observations of a group** 
+In a new town, you choose the busy restaurant, not the empty one. You don't know the food, so you use other people as a clue. The less sure we are, and the more those people seem like us, the stronger the pull.
 
-This persuasive phenomenon describes how people can make decisions based on others' observations. Ultimately, this may mean they arrive at the same conclusion. The behaviour is fuelled by people's desire to act 'correctly' in any given situation. When unsure of the decision they should make, people often follow others who they perceive to have greater knowledge.
+### Where it comes from
 
-In essence, social proof can help sway people's decisions. But this mentality is more likely to occur for recognised peers. For example, their boss may be less persuasive than a colleague.
+Robert Cialdini gave it the name in his 1984 book *Influence*. An older experiment is often linked to it. In 1935, Muzafer Sherif asked people in a dark room how far a point of light moved. It didn't move at all, but in groups their answers drifted together.
 
-Social proof is one of the six principles of persuasion by Robert Cialdini. In a noted 1935 experiment by Muzafer Sherif, participants were asked to describe how they perceived the movement of stationary lights in a darkened room - both on their own and with a group. Sherif discovered participants consistently agreed with others in a group situation, relying on each other's outspoken observations for guidance.
+### Types you'll see
 
-As a persuasive marketing tactic, social proof has been employed in the physical world for a long time e.g. organisers creating seemingly unnecessary queues into shops/nightclubs. Especially since the rise of social media, it has also been used in the digital space.
+* **Reviews and ratings** from people who used it.
+* **Numbers,** such as "2,000 teams use this".
+* **Experts** or well-known names who recommend it.
+* **Friends** who already use it.
 
-There are five types of social proof (with examples):
+### How to use it
 
-* Expert - recommendations from a credible industry leader
-* Celebrity - endorsements from a well known public figure
-* User - testimonials/reviews/star ratings from current users
-* Wisdom of the crowds - numbers of users/social media followers of product/service
-* Wisdom of friends - a friend through social media mentions product/service.
+* Put it next to the decision, not on a page of its own.
+* Choose people who are like the visitor.
+* Be specific. "It cut our paperwork from two days to one hour" says more than "Great product!"
 
-Other examples include:
+### Watch out
 
-* Badges/Certifications
-* Media logos
-* Social media sharing
-* Featured clients of the product/service
+It works in reverse too. "0 reviews" or "3 followers" tells people to stay away, so leave small numbers out. Never invent reviews. It destroys trust, and a [US rule](https://www.federalregister.gov/documents/2024/08/22/2024-18519/trade-regulation-rule-on-the-use-of-consumer-reviews-and-testimonials) that took effect in October 2024 bans it.
 
-#### In Practice & Interviews
+### An example
 
-* **Example:** Showing verified buyer reviews with photos and '4.8 ★ from 1,240 reviews' next to a product's Add to Cart button to reduce purchase hesitation.
-* **In an interview:** Note authenticity: real, specific reviews (including balanced 3–4 star feedback) build more trust than generic testimonials or fake '20 people are viewing this' banners.
+A shop shows a rain jacket with 310 reviews. Some give three stars and say it runs small. The mixed reviews make the good ones believable, and they help people choose the right size.
 
-#### Related Terms
+### In an interview
+
+Say what people were unsure about, then which proof answered it. Add that you would show honest, mixed reviews, and that you'd test whether the proof helped.
+
+### Related terms
 
 * [Persuasive Design](/persuasive-design)
 * [Dark Patterns](/dark-patterns)
 * [Cognitive Bias](/cognitive-bias)
 
-#### Resources
+### Resources
 
-* 📃 [Social Proof in the User Experience](https://www.nngroup.com/articles/social-proof-ux/) - Jennifer Cardello
-* 📃 [The Science of Social Proof: 5 Types and the Psychology Behind Why They Work](https://buffer.com/resources/social-proof/) - Ed Hallen
+* [Social Proof in the User Experience](https://www.nngroup.com/articles/social-proof-ux/), Nielsen Norman Group
+* [Seven Principles of Persuasion](https://www.influenceatwork.com/7-principles-of-persuasion/), Robert Cialdini
+* [Social proof](https://en.wikipedia.org/wiki/Social_proof), Wikipedia

@@ -2,36 +2,53 @@
 id: ockhams-razor
 slug: /ockhams-razor
 title: Ockham's Razor
+seoTitle: "Occam's Razor in Design: Meaning and Examples"
 tags:
   - UX Laws & Psychology
   - UI & Visual Design
-description: "When choosing between two equivalent options, the simplest should be selected"
+summary: "When two designs work equally well, choose the simpler one"
+description: "Ockham's razor says that when two options work equally well, you should choose the simpler one. Learn where the idea comes from and when simpler is the wrong choice."
 situations:
+  - "Pick the simplest solution"
   - "Choose the simpler of two designs"
   - "Remove what isn't needed"
 ---
 
-#### Define
+### What it means
 
-**When choosing between two equivalent options, the simplest should be selected**
+Every part of a design has a cost. Someone has to build it, and everyone who uses it has to notice it. If a part isn't doing a job, take it out.
 
-Ockham's Razor is a principle which argues that simplicity should always be preferred to complexity. When choosing between two designs with the same function. the option which is simplest should be selected. It may also be described as choosing the option which makes fewer assumptions.
+The important words are "equally well". The razor helps you choose between designs that both solve the problem. It doesn't tell you to pick the one that does less.
 
-Like the 80/20 rule and signal-to- noise ratio, Ockham's Razor is often cited to argue for the removal of elements which are not immediately useful or relevant.
+### Where it comes from
 
-#### In Practice & Interviews
+It's named after William of Ockham, an English philosopher of the 14th century. He used the idea often, but he never wrote the famous line about not multiplying things "beyond necessity". That wording came from John Punch in 1639.
 
-* **Example:** Removing decorative gauges, redundant labels, and secondary borders from a fitness card so pace, distance, and heart rate stand out cleanly.
-* **In an interview:** Use Ockham's Razor alongside Signal-to-Noise Ratio to justify visual simplification: every element on screen should earn its pixels.
+### How to use it
 
-#### Related Terms
+* Remove one thing at a time and ask what breaks. If nothing does, leave it out.
+* Compare two versions that do the same job, and count the steps, words and controls.
+* When you find a bug or a drop in sales, check the simplest explanation first.
+
+### Watch out
+
+Simple to look at can be hard to use. Hiding labels or cutting a confirmation step makes a screen shorter, but people pay for it later.
+
+### An example
+
+A team has two designs for choosing a delivery time. One uses a calendar, a clock and a slider. The other lists the five times that are available. Both do the job, so they choose the list.
+
+### In an interview
+
+Show two versions of your own work that solved the same problem, and explain why you kept the simpler one. Say what you checked first, so it's clear that nothing useful was lost.
+
+### Related terms
 
 * [The KISS Principle](/the-kiss-principle)
 * [Signal-to-Noise Ratio](/signal-to-noise-ratio)
 * [Progressive Disclosure](/progressive-disclosure)
 
-#### Resources
+### Resources
 
-* 📃 [Occam's Razor: A Great Principle for Designers](https://www.webdesignerdepot.com/2010/07/occams-razor-a-great-principle-for-designers/) - Webdesigner Depot
-* 📃 [Ockham's Razor: Simply Sharp Design](https://www.codeproject.com/Articles/448764/Ockhams-Razor-Simply-Sharp-Design) - Code Project
-* 📘 [Visual explanations: Images and Quantities, Evidence and Narrative](https://www.amazon.co.uk/Visual-Explanations-Quantities-Evidence-Narrative/dp/0961392126) - Edward R. Tufte
+* [William of Ockham](https://plato.stanford.edu/entries/ockham/), Stanford Encyclopedia of Philosophy
+* [Occam's razor](https://en.wikipedia.org/wiki/Occam%27s_razor), Wikipedia

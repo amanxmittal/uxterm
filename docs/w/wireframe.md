@@ -2,39 +2,57 @@
 id: wireframe
 slug: /wireframe
 title: Wireframe
+seoTitle: "Wireframe vs Mockup vs Prototype: The Difference"
 tags:
   - UI & Visual Design
   - Information Architecture
-description: "The framework of a design without textures, colours, typography or graphics"
+summary: "A plain sketch of a screen that shows what goes where"
+description: "A wireframe is a plain sketch of a screen, without colours or pictures. Learn what to put in one, how it differs from a mockup and a prototype, and when to skip it."
 situations:
+  - "Wireframe or mockup"
   - "Plan a page layout before the visuals"
   - "Draw a simple skeleton of the screen"
 ---
 
-#### Define
+### What it means
 
-**The framework of a design without textures, colours, typography or graphics**
+A wireframe is the floor plan of a page. It shows what's on the screen, where it goes and what matters most. It leaves out colours, photos and fonts on purpose, so people talk about the plan and not the paint.
 
-A typical wireframe defines the overall layout, key elements and navigation of a design. It shows what goes where, providing a visual overview of how everything is organised and interlinked.
+### Wireframe, mockup or prototype?
 
-Wireframes are particularly useful in helping to arrange design elements in the best way, making sure that the original reason to develop a site can be achieved within the creative and other design parameters.
+* **Wireframe:** the plan. Boxes and words.
+* **Mockup:** the look. Real colours, type and pictures.
+* **Prototype:** something you can click, to try out how it works.
 
-They come in many forms - anything from a simple pencil drawing to a detailed software-generated overview. What they typically have in common is their focus on functionality, behaviour and priority of content, taking into account any user research.
+### How to make a good one
 
-#### In Practice & Interviews
+* Start on paper. Draw three or four quick versions before you choose one.
+* Use real headings and button labels. The words are part of the plan.
+* Add short notes about what happens when you press things.
+* Draw the phone version too.
 
-* **Example:** Sketching low-fidelity gray-box layouts of a dashboard to lock down navigation, content priority, and widget placement before picking brand colors or photography.
-* **In an interview:** Explain why low-fidelity wireframes save time: stakeholders critique layout and hierarchy instead of getting distracted by colors, fonts, or placeholder stock photos.
+### Watch out
 
-#### Related Terms
+Don't use "Lorem ipsum" filler text. Real names are longer, real lists can be empty, and you want to find that out now.
+
+If your team has ready-made parts, it can be quicker to skip this step and build a rough version straight away. A wireframe is for thinking. Nobody needs to polish it.
+
+### An example
+
+A hospital wants a new page for booking a visit. In an hour, the designer sketches three versions on paper. A nurse points out that the phone number should come first, because worried people prefer to call. Moving it takes ten seconds with a pencil.
+
+### In an interview
+
+Show the messy early sketches, not only the neat one. Explain what you learned from the versions you threw away.
+
+### Related terms
 
 * [Rapid Prototyping](/rapid-prototyping)
 * [Paper Prototyping](/paper-prototyping)
 * [Sitemap](/sitemap)
 
-#### Resources
+### Resources
 
-* 📃 [35 excellent wireframing resources](https://www.smashingmagazine.com/2009/09/35-excellent-wireframing-resources/) - Smashing magazine
-* 📃 [A beginners guide to wireframing](https://webdesign.tutsplus.com/articles/a-beginners-guide-to-wireframing--webdesign-7399) - Tuts+
-* 📘 [Smashing UX Design: Foundations for Designing Online User Experiences](https://www.amazon.co.uk/Smashing-Design-Foundations-Designing-Experiences/dp/0470666854) - Jesmond Allen, James Chudley
-* 📃 [Website wireframe](https://en.wikipedia.org/wiki/Website_wireframe) - Wikipedia
+* [How to Draw a Wireframe (Even if You Can't Draw)](https://www.nngroup.com/articles/draw-wireframe-even-if-you-cant-draw/), Nielsen Norman Group
+* [Wireflows](https://www.nngroup.com/articles/wireflows/), Nielsen Norman Group
+* [Website wireframe](https://en.wikipedia.org/wiki/Website_wireframe), Wikipedia

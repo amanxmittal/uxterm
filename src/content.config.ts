@@ -7,6 +7,8 @@ const terms = defineCollection({
     id: z.string(),
     slug: z.string(),
     title: z.string(),
+    /** Page title for search results, in the words people type. "| UX Terms" is added after it. */
+    seoTitle: z.string(),
     tags: z.array(z.string()).default([]),
     /** One-line answer shown on the page. Falls back to description. */
     summary: z.string().optional(),

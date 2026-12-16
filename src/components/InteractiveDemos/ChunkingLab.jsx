@@ -13,32 +13,33 @@ export default function ChunkingLab() {
   return (
     <div className={styles.demoBox}>
       <div className={styles.demoHeader}>
-        <span className={styles.demoTitle}>Interactive Lab: Unchunked vs. 4-Digit Memory Chunks</span>
-        <span className={styles.demoBadge}>Working Memory</span>
+        <span className={styles.demoTitle}>Try it: read this number aloud</span>
+        <span className={styles.demoBadge}>Memory</span>
       </div>
       <p className={styles.demoDesc}>
-        Compare reading 16 raw digits at once against grouping them into four predictable chunks. Your brain holds ~4 chunks far more reliably than 16 isolated digits.
+        Read it once, look away and say it back. Then split it into groups and try again.
       </p>
       <div className={styles.controlsRow}>
         <button
           type="button"
+          aria-pressed={!chunked}
           className={`${styles.btn} ${!chunked ? styles.btnActive : ''}`}
           onClick={() => setChunked(false)}
         >
-          16 Raw Digits
+          All together
         </button>
         <button
           type="button"
+          aria-pressed={chunked}
           className={`${styles.btn} ${chunked ? styles.btnActive : ''}`}
           onClick={() => setChunked(true)}
         >
-          4 Chunked Groups
+          In groups of four
         </button>
       </div>
       <div className={styles.monoDisplay}>{formatted}</div>
       <div className={styles.statsRow}>
-        <span>Cognitive units: <strong>{chunked ? '4 chunks' : '16 isolated digits'}</strong></span>
-        <span>Error tolerance: <strong>{chunked ? 'High (scannable)' : 'Low (adjacent swaps)'}</strong></span>
+        <span>You see: <strong>{chunked ? '4 groups' : '16 digits in a row'}</strong></span>
       </div>
     </div>
   );

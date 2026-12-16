@@ -2,41 +2,63 @@
 id: product-led-growth
 slug: /product-led-growth
 title: Product-Led Growth (PLG)
-summary: "A growth strategy where the product experience itself drives user acquisition, conversion, and expansion"
-description: A business and UX strategy where the product itself—through self-serve onboarding, free value, and viral loops—drives acquisition, retention, and expansion.
+seoTitle: "Product-Led Growth (PLG): What Design Can Do"
 tags:
   - Product Strategy
   - User Research
+summary: "The product wins its own customers, because people can try it before they pay"
+description: "Product-led growth means people try the product first, and its quality brings in customers. Learn how design affects it, what to measure, and when it doesn't fit."
 situations:
   - "Free trial or freemium"
   - "Let the product sell itself"
   - "Turn free users into paying customers"
 ---
 
-#### Define
+### What it means
 
-**A growth strategy where the product experience itself drives user acquisition, conversion, and expansion**
+In the old way, you talk to a salesperson, watch a demo and sign a contract. In product-led growth, you open the product and use it. If it helps, you stay, invite others and pay later.
 
-In a Product-Led Growth (PLG) model, prospective customers experience real value inside the product—via freemium tiers, free trials, interactive demos, or shareable artifacts—before ever speaking with sales.
+That gives design a big job. There's no salesperson to explain a confusing screen.
 
-Because users can evaluate and abandon self-serve software in minutes, UX directly drives revenue metrics:
+### Where it comes from
 
-* **Time to Value (TTV):** Reducing friction between signup and the user's first "aha!" moment.
-* **Self-Serve Onboarding:** Using contextual templates, sample data, and progressive disclosure instead of mandatory sales demos.
-* **Built-In Viral & Collaboration Loops:** Making sharing a document, prototype, or report naturally introduce new team members to the product (like Figma, Notion, or Loom).
+Blake Bartlett, at the investment firm OpenView, gave it the name in 2016. Products had worked this way before that, but now people had a word for it.
 
-#### In Practice & Interviews
+### What design can do
 
-* **Example:** Letting a new user create and share a board immediately using a pre-filled template—only asking for team invites or billing once they hit collaborative needs.
-* **In an interview:** Connect UX decisions directly to product metrics (activation rate, Time to Value, Day-7 retention) while guarding against pushy upgrade dark patterns.
+* **Get people to the first good moment fast.** Ask for little, and let them do something real.
+* **Help at the right time.** Give a hint when someone gets stuck, not a ten-step tour.
+* **Make sharing useful.** When you send someone a document, they see the product working.
+* **Be honest about paying.** Show the price, and ask when people reach a real limit.
 
-#### Related Terms
+### What to measure
+
+* How many new people reach that first good moment, and how long it takes.
+* How many come back after a week and after a month.
+
+Sign-ups alone tell you very little.
+
+### Watch out
+
+It doesn't suit everything. A hospital system or a costly tool for a whole company needs training and real conversations.
+
+Don't push people to pay with tricks, either. Hiding the "Cancel" button raises this month's number and loses next year's customers.
+
+### An example
+
+A tool for making invoices lets you create one before you sign up. You fill it in, see it looks good and want to send it. Only then does it ask for your email. You already know what you're getting.
+
+### In an interview
+
+Name the first good moment in your product, the steps that stood before it, and the ones you removed. Then give the number that changed.
+
+### Related terms
 
 * [Minimum Viable Product (MVP)](/minimum-viable-product)
 * [Lean UX](/lean-ux)
 * [Reciprocity](/reciprocity)
 
-#### Resources
+### Resources
 
-* 📃 [What is Product-Led Growth?](https://productled.com/blog/product-led-growth-definition) - ProductLed
-* 📃 [Product-Led Growth Glossary](https://www.pendo.io/glossary/product-led-growth/) - Pendo
+* [Product-Led Growth: what it means](https://productled.com/blog/product-led-growth-definition), ProductLed
+* [Inventing Product-Led Growth](https://openviewpartners.com/blog/inventing-product-led-growth/), OpenView

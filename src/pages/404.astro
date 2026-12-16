@@ -1,0 +1,91 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Signboard from '../components/Signboard.astro';
+import '../styles/street-world.scss';
+
+const places = [
+  { href: '/', label: 'Back to the street', note: 'All the terms, A to Z' },
+  { href: '/tags', label: 'Topics', note: 'Follow the question you have' },
+  { href: '/practice', label: 'Practice', note: 'A quick quiz, if you’re already here' },
+];
+---
+
+<BaseLayout
+  title="Page Not Found"
+  description="This page doesn't exist. Search for a UX term, or go back to the homepage."
+  canonicalPath="/404"
+  shareImage="home"
+  world="street"
+  noindex
+>
+  <main class="lost">
+    <Signboard title="No shop here" />
+    <p class="lost__line">This address doesn’t lead anywhere. The page may have moved, or the link may have a typing mistake.</p>
+    <button type="button" class="lost__search" data-open-search>Search for a term</button>
+    <ul>
+      {places.map(({ href, label, note }) => (
+        <li><a href={href}>{label}</a><span>{note}</span></li>
+      ))}
+    </ul>
+  </main>
+</BaseLayout>
+
+<style lang="scss">
+  .lost {
+    --sign-bg: var(--ink-primary);
+    --sign-ink: var(--surface-canvas);
+
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 24px clamp(16px, 3vw, 32px) clamp(56px, 7vw, 96px);
+    color: var(--ink-primary);
+    font-family: var(--font-site);
+    font-size: 19px;
+    line-height: 1.5;
+  }
+
+  .lost__line {
+    max-width: 24em;
+    margin: clamp(28px, 4vw, 48px) 0 28px;
+    font-size: clamp(24px, 2.6vw, 34px);
+    font-weight: 700;
+    line-height: 1.25;
+    text-wrap: pretty;
+  }
+
+  .lost__search {
+    min-height: 52px;
+    padding: 0 28px;
+    border: 0;
+    border-radius: 999px;
+    background-color: var(--ink-primary);
+    color: var(--surface-canvas);
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+  }
+
+  ul {
+    display: grid;
+    gap: 4px;
+    margin: 36px 0 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    column-gap: 14px;
+  }
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: inherit;
+    font-weight: 700;
+    text-underline-offset: 5px;
+  }
+</style>

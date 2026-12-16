@@ -2,41 +2,60 @@
 id: think-aloud-protocol
 slug: /think-aloud-protocol
 title: Think-Aloud Protocol
+seoTitle: "Think-Aloud Protocol: How to Run a Test"
 tags:
   - User Research
   - Testing & Validation
-description: "A method of gathering verbal data during usability testing"
+summary: "Ask people to say what they're thinking while they use your design"
+description: "Think-aloud means asking people to say what they're thinking while they use your design. Learn how to run it, what to say when they go quiet, and its limits."
 situations:
+  - "Run a usability test where people talk out loud"
   - "Ask people to say what they are thinking"
   - "What is the user thinking during a test"
 ---
 
-#### Define
+### What it means
 
-**A method of gathering verbal data during usability testing**
+You watch someone click the wrong link. Was the label unclear, or did they just slip? If they're talking, you know. "I'm looking for my bill, so... Documents? No. Maybe Account?"
 
-This technique asks participants to verbally describe everything they do, think, see, and experience while they take part in a usability test. 
+You hear what they expect, what confuses them, and the words they would use.
 
-Researchers can observe first-hand how tasks are completed, rather than just seeing the end result. It is important that observers simply take objective notes of everything users say and do, without interpreting or influencing them in any way. Using audio and video recording allows researchers to gain understanding of how and why participants reacted in certain circumstances.
+### Where it comes from
 
-There are two main approaches: capturing what is recorded during the task, and what is recorded after it.
+Clayton Lewis brought the method into [usability](/usability) work while he was at IBM. Jakob Nielsen has called it the number one usability tool.
 
-A slightly different method is the Talk-Aloud Protocol. Users only describe their actions, and do not offer an explanation. This can be more objective, as the users do not interpret their actions for the researcher, or justify their choices.
+### How to run it
 
-#### In Practice & Interviews
+1. Find a few people who are like your real users.
+2. Give them a real task: "You want to change your address."
+3. Say, "Please tell me what you're thinking as you go. We're testing the page, not you."
+4. Then stay quiet and take notes.
 
-* **Example:** Asking a participant in a usability session to narrate what they expect to happen before clicking 'Schedule', revealing that the label felt ambiguous.
-* **In an interview:** Mention moderator discipline: stay neutral, avoid rescuing participants too early, and watch for mismatches between what users *say* and what they actually *click*.
+When they go silent, say, "What are you thinking?" If they ask you for help, ask, "What would you do if I weren't here?"
 
-#### Related Terms
+### Watch out
+
+* Talking slows people down, so don't measure time in the same session.
+* People tidy up their thoughts to sound sensible. Trust what they *do* more than what they say.
+* Your face gives answers away. Don't nod, and don't look worried.
+
+If talking gets in the way, record the screen in silence. Afterwards, watch it together and ask about each step.
+
+### An example
+
+In a test of a train app, a man says, "Off-peak... is that the cheap one or the expensive one?" He picks the right ticket by luck. Without his words, the team would have counted it as a success. They change the label to "Cheaper, not valid before 9:30".
+
+### In an interview
+
+Quote one sentence that a person said in a session and tell what you changed because of it. Then mention one limit of the method.
+
+### Related terms
 
 * [User Testing](/user-testing)
 * [Heuristic Evaluation](/heuristic-evaluation)
 * [Eye Tracking](/eye-tracking)
 
-#### Resources
+### Resources
 
-* 📘 [Smashing UX Design: Foundations for Designing Online user Experiences](https://www.amazon.co.uk/Smashing-Design-Foundations-Designing-Experiences/dp/0470666854) - Jesmond Allen, James Chudley
-* 📃 [Think aloud protocol](https://en.wikipedia.org/wiki/Think_aloud_protocol) - Wikipedia
-* 📃 [Thinking Aloud: The #1 Usability Tool](https://www.nngroup.com/articles/thinking-aloud-the-1-usability-tool/) - Nielsen Norman Group
-* 📃 [Verbal Protocols](https://www.designcritique.net/podcasts/wordcast-verbal-protocols-thinking-aloud/) - Design Critique
+* [Thinking Aloud: The #1 Usability Tool](https://www.nngroup.com/articles/thinking-aloud-the-1-usability-tool/), Nielsen Norman Group
+* [Think aloud protocol](https://en.wikipedia.org/wiki/Think_aloud_protocol), Wikipedia

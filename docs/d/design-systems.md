@@ -2,6 +2,7 @@
 id: design-systems
 slug: /design-systems
 title: Design Systems & Design Tokens
+seoTitle: "What Is a Design System? Tokens, Parts and Cost"
 summary: "Make each part once, use it everywhere, and change it in one place"
 description: "A design system is a shared set of design tokens, reusable components and guidelines. Teams build products from the same parts, so one change can update every screen."
 tags:

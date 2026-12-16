@@ -2,39 +2,59 @@
 id: content-strategy
 slug: /content-strategy
 title: Content Strategy
+seoTitle: "Content Strategy in UX: What It Is and How to Start"
 tags:
   - Information Architecture
   - Product Strategy
-description: "The planning, creation, and management of content"
+summary: "Decide what to publish, who it's for, and who keeps it up to date"
+description: "Content strategy means deciding what to publish, who it's for and who keeps it up to date. See how to check old content, and how it differs from UX writing."
 situations:
+  - "Content audit"
   - "Who writes and updates the content"
   - "Our content is messy and out of date"
   - "Plan what to publish"
 ---
 
-#### Define
+### What it means
 
-**The planning, creation, and management of content**
+Most teams plan how to publish something. Few plan what happens next. Two years later, the site has four pages about refunds and they all say something different.
 
-Content strategy is a collective term for many tasks related to the management of a set of content for a website or similar system, particularly with regards to creation, delivery, and maintenance.
+Content strategy is the plan for the whole life of the content: why it exists, who writes it, who checks it, and when it gets removed.
 
-It is the role of a content strategist to ensure each piece of content is delivered in the most appropriate form (be it text, video, image, or other media) and that it is findable, readable, understandable, actionable, and shareable.
+### How it differs from the jobs next to it
 
-Though content strategy is related to information architecture, the latter is more concerned with categorisation and labelling of content.
+* [Information architecture](/information-architecture) decides where the content goes.
+* [UX writing](/ux-writing) chooses the words on the screen.
+* **Content strategy** decides what should exist at all, and who looks after it.
 
-#### In Practice & Interviews
+### How to start
 
-* **Example:** Auditing an onboarding flow's empty states, tooltips, and help articles so every screen uses consistent terminology ('Workspace' instead of alternating with 'Team' and 'Org').
-* **In an interview:** Clarify how Content Strategy complements IA: IA structures and labels the system, while Content Strategy plans what content exists, who owns it, and how it speaks to users.
+1. **List** what you have. A spreadsheet is fine.
+2. **Judge** each page. Does anyone need it? Is it correct?
+3. **Choose:** keep it, fix it, join it with another page, or delete it.
+4. **Name a person** who looks after each page. "The marketing team" isn't a person.
+5. **Set a date** to check it again.
 
-#### Related Terms
+### Watch out
+
+More content isn't better content. Every page you publish is a page someone has to keep correct.
+
+### An example
+
+A city council has 900 web pages. Most visitors need about 60 of them: bins, parking, school places. The team rewrites those 60, gives each one an owner, and takes down hundreds that nobody has opened in a year. People find answers faster because there's less in the way.
+
+### In an interview
+
+Talk about something you removed. Adding pages is easy to explain. Showing why one should go, and who you had to convince, shows judgement.
+
+### Related terms
 
 * [Information Architecture](/information-architecture)
 * [Cooperative Principle](/cooperative-principle)
 * [Searchability](/searchability)
 
-#### Resources
+### Resources
 
-* 📃 [Content Strategy](https://en.wikipedia.org/wiki/Content_strategy) - Wikipedia
-* 📃 [Content Strategy within the design process](https://www.ceros.com/blog/content-strategy-within-design-process/) - Web Designer Depot
-* 📘 [Content Strategy - Voices that matter](https://www.amazon.co.uk/Content-Strategy-Voices-That-Matter-ebook/dp/B00794SWOQ) - K. Halvorson, M. Rach
+* [The Discipline of Content Strategy](https://alistapart.com/article/thedisciplineofcontentstrategy/), Kristina Halvorson, A List Apart
+* [Content Strategy 101](https://www.nngroup.com/articles/content-strategy/), Nielsen Norman Group
+* [What is content design?](https://www.gov.uk/guidance/content-design/what-is-content-design), GOV.UK

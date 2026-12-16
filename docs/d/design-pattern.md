@@ -2,44 +2,53 @@
 id: design-pattern
 slug: /design-pattern
 title: Design Pattern
+seoTitle: "What Is a Design Pattern in UX? With Examples"
 tags:
   - UI & Visual Design
   - Information Architecture
-description: "A reusable solution to a frequently recurring design problem"
+summary: "A proven answer to a design problem that comes up again and again"
+description: "A design pattern is a proven answer to a common design problem, such as breadcrumbs or a date picker. Learn where patterns come from and when not to use one."
 situations:
   - "Has someone already solved this design problem"
   - "Standard solution for a common problem"
 ---
 
-#### Define
+### What it means
 
-**A reusable solution to a frequently recurring design problem**
+Someone has already solved most of the everyday problems you'll meet. How do people go back one level? How do they pick a date? How do they get through 500 results? The answers that keep working are called patterns.
 
-While working on a project, many encounter identical (or comparable) user experience problems that have already been 'solved'. These solutions are called design patterns. In most cases, they can be applied to solve issues quickly and effectively.
+A pattern isn't a ready-made piece you paste in. It describes a problem, an answer and when that answer fits. You still shape it for your product.
 
-As design patterns are applied widely across the web, users have become familiar with (and even expect) them. Design patterns can help users quickly adapt to an interface. Users can interact without much thought, from using a similar interface to complete the same task elsewhere.
+### Where it comes from
 
-It's important to note that design patterns are not a one- size-fits-all solution. They may need to be tailored to fit the user interface and user experience of specific projects. Examples of design patterns include:
+Christopher Alexander, an architect, wrote *A Pattern Language* in 1977 about towns and buildings. Software engineers borrowed the idea, and interface designers followed.
 
-* Navigational breadcrumbs
-* Pagination
-* Using five stars for ratings
-* Dragging and dropping elements into the interface, or within it
+### Why patterns help
 
-Common responses that achieve the opposite (negative!) effect are named anti-patterns.
+* People already know how they work, so there's less to learn.
+* You save your time for the problems that are special to your product.
+* Teams can say one name and mean the same thing.
 
-#### In Practice & Interviews
+### Watch out
 
-* **Example:** Using a standard breadcrumb trail (`Home > Electronics > Headphones`) on a deep e-commerce catalog so shoppers always know where they are and can jump up a level.
-* **In an interview:** Explain that design patterns leverage user familiarity (Jakob's Law): only invent a new interaction when an established pattern genuinely fails the user's goal.
+Popular doesn't mean right. Moving banners are everywhere, and many people skip them. Before you use a pattern, ask which problem it solves and if you have that problem.
 
-#### Related Terms
+### An example
+
+A furniture shop has rooms inside floors inside departments. Visitors land on a lamp and want to see more lamps. The team adds a line at the top, "Home, Lighting, Table lamps". It's a known pattern called breadcrumbs, and nobody needs to be taught how to use it.
+
+### In an interview
+
+Say that you start with a known pattern and leave it only for a good reason. Then tell the story of one time you did leave it, and what you learned from testing.
+
+### Related terms
 
 * [Pattern Library](/pattern-library)
 * [Anti-Pattern](/anti-pattern)
 * [Recognition over Recall](/recognition-over-recall)
 
-#### Resources
+### Resources
 
-* 🧑‍💻 [Design Patterns](https://ui-patterns.com/patterns) - UI Patterns
-* 📃 [Why UX design patterns work and how to use them](https://www.creativebloq.com/web-design/ux-design-patterns-work-91516961) - Creative Bloq
+* [UI Design Patterns Library](https://ui-patterns.com/patterns), UI Patterns
+* [Patterns](https://design-system.service.gov.uk/patterns/), GOV.UK Design System
+* [Design pattern](https://en.wikipedia.org/wiki/Design_pattern), Wikipedia

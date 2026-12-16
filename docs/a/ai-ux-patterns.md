@@ -2,42 +2,53 @@
 id: ai-ux-patterns
 slug: /ai-ux-patterns
 title: AI & LLM UX Patterns
-summary: "Interaction patterns designed to make AI-powered products transparent, controllable, and trustworthy"
-description: Interaction patterns for generative AI and machine learning products, covering trust, latency, transparency, and human-in-the-loop control.
+seoTitle: "AI UX Patterns: How to Design for LLMs"
 tags:
   - UI & Visual Design
   - Accessibility & Ethics
+summary: "Ways to design AI features so people can check, correct and stop them"
+description: "AI UX patterns help people understand, check and correct what an AI produces. Learn the main ones, from showing sources to undo, with examples and limits."
 situations:
   - "Design a chatbot or AI assistant"
   - "Users don't trust AI answers"
   - "The AI gets things wrong"
 ---
 
-#### Define
+### What it means
 
-**Interaction patterns designed to make AI-powered products transparent, controllable, and trustworthy**
+Ordinary software does the same thing each time you press the button. AI tools that write or answer don't. The answer may change, take a while, or sound sure and be wrong. The design has to help people deal with that.
 
-AI and Large Language Model (LLM) interfaces shift software from deterministic command-and-control systems to probabilistic, intent-based interactions. Because AI outputs can be slow, uncertain, or occasionally inaccurate ("hallucinations"), AI UX focuses on setting clear expectations and keeping humans in control.
+### Patterns that help
 
-Core AI UX patterns include:
+* **Help people start.** An empty box is hard to face. Offer a few real examples of what to ask.
+* **Show that it's working.** Let the answer appear bit by bit, with a clear "Stop" button.
+* **Show the sources.** Link each claim to where it came from, so people can check it.
+* **Treat the result as a draft.** Make it easy to edit, try again or undo.
+* **Ask before acting.** Sending, paying and deleting need a person to say yes.
+* **Let people say it's wrong,** and give them another way to finish the job.
 
-* **Streaming & Latency Feedback:** Rendering tokens progressively with clear stop/cancel controls so users aren't left staring at an unresponsive spinner.
-* **Explainability & Citations:** Showing sources, confidence cues, or reasoning steps so users can verify claims before acting.
-* **Human-in-the-Loop Editing:** Treating AI output as a draft that users can easily regenerate, refine inline, or undo rather than committing irreversible changes automatically.
-* **Prompt Scaffolding:** Providing starter prompts, structured templates, and context selectors instead of an intimidating blank text box.
+### Watch out
 
-#### In Practice & Interviews
+A warning like "AI can make mistakes" isn't enough. People stop seeing it. Put the help where the risk is, such as beside the number someone is about to copy into a report.
 
-* **Example:** An AI email assistant showing highlighted source links, a clear "AI draft — review before sending" banner, and one-click tone adjustments (`Shorter`, `More formal`) instead of auto-sending replies.
-* **In an interview:** Frame AI UX around *calibration of trust*: explain how you design for graceful error recovery, latency, and user agency when system output isn't 100% deterministic.
+Also ask if AI is needed at all. A simple form or a search box is often quicker and more reliable.
 
-#### Related Terms
+### An example
+
+An email app writes a reply for you. It puts the text in the box but doesn't send it. The date it picked is marked, with a link to the message it came from. You fix one word and press "Send" yourself.
+
+### In an interview
+
+Talk about the right amount of trust. People should trust the tool where it's good and check it where it's weak. Then describe what happens on your screen when the AI is wrong.
+
+### Related terms
 
 * [Cognitive Load](/cognitive-load)
 * [Cooperative Principle](/cooperative-principle)
 * [Progressive Disclosure](/progressive-disclosure)
 
-#### Resources
+### Resources
 
-* 📃 [AI: First New UI Paradigm in 60 Years](https://www.nngroup.com/articles/ai-paradigm/) - Nielsen Norman Group
-* 📘 [People + AI Guidebook](https://pair.withgoogle.com/guidebook/) - Google PAIR
+* [People + AI Guidebook](https://pair.withgoogle.com/guidebook/), Google
+* [Guidelines for Human-AI Interaction](https://www.microsoft.com/en-us/haxtoolkit/ai-guidelines/), Microsoft
+* [AI: First New UI Paradigm in 60 Years](https://www.nngroup.com/articles/ai-paradigm/), Nielsen Norman Group

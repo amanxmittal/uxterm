@@ -2,36 +2,59 @@
 id: folksonomy
 slug: /folksonomy
 title: Folksonomy
+seoTitle: "Folksonomy vs Taxonomy: Meaning and Examples"
 tags:
   - Information Architecture
-description: "A system of user-defined content classification, where content Is tagged' with phrases they feel reflect the subject"
+summary: "People add their own tags, and an order grows out of them"
+description: "A folksonomy is what you get when people add their own tags, such as hashtags. See how it differs from a taxonomy, where it goes wrong, and when to use both."
 situations:
+  - "Taxonomy or tags"
   - "Let users add their own tags"
   - "Hashtags"
 ---
 
-#### Define
+### What it means
 
-**A system of user-defined content classification, where content Is tagged' with phrases they feel reflect the subject**
+In a library, an expert decides where each book goes. With hashtags, nobody decides. Everybody adds the words they like, and after a while you can see patterns.
 
-Folksonomy is a system of content classification where users attach tags containing words or phrases they feel are most relevant to a specific piece of content. Similar to (and sometimes referred to as) social tagging, they aid navigation outside of a traditional taxonomy system, where site owners classify content within a rigid framework. User generated folksonomies can be used alongside taxonomy to give users greater freedom in navigation.
+That's a folksonomy: sorting done by the people who use the thing.
 
-The term ‘Folksonomy’ was created by Thomas Vander Wal in 2004 to describe the way websites were giving users the freedom to decide what a page’s content was about. Flickr is an early advocate of this system. Flickr allows users to tag words they felt best described the images they were uploading. If any user wants to see all images tagged with a specific word (or phrase), they could click on it to reveal all images associated with it across all of Flickr. This way, image uploads aren’t constrained by a site owner’s taxonomy that may not be relevant to their content. Visitors have the freedom to navigate through user-generated content classification.
+### Where it comes from
 
-A folksonomy gives rise to collective intelligence. But, as it’s publicly sourced, the system can be open to abuse. Tag clouds are a common visualisation of folksonomy, with the most used phrases appearing more prominently than others. This sort of functionality can be found most regularly on blogs or news sites, where a large amount of content can create patterns in phrase popularity.
+Thomas Vander Wal made up the word in July 2004, in an online discussion about sites such as Flickr. He joined "folk" and "taxonomy". A **taxonomy** is the opposite: a fixed set of groups, chosen by whoever runs the site.
 
-#### In Practice & Interviews
+### When each one works
 
-* **Example:** Allowing users on Stack Overflow or Notion to tag items freely (`#ux-research`, `#onboarding`) so shared community labels emerge organically.
-* **In an interview:** Contrast Folksonomy (bottom-up user tags) with Taxonomy (top-down curated hierarchy) and explain how hybrid systems avoid tag chaos.
+* **Tags from people** are good when there's too much for a team to sort, when new topics appear every day, and when you want people's own words.
+* **Fixed groups** are good when people must find the right thing every time, such as in a shop or a health service.
+* **Both together** often works best: fixed groups for the menu, and tags for everything else.
 
-#### Related Terms
+### How to keep it tidy
+
+* Suggest tags that already exist while people type.
+* Join words that mean the same, such as "film", "films" and "movies".
+* Make it easy to report bad tags.
+
+### Watch out
+
+People tag for themselves. "To read" and "mine" help one person and nobody else. Some also add popular tags that have nothing to do with the photo, just to be seen.
+
+### An example
+
+A recipe site has fixed groups such as "Soups". People start to tag recipes "one pan" and "exam week". The team had never thought of those. "One pan" becomes so popular that it gets its own place in the menu.
+
+### In an interview
+
+Explain the trade: people's tags are fresh but messy, and fixed groups are tidy but slow to change. Then say which parts of your product need which.
+
+### Related terms
 
 * [Information Architecture](/information-architecture)
 * [Card Sorting](/card-sorting)
 * [Findability](/findability)
 
-#### Resources
+### Resources
 
-* 📃 [Folksonomies (Social Tagging)](http://www.gartner.com/it-glossary/folksonomy) - Gartner Research
-* 📃 [Folksonomy Definition and Wikipedia](https://www.vanderwal.net/random/entrysel.php?blog=1750) - Thomas Vander Wal
+* [Folksonomy](https://www.vanderwal.net/folksonomy.html), Thomas Vander Wal, on how he made up the word
+* [Taxonomy 101](https://www.nngroup.com/articles/taxonomy-101/), Nielsen Norman Group
+* [Folksonomy](https://en.wikipedia.org/wiki/Folksonomy), Wikipedia

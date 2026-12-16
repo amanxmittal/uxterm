@@ -2,36 +2,58 @@
 id: paper-prototyping
 slug: /paper-prototyping
 title: Paper Prototyping
+seoTitle: "Paper Prototyping: How to Run a Test, Step by Step"
 tags:
   - Testing & Validation
   - User Research
-description: "Disposable interface mock-ups, sketched on paper for quick iteration and experimentation"
+summary: "Draw the screens on paper, and let people tap them with a finger"
+description: "Paper prototyping means drawing screens by hand and letting people use them. See how to run a test in an afternoon, who plays the computer, and its limits."
 situations:
   - "Test an idea with pen and paper"
   - "Sketch screens by hand"
 ---
 
-#### Define
+### What it means
 
-**Disposable interface mock-ups, sketched on paper for quick iteration and experimentation**
+You draw each screen on paper. Someone taps the paper with a finger. A teammate "plays the computer" and puts down the next sheet. It feels silly for about a minute, and then you start to learn things.
 
-Website design in its most crude form, this exercise encourages designers and stakeholders to sketch interface concepts on paper to experiment quickly and efficiently. By working roughly with paper and pen, ideas can be tested and discarded before creators become attached to their work. Crucially, a great deal of progress can be made without spending time on detailed functional prototypes.
+### Why it still works
 
-Paper prototyping can be an effective kick off exercise with clients, helping to surface requirements and expectations, and share vision for the project. Prototyping can be carried out as a group exercise, or participants can create sketches individually followed by group discussion to combine concepts for further exploration. The results of these sessions are useful reference points to take forward into wireframes or prototypes.
+* It takes minutes, so you can change it between two people.
+* Anyone can do it. You don't need to know a design tool.
+* Rough drawings get honest answers. Nobody wants to criticise something that looks finished.
+* It's easy to throw away.
 
-#### In Practice & Interviews
+### How to run one
 
-* **Example:** Sketching 5 checkout screens on index cards and sliding them across a table as a participant taps with their finger—catching a confusing shipping step in 30 minutes.
-* **In an interview:** Highlight the hidden benefit of paper prototypes: rough sketches invite honest critique because users don't worry about hurting the designer's feelings over polished pixels.
+1. Choose one task, such as booking a table.
+2. Draw the screens for it with a thick pen. Big and simple is good.
+3. Put menus and messages on small pieces of paper.
+4. Give the person the task. One teammate changes the sheets and says nothing. Another one takes notes.
+5. Fix the drawing, then try it with the next person.
 
-#### Related Terms
+### Watch out
+
+Paper can't show speed, movement, scrolling, or whether a button is big enough for a thumb. It's good for "do people understand this?" and poor for "does this feel right?"
+
+Don't explain the drawing while they use it. If it needs explaining, you've found a problem.
+
+### An example
+
+A clinic wants an app to book visits. On paper, the first screen asks people to choose a doctor. Four out of five say, "I don't know any doctors. I just want the earliest time." The team draws a new first screen on the spot. The last person books in under a minute.
+
+### In an interview
+
+Show a photo of the messy paper. Say what you learned from it, and how long it took. Many designers skip this step, so it stands out.
+
+### Related terms
 
 * [Rapid Prototyping](/rapid-prototyping)
 * [Wireframe](/wireframe)
 * [Iterative Design](/iterative-design)
 
-#### Resources
+### Resources
 
-* 📃 [Paper Prototyping](https://www.nngroup.com/articles/paper-prototyping/) - Nielsen Norman Group
-* 📃 [Paper Prototyping](https://en.wikipedia.org/wiki/Paper_prototyping) - Wikipedia
-* 📃 [Paper Prototyping](https://alistapart.com/article/paperprototyping) - A List Apart
+* [Paper Prototyping: Getting User Data Before You Code](https://www.nngroup.com/articles/paper-prototyping/), Nielsen Norman Group
+* [Paper Prototyping](https://alistapart.com/article/paperprototyping), A List Apart
+* [Making prototypes](https://www.gov.uk/service-manual/design/making-prototypes), GOV.UK Service Manual

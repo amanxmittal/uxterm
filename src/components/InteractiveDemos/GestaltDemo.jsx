@@ -9,33 +9,36 @@ export default function GestaltDemo() {
   return (
     <div className={styles.demoBox}>
       <div className={styles.demoHeader}>
-        <span className={styles.demoTitle}>Interactive Demo: Proximity &amp; Similarity</span>
-        <span className={styles.demoBadge}>Gestalt Grouping</span>
+        <span className={styles.demoTitle}>Try it: how many groups do you see?</span>
+        <span className={styles.demoBadge}>Grouping</span>
       </div>
       <p className={styles.demoDesc}>
-        Toggle how spacing (Proximity) or color/shape (Similarity) causes your brain to immediately perceive distinct groups.
+        The same 16 dots each time. Change the space between them, or how they look, and your eye finds groups by itself.
       </p>
       <div className={styles.controlsRow}>
         <button
           type="button"
+          aria-pressed={law === 'none'}
           className={`${styles.btn} ${law === 'none' ? styles.btnActive : ''}`}
           onClick={() => setLaw('none')}
         >
-          Uniform Grid
+          All the same
         </button>
         <button
           type="button"
+          aria-pressed={law === 'proximity'}
           className={`${styles.btn} ${law === 'proximity' ? styles.btnActive : ''}`}
           onClick={() => setLaw('proximity')}
         >
-          Proximity (2 Columns)
+          Change the space
         </button>
         <button
           type="button"
+          aria-pressed={law === 'similarity'}
           className={`${styles.btn} ${law === 'similarity' ? styles.btnActive : ''}`}
           onClick={() => setLaw('similarity')}
         >
-          Similarity (2 Colors &amp; Shapes)
+          Change the look
         </button>
       </div>
 
@@ -54,7 +57,7 @@ export default function GestaltDemo() {
           const marginLeft = law === 'proximity' && col === 2 ? 12 : 0;
           const bg =
             law === 'similarity' && isSecondGroup
-              ? '#1F84B5'
+              ? 'var(--ink-primary)'
               : 'var(--accent-fill)';
           const radius = law === 'similarity' && isSecondGroup ? '4px' : '50%';
           return (

@@ -2,46 +2,56 @@
 id: minimum-viable-product
 slug: /minimum-viable-product
 title: Minimum Viable Product (MVP)
+seoTitle: "Minimum Viable Product (MVP): Meaning and Example"
 tags:
   - Product Strategy
-description: "The most basic version of a product that early adopters will use or buy"
+summary: "The smallest version that teaches you if people really want it"
+description: "A minimum viable product is the smallest version that shows if people want your idea. Learn what it is for, how to choose what goes in, and common mistakes."
 situations:
   - "What is the smallest thing we can launch"
   - "Test a business idea cheaply"
   - "What to build first"
 ---
 
-#### Define
+### What it means
 
-**The most basic version of a product that early adopters will use or buy**
+An MVP answers a question: do people want this enough to use it or pay for it? You build only what you need to find out.
 
-The term Minimum Viable Product (MVP) was popularised for web applications by Eric Ries, the author of *The Lean Startup*. In the MVP approach, the product is brought to market as soon as possible, then features are added or improved based on the feedback of real users instead of assumptions.
+It has to be complete in one sense. Someone must be able to use it from start to finish and get something good out of it.
 
-An MVP can be launched sooner than a 'complete' product as non-essential features are postponed, reducing development time. This allows developers to discover if there is a real demand for the product, without spending a significant amount of time and money.
+### Where it comes from
 
-It includes only the minimum set of features that will satisfy the goal of the product, and the needs of early adopters. Choosing which features to include is a judgement call, but successful MVPs share some traits:
+Frank Robinson used the term in 2001. Eric Ries made it famous in *The Lean Startup*. For him, the point was learning: find out the most about customers with the least work.
 
-* **Valuable** — users understand how the product will benefit them, and they want to use it.
-* **Usable** - the product can be used to fulfil its purpose.
-* **Feasible** - the product can be created and delivered when it's needed, with only the resources available to the developer
-* **Encourages feedback** - users are encouraged to provide feedback that can guide future development.
+### How to choose what goes in
 
-Many of the world's most popular web applications and websites were developed in this iterative way. For example, Twitter was launched with basic functionality, with advanced features like after observing user behaviour and identifying the need for it.
+* Write down the one thing people must be able to do.
+* For everything else, ask, "Could we learn the same without it?"
+* Do some parts by hand at first. People don't need to know that the "system" is you.
+* Decide before launch what result would make you go on, change or stop.
 
-#### In Practice & Interviews
+### Watch out
 
-* **Example:** Launching a ride-sharing MVP with one payment method and live SMS updates to validate rider demand before building loyalty tiers, split-fare, and scheduled rides.
-* **In an interview:** Emphasize the 'Viable' in MVP: an MVP is not a buggy half-finished product; it's the smallest complete slice that delivers real value and validates learning.
+* **Minimum isn't broken.** If it crashes, you learn that people hate crashes, not if they like the idea.
+* **Parts aren't a product.** A wheel isn't a small car. If people need to travel, a skateboard is a better first version.
+* **Don't forget the "learn" part.** Many teams launch an MVP and never look at what happened.
 
-#### Related Terms
+### An example
+
+Two friends want to rent out camping gear. Their first version is one web page with five tents and a phone number. They deliver the gear themselves. In a month, everyone asks for cooking sets, and nobody asks for the big tent. Now they know what to buy.
+
+### In an interview
+
+Say what question your MVP was meant to answer, what you left out on purpose, and what the answer was.
+
+### Related terms
 
 * [Lean UX](/lean-ux)
 * [The 'Good Enough' Principle](/the-good-enough-principle)
 * [Kano Model](/kano-model)
 
-#### Resources
+### Resources
 
-* 📃 [Minimum Viable Product (MVP)](https://www.techopedia.com/definition/27809/minimum-viable-product-mvp) - Techopedia
-* 📘 [The Lean Startup: How Constant Innovation Creates Radically Successful Businesses](https://www.amazon.co.uk/Lean-Startup-Innovation-Creates-Businesses/dp/0670921602) - Eric Ries
-* 📃 [The Ultimate Guide to Minimum Viable Products](https://startupcharlie.com/the-ultimate-guide-to-minimum-viable-products/) - Scale My Business
-* 📃 [What is the minimum viable product](https://venturehacks.com/minimum-viable-product) - Venture Hacks
+* [Minimum Viable Product: a guide](https://www.startuplessonslearned.com/2009/08/minimum-viable-product-guide.html), Eric Ries
+* [Making sense of MVP](https://blog.crisp.se/2016/01/25/henrikkniberg/making-sense-of-mvp), Henrik Kniberg on the skateboard and the car
+* [Minimum viable product](https://en.wikipedia.org/wiki/Minimum_viable_product), Wikipedia
