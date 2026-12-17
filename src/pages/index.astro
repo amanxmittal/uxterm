@@ -3,7 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Street from '../components/Street/Street.astro';
 import HomeSearch from '../components/TermSearch/HomeSearch.jsx';
 import { FLAGSHIP_SLUGS, SITE_URL, getTerms } from '../lib/terms';
-import { SITE_NAME } from '../data/site.mjs';
+import { SITE_NAME, SUPPORT_URL } from '../data/site.mjs';
 import '../components/Street/street.scss';
 
 const terms = await getTerms();
@@ -100,6 +100,12 @@ const structuredData = {
         a computer science background who works on public digital services in India, including DigiLocker. This
         glossary began with UX Companion, an app by Cyber-Duck, and every definition has since been rewritten.
       </p>
+      {SUPPORT_URL && (
+        <p>
+          UX Bazaar is free. If it helped you, <a href={SUPPORT_URL} target="_blank" rel="noopener noreferrer">buy me a chai</a>.
+          It pays for the domain and hosting.
+        </p>
+      )}
     </section>
   </main>
 </BaseLayout>

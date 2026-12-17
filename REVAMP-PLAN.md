@@ -148,11 +148,11 @@ Building has stopped here on purpose. This is the full list.
 
 In this order. If the new version goes live before the domain works, old links lead to a broken address.
 
-- [ ] Cloudflare, DNS for `uxbazaar.com`: delete the registrar's parking records for `uxbazaar.com` and keep only the Netlify one. Set it and `www` to "DNS only".
-- [ ] Netlify, Domain management: `uxbazaar.com` is the primary domain, `uxterm.amanmittal.me` stays as a domain alias, and the certificate covers both.
-- [ ] Publish the rename and the final audit's changes, then check the live site.
+- [x] Cloudflare, DNS for `uxbazaar.com`: delete the registrar's parking records for `uxbazaar.com` and keep only the Netlify one. Set it and `www` to "DNS only".
+- [x] Netlify, Domain management: `uxbazaar.com` is the primary domain, `uxterm.amanmittal.me` stays as a domain alias, and the certificate covers both.
+- [x] Publish the rename and the final audit's changes, then check the live site.
 - [ ] Cloudflare Web Analytics: add `uxbazaar.com` and put its new token in `src/layouts/BaseLayout.astro`.
-- [ ] Google Search Console: add `uxbazaar.com`, submit its sitemap, then use Settings, Change of address on the old property. Keep the old address redirecting for at least a year.
+- [x] Google Search Console: add `uxbazaar.com`, submit its sitemap, then use Settings, Change of address on the old property. Keep the old address redirecting for at least a year.
 
 ## Before submitting to the award sites
 
@@ -179,6 +179,7 @@ In this order. If the new version goes live before the domain works, old links l
 
 ## Later
 
+- [ ] Support link, after the award submissions. First check that the payment service can pay out to an Indian bank account and takes UPI. Then put its address in `SUPPORT_URL` in `src/data/site.mjs`: the "buy me a chai" links on the homepage and in the footer stay hidden until then.
 - [ ] Add one or two worlds a month, chosen from Search Console data. The street is full at eight, so each new one takes a shop's place.
 - [ ] Optional: show how other visitors did ("most people took twice as long with 24 dishes"). Original data earns links. It needs a small database and a clear privacy note.
 - [ ] Update packages every few months: Astro first, then Sass 2.

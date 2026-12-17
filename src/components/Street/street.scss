@@ -905,4 +905,8 @@ html[data-theme='dark'] .street {
   p {
     max-width: 66ch;
   }
+
+  p + p {
+    margin-top: 14px;
+  }
 }
