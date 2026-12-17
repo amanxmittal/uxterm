@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'preact/compat';
 import Dish from './Dish';
 import Tower from './Tower';
 import useFocusOnChange from '../HicksCanteen/useFocusOnChange';

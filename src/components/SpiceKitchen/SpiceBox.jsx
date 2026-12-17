@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'preact/compat';
 import Powder from './Powder';
 import { SPICES, pickRecipe, shuffle } from './spices';
 import useFocusOnChange from '../HicksCanteen/useFocusOnChange';

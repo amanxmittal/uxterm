@@ -1,9 +1,10 @@
 import { defineConfig } from 'astro/config';
-import react from '@astrojs/react';
+import preact from '@astrojs/preact';
 import mdx from '@astrojs/mdx';
 import sitemap from '@astrojs/sitemap';
 import { createRequire } from 'node:module';
 import { writeFile } from 'node:fs/promises';
+import { OLD_SITE_URL, SITE_URL } from './src/data/site.mjs';
 
 const require = createRequire(import.meta.url);
 const legacyRedirectsList = require('./src/data/legacyRedirects.js');
@@ -24,6 +25,14 @@ const onlyOnNetlify = {
   '/sitemap.xml': '/sitemap-index.xml',
 };
 
+// The site moved from OLD_SITE_URL to SITE_URL. Netlify reads these from the top down.
+// Google must still find its proof of ownership at the old address to accept the move.
+const googleProof = '/googlef51c2c393ca862af.html';
+const movedSite = [
+  `${OLD_SITE_URL}${googleProof} ${googleProof} 200!\n`,
+  `${OLD_SITE_URL}/* ${SITE_URL}/:splat 301!\n`,
+].join('');
+
 // Writes every old address to dist/_redirects, so Netlify answers with a real 301.
 const netlifyRedirects = {
   name: 'netlify-redirects',
@@ -31,15 +40,16 @@ const netlifyRedirects = {
     'astro:build:done': ({ dir }) =>
       writeFile(
         new URL('_redirects', dir),
-        Object.entries({ ...redirects, ...onlyOnNetlify })
-          .map(([from, to]) => `${from} ${to} 301\n`)
-          .join('')
+        movedSite +
+          Object.entries({ ...redirects, ...onlyOnNetlify })
+            .map(([from, to]) => `${from} ${to} 301\n`)
+            .join('')
       ),
   },
 };
 
 export default defineConfig({
-  site: 'https://uxterm.amanmittal.me',
+  site: SITE_URL,
   output: 'static',
   trailingSlash: 'never',
   build: {
@@ -49,7 +59,7 @@ export default defineConfig({
     redirects: false,
   },
   integrations: [
-    react(),
+    preact({ compat: true }),
     mdx(),
     sitemap(),
     netlifyRedirects,

@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'preact/compat';
 import Results from './Results';
 import { useTermSearch } from './useTermSearch';
 

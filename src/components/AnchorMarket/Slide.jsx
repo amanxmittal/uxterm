@@ -1,4 +1,4 @@
-import React from 'react';
+import React from 'preact/compat';
 
 // A range input that always starts at zero, so the slider itself is never the anchor.
 export default function Slide({ label, value, max, step, onChange, text, inputRef }) {

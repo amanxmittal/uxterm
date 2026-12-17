@@ -1,6 +1,5 @@
 ---
 import { render } from 'astro:content';
-import { Archive, Compass, Layers, Zap } from 'lucide-react';
 import '@fontsource/yatra-one/latin-400.css';
 import displayFont from '@fontsource/yatra-one/files/yatra-one-latin-400-normal.woff2?url';
 import BaseLayout from '../layouts/BaseLayout.astro';
@@ -17,12 +16,17 @@ const { entry, prevTerm, nextTerm } = pages.find((page) => page.slug === '/recog
 const { Content } = await render(entry);
 const { slug, tags, description } = entry.data;
 const topic = tags[0];
+// Drawings from Lucide (ISC licence)
 const tabs = [
-  { Icon: Layers, name: 'Plans' },
-  { Icon: Compass, name: 'Explore' },
-  { Icon: Zap, name: 'Offers' },
-  { Icon: Archive, name: 'Saved' },
+  { name: 'Plans', d: 'M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83zM2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17' },
+  { name: 'Explore', d: 'M2 12a10 10 0 1 0 20 0a10 10 0 1 0-20 0M16.24 7.76l-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z' },
+  { name: 'Offers', d: 'M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z' },
+  { name: 'Saved', d: 'M3 3h18a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zM4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8M10 12h4' },
 ];
+const icon = {
+  width: 30, height: 30, viewBox: '0 0 24 24', fill: 'none', stroke: 'currentColor',
+  'stroke-width': 2, 'stroke-linecap': 'round', 'stroke-linejoin': 'round', 'aria-hidden': 'true',
+} as const;
 ---
 
 <BaseLayout title={entry.data.seoTitle} description={description} canonicalPath={slug} world="kitchen">
@@ -89,13 +93,13 @@ const tabs = [
           <figure>
             <figcaption>Before: you have to remember what each icon does</figcaption>
             <div class="appbar" role="img" aria-label="An app menu with four icons and no words">
-              {tabs.map(({ Icon }) => <span><Icon size={30} /></span>)}
+              {tabs.map(({ d }) => <span><svg {...icon}><path d={d} /></svg></span>)}
             </div>
           </figure>
           <figure>
             <figcaption>After: you read it and go</figcaption>
             <div class="appbar" role="img" aria-label="The same four icons, named Plans, Explore, Offers and Saved">
-              {tabs.map(({ Icon, name }) => <span><Icon size={30} />{name}</span>)}
+              {tabs.map(({ d, name }) => <span><svg {...icon}><path d={d} /></svg>{name}</span>)}
             </div>
           </figure>
         </div>

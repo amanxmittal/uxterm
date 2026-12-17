@@ -1,4 +1,4 @@
-import React from 'react';
+import React from 'preact/compat';
 import { SPICES } from './spices';
 
 // The spice tin as a small picture, for the shop window.

@@ -171,7 +171,7 @@ const panelId = (letter: string) => `az-${letter === '#' ? 'number' : letter.toL
     justify-content: space-between;
 
     button {
-      min-width: 0;
+      min-width: 24px; // I and J are too thin to tap otherwise
       padding: 0;
       border: 0;
       background: none;

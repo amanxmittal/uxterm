@@ -1,12 +1,12 @@
 ---
-name: UX Terms
+name: UX Bazaar
 description: A bazaar of UX terms. Each major term is a place you visit; every other term is a hand-painted shop sign.
 typography:
   site: "'Anek Latin' (variable width and weight, self-hosted subset)"
   code: "'IBMPlexMono'"
 ---
 
-# Design System: UX Terms
+# Design System: UX Bazaar
 
 ## The Idea
 A bazaar. Flagship terms are places (Hick's Law is a canteen), the homepage is the street, and the header, footer and search take the colours of wherever you are. The roadmap is in `REVAMP-PLAN.md`.
@@ -35,7 +35,7 @@ A bazaar. Flagship terms are places (Hick's Law is a canteen), the homepage is t
 - When a press replaces the button that was pressed, move the focus (`useFocusOnChange`).
 
 ## Flagship Term Pages
-- Each flagship term gets its own visual world drawn from a real-life scene that explains the idea. Hick's Law is a Delhi canteen (`src/components/HicksCanteen/`): pink and maroon, Rozha One for display, Mukta for text, dishes drawn from simple shapes. Fitts's Law is a ring toss stall (`src/components/FittsFair/`): sky blue by day and indigo by night, Shrikhand for display, Anek Latin for text. Anchoring is a street market (`src/components/AnchorMarket/`): tangerine by day and plum by night, Rakkas for display. Card Sorting is a corner grocery (`src/components/SortingShop/`): leaf green by day and bottle green by night, Modak for display. Design Systems is a block-printing workshop (`src/components/PrintWorkshop/`): lilac by day and violet by night, Gajraj One for display. Recognition over Recall is a kitchen spice tin (`src/components/SpiceKitchen/`): turquoise by day and cocoa by night, Yatra One for display. Progressive Disclosure is a stacked lunchbox (`src/components/TiffinLunch/`): railway blue by day and train-yard black by night, Ranga for display.
+- Each flagship term gets its own visual world drawn from a real-life scene that explains the idea. Hick's Law is a Delhi canteen (`src/components/HicksCanteen/`): pink and maroon, Rozha One for display, dishes drawn from simple shapes. Fitts's Law is a ring toss stall (`src/components/FittsFair/`): sky blue by day and indigo by night, Shrikhand for display, Anek Latin for text. Anchoring is a street market (`src/components/AnchorMarket/`): tangerine by day and plum by night, Rakkas for display. Card Sorting is a corner grocery (`src/components/SortingShop/`): leaf green by day and bottle green by night, Modak for display. Design Systems is a block-printing workshop (`src/components/PrintWorkshop/`): lilac by day and violet by night, Gajraj One for display. Recognition over Recall is a kitchen spice tin (`src/components/SpiceKitchen/`): turquoise by day and cocoa by night, Yatra One for display. Progressive Disclosure is a stacked lunchbox (`src/components/TiffinLunch/`): railway blue by day and train-yard black by night, Ranga for display.
 
 The homepage is the street itself (`src/components/Street/`): yellow by day, deep teal by night, with the shops always lit. Each shop borrows the paints, sign lettering and goods of its own page. It follows our own advice on choices and cognitive load: a wide screen shows four shops and a "Show all" button, and on a phone the street stays in view and slides sideways as you scroll down, with a link to skip it. People who turn off motion, and very short screens, swipe instead. The walk's length in `street.scss` is set for eight shops. It holds eight at most, with the Practice parrot last. Once it is full, a new page replaces a shop. Pages without a shop are still marked as playable in their topic's lane and in the homepage A to Z. Everything in a shop is sized from `--col`, its column's width. To open a new shop, add it to `SHOPS` in `Street.astro`, draw its roof in `Roof.jsx`, add its paints in `street.scss`, and make a small sign font in `public/fonts/signs/` holding only the letters on the sign.
 

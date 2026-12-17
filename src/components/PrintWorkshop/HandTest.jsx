@@ -1,4 +1,4 @@
-import React, { useRef, useState } from 'react';
+import React, { useRef, useState } from 'preact/compat';
 import Motif from './Motif';
 import useFocusOnChange from '../HicksCanteen/useFocusOnChange';
 

@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState } from 'preact/compat';
 import { shuffle } from './spices';
 import useFocusOnChange from '../HicksCanteen/useFocusOnChange';
 

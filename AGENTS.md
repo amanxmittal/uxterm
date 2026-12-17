@@ -1,8 +1,8 @@
 ---
-description: Design system, visual consistency, and Impeccable skill workflow rules for uxterm.
+description: Design system, visual consistency, and Impeccable skill workflow rules for UX Bazaar.
 ---
 
-# UX Terms (`uxterm`) Workspace Rules
+# UX Bazaar (`uxterm`) Workspace Rules
 
 ## Visual & Design System Consistency
 1. **Follow `DESIGN.md` and `PRODUCT.md` as the source of truth** before editing any Astro, SCSS, or JSX surface.

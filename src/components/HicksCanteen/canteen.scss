@@ -47,12 +47,11 @@ html[data-theme='dark'][data-world='canteen'] {
   --on-ink: var(--paper);
 
   --canteen-display: 'Rozha One', Georgia, serif;
-  --canteen-body: 'Mukta', 'Noto Sans', sans-serif;
 
   display: block;
   background-color: var(--page);
   color: var(--ink);
-  font-family: var(--canteen-body);
+  font-family: var(--font-site);
   font-size: 18px;
   line-height: 1.5;
 

@@ -1,4 +1,4 @@
-import React from 'react';
+import React from 'preact/compat';
 
 const turn = (n, shape) =>
   Array.from({ length: n }, (_, i) => (

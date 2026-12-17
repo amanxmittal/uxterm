@@ -1,4 +1,4 @@
-import React from 'react';
+import React from 'preact/compat';
 
 function Shape({ x, y, w, h, c, r, a, kind }) {
   const cx = x + w / 2;

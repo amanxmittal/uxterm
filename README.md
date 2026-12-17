@@ -1,6 +1,6 @@
-# UX Terms (`uxterm`)
+# UX Bazaar
 
-An A–Z glossary of common User Experience (UX) design, UI, research, and writing terms, built with [Astro](https://astro.build/) and React and hosted at [uxterm.amanmittal.me](https://uxterm.amanmittal.me).
+An A–Z glossary of common User Experience (UX) design, UI, research, and writing terms, built with [Astro](https://astro.build/) and [Preact](https://preactjs.com/), and hosted at [uxbazaar.com](https://uxbazaar.com).
 
 ## Local Development
 
@@ -30,7 +30,7 @@ An A–Z glossary of common User Experience (UX) design, UI, research, and writi
 
 ## Credits
 
-Many definitions are adapted from UX Companion, a UX glossary app by Cyber-Duck.
+This glossary began with UX Companion, an app by Cyber-Duck, and every definition has since been rewritten.
 
 ## License
 

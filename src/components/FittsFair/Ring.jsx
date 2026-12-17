@@ -1,4 +1,4 @@
-import React from 'react';
+import React from 'preact/compat';
 
 // A hoop seen slightly from above. Drawn in two halves so a prize can stand inside it.
 const FULL = 'M60 4C92 4 116 15 116 29S92 54 60 54 4 43 4 29 28 4 60 4Zm0 13c-24 0-42 5-42 12s18 12 42 12 42-5 42-12-18-12-42-12Z';

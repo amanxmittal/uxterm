@@ -1,4 +1,4 @@
-import React from 'react';
+import React from 'preact/compat';
 
 const INK = '#062818';
 const CREAM = '#fff6dc';

@@ -1,4 +1,4 @@
-import React, { useRef, useState } from 'react';
+import React, { useRef, useState } from 'preact/compat';
 import Motif, { BLOCKS, DYES } from './Motif';
 import Product from './Product';
 

@@ -2,8 +2,9 @@ import { getCollection } from 'astro:content';
 import { DISCIPLINES } from '../data/disciplines';
 import { FLAGSHIP_WORLDS } from '../data/flagshipWorlds';
 import { TERM_SPECS } from '../data/termSpecs';
+import { SITE_NAME, SITE_URL } from '../data/site.mjs';
 
-export const SITE_URL = 'https://uxterm.amanmittal.me';
+export { SITE_URL };
 
 export const FLAGSHIP_SLUGS = Object.keys(FLAGSHIP_WORLDS);
 
@@ -137,7 +138,7 @@ export function buildTermJsonLd({ data, body }) {
         inDefinedTermSet: {
           '@type': 'DefinedTermSet',
           '@id': `${SITE_URL}/#glossary`,
-          name: 'UX Terms',
+          name: SITE_NAME,
           url: `${SITE_URL}/`,
         },
       },

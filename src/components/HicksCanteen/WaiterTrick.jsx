@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState } from 'preact/compat';
 import { DISHES } from './dishes';
 import Plate from './Plate';
 import useFocusOnChange from './useFocusOnChange';

@@ -16,7 +16,7 @@ ${entry.body
 `
   );
 
-  return new Response(`# UX Terms: all ${pages.length} entries
+  return new Response(`# UX Bazaar: all ${pages.length} entries
 
 Website: ${SITE_URL}
 

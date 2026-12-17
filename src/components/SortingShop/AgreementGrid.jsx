@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState } from 'preact/compat';
 import Grocery from './Grocery';
 import { ITEMS, useYourSort } from './sorts';
 

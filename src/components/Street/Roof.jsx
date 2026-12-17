@@ -1,4 +1,4 @@
-import React from 'react';
+import React from 'preact/compat';
 
 const CREAM = '#fff8ea';
 const range = (n) => Array.from({ length: n }, (_, i) => i);

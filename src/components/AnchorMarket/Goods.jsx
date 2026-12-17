@@ -1,4 +1,4 @@
-import React from 'react';
+import React from 'preact/compat';
 
 const PLUM = '#2e0a3c';
 const CREAM = '#fff0dc';

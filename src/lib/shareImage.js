@@ -4,6 +4,7 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import * as fontkit from 'fontkit';
 import sharp from 'sharp';
+import { SITE_NAME } from '../data/site.mjs';
 import { curly, fitSign } from './signboard';
 
 export const SHARE_WIDTH = 1200;
@@ -180,7 +181,7 @@ export async function drawShareImage({ title, line, world }) {
     <rect x="${board.x + 13}" y="${board.y + 13}" width="${board.w - 26}" height="${board.h - 26}" rx="11" fill="none" stroke="${paint}" stroke-width="3"/>
     ${letters.join('')}
     ${answerLines.map((l, i) => drawText(text, l, { x: MARGIN, y: firstLineY + leading * i, size, fill: ink })).join('')}
-    ${drawText(anek(800, 75), 'UX Terms', { x: MARGIN, y: nameY, size: 40, fill: ink })}
+    ${title === SITE_NAME ? '' : drawText(anek(800, 75), SITE_NAME, { x: MARGIN, y: nameY, size: 40, fill: ink })}
   </svg>`;
 
   return sharp(Buffer.from(svg)).png({ palette: true, colours: 64 }).toBuffer();

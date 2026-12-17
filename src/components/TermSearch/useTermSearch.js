@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'preact/compat';
 import { searchTerms } from '../../lib/searchTerms';
 
 // Fetched the first time someone searches, then kept for the visit.

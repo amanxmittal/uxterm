@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState } from 'preact/compat';
 import styles from './styles.module.scss';
 
 const SAMPLE_DIGITS = '4917284019364821';

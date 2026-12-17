@@ -1,4 +1,4 @@
-import React from 'react';
+import React from 'preact/compat';
 import './results.scss';
 
 export default function Results({ idPrefix, search, onPick }) {

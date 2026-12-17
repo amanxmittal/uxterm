@@ -1,10 +1,10 @@
-# UX Terms (`uxterm`)
+# UX Bazaar (repository: `uxterm`)
 
 ## Purpose
-`uxterm` is an open-source, fast UX glossary built around one idea, a bazaar you can play in, crafted by Aman Mittal for product designers, engineers, and candidates preparing for design and technical interviews.
+UX Bazaar is an open-source, fast UX glossary built around one idea, a bazaar you can play in, crafted by Aman Mittal for product designers, engineers, and candidates preparing for design and technical interviews.
 
-## Architecture (Astro + React Islands)
-- Static site generation powered by Astro (`output: 'static'`) with React 18 interactive islands (search, the practice cards, the flagship pages' activities and `InteractiveDemos/`).
+## Architecture (Astro + Preact Islands)
+- Static site generation powered by Astro (`output: 'static'`) with Preact interactive islands (search, the practice cards, the flagship pages' activities and `InteractiveDemos/`).
 - `docs/*/*.md` is the only source for term content. `src/lib/terms.js` reads it, and the build generates `search.json`, `llms.txt` and `llms-full.txt` from it. Frontmatter: `summary` is the one-line answer (falls back to `description`), `description` is for search engines, and `situations` lists everyday problems that search matches.
 - All 100 Markdown concepts live in `docs/*/*.md` and compile cleanly to flat root URLs (`/<slug>`), with build-time backwards-compatible redirects preserved from all legacy `/<letter>/<slug>` URLs in `astro.config.mjs`.
 

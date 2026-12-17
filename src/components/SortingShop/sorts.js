@@ -1,4 +1,4 @@
-import { useSyncExternalStore } from 'react';
+import { useSyncExternalStore } from 'preact/compat';
 
 // Every item sits on one shelf by kind and one by meal. The two ways cross completely,
 // so no pair of items shares a shelf in both.

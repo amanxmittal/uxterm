@@ -1,4 +1,4 @@
-import React from 'react';
+import React from 'preact/compat';
 
 const DARK = '#2a0712';
 const LEAF = '#22a457';

@@ -12,7 +12,7 @@ export async function GET() {
     (term) => `- [${term.title}](${SITE_URL}${term.slug}): ${term.summary} [${term.tags.join(', ')}]`
   );
 
-  return new Response(`# UX Terms
+  return new Response(`# UX Bazaar
 
 > A UX glossary that explains each term with a plain answer, a real example and an interview-ready summary.
 

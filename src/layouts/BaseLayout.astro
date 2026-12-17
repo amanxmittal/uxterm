@@ -3,6 +3,7 @@ import { ClientRouter } from 'astro:transitions';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 import CommandPalette from '../components/CommandPalette/index.jsx';
+import { SITE_NAME, SITE_URL } from '../data/site.mjs';
 import '../styles/tokens.scss';
 
 interface Props {
@@ -28,12 +29,11 @@ const {
   noindex = false,
 } = Astro.props;
 
-const siteUrl = 'https://uxterm.amanmittal.me';
 const normalizedPath =
   canonicalPath === '/' ? '/' : canonicalPath.replace(/\/+$/, '');
-const canonicalUrl = `${siteUrl}${normalizedPath}`;
-const fullTitle = `${title} | UX Terms`;
-const shareUrl = `${siteUrl}/share/${shareImage}.png`;
+const canonicalUrl = `${SITE_URL}${normalizedPath}`;
+const fullTitle = `${title} | ${SITE_NAME}`;
+const shareUrl = `${SITE_URL}/share/${shareImage}.png`;
 ---
 
 <!doctype html>
@@ -49,12 +49,14 @@ const shareUrl = `${siteUrl}/share/${shareImage}.png`;
       rel="alternate"
       type="text/plain"
       title="LLMs Glossary Index"
-      href={`${siteUrl}/llms.txt`}
+      href={`${SITE_URL}/llms.txt`}
     />
-    <link rel="icon" type="image/png" href="/img/favicon1.png" />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="UX Terms" />
+    <meta property="og:site_name" content={SITE_NAME} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonicalUrl} />

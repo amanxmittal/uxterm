@@ -1,4 +1,4 @@
-import React from 'react';
+import React from 'preact/compat';
 
 const INK = '#10133f';
 const MARIGOLD = '#ffc53a';

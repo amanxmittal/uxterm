@@ -1,4 +1,4 @@
-# UX Terms revamp plan
+# UX Bazaar revamp plan
 
 ## The goal
 
@@ -30,7 +30,7 @@ Rules that keep it clear:
 | Card Sorting page | Built |
 | Design Systems page | Built |
 | Recognition over Recall page | Built |
-| Progressive Disclosure page | Built, not yet published |
+| Progressive Disclosure page | Built |
 | Homepage street, search and A to Z | Built |
 | Topics signpost, seven lanes and Practice | Built |
 | Header, footer, search dialog | Built, recolours per page |
@@ -84,8 +84,6 @@ Run this alongside phases 2 to 4, one topic at a time.
 - [x] Rewrite all copied text in your own words. Start with the five worlds, then the most searched terms.
 - [x] Check each claim against its original source, and link it.
 - [x] Give every term: a one-sentence answer, a real example, when it doesn't apply, and an interview answer.
-- [ ] Merge or cut weak entries. 100 is not a target. UX Versus UI and User Experience overlap, as do Web Accessibility and Inclusive Design.
-- [ ] Add your own examples from public services such as DigiLocker, where you are allowed to share them. No other glossary has these.
 
 | Topic | Terms |
 |---|---|
@@ -125,20 +123,67 @@ Run this alongside phases 2 to 4, one topic at a time.
 - [x] Lighthouse on phone: 95+ for performance, 100 for accessibility. Tested 12 page types on a local copy on 16 December 2026: 99 or 100 for speed, 100 for everything else.
 - [x] Automatic accessibility check (axe) on every page, light and dark, desktop and phone, and after pressing the buttons on every activity.
 - [x] Keyboard, 200% zoom and reduced motion tested in desktop Chrome. Known limit: forcing extra letter spacing can push a big painted title off the side.
-- [ ] Try it on a real iPhone and a low-cost Android phone, and with a screen reader.
 - [x] No copied text on any published page.
 - [x] Merge to `main`, watch the Netlify deploy, test the old links, and check that `/hicks-law` opens without a slash being added.
+
+## Final audit (17 December 2026)
+
+| Checked | Result |
+|---|---|
+| Speed | React swapped for Preact: page code went from 57 KB to 21 KB, and whole pages are 16 to 35% lighter. Files with a fingerprint in their name are now kept by the browser for a year |
+| Design and accessibility | All 111 pages, in light and dark, on desktop and phone: no axe problems, no sideways overflow, no errors |
+| Games and demos | Every one played on the old and new code with the same clicks: same result |
+| Links | 230 internal and 270 external: none found dead. Two journal pages block automatic checks |
+| Security | Content rules and other safety headers added in `public/_headers`. No secrets in the code. No cookies, accounts or forms that send data |
+| Packages | 5 moderate warnings, all from one SVG tool inside Astro. Don't run `npm audit fix --force`: it would install an older Astro. Update Astro when a fix is out |
+| Favicon | New: the street's awning with "UX" painted below (`public/favicon.svg`) |
+
+If you add an outside script, font or picture host, add its address to the content rules in `public/_headers`, or browsers will block it.
+
+# Everything still to do
+
+Building has stopped here on purpose. This is the full list.
+
+## Move to uxbazaar.com
+
+In this order. If the new version goes live before the domain works, old links lead to a broken address.
+
+- [ ] Cloudflare, DNS for `uxbazaar.com`: delete the registrar's parking records for `uxbazaar.com` and keep only the Netlify one. Set it and `www` to "DNS only".
+- [ ] Netlify, Domain management: `uxbazaar.com` is the primary domain, `uxterm.amanmittal.me` stays as a domain alias, and the certificate covers both.
+- [ ] Publish the rename and the final audit's changes, then check the live site.
+- [ ] Cloudflare Web Analytics: add `uxbazaar.com` and put its new token in `src/layouts/BaseLayout.astro`.
+- [ ] Google Search Console: add `uxbazaar.com`, submit its sitemap, then use Settings, Change of address on the old property. Keep the old address redirecting for at least a year.
+
+## Before submitting to the award sites
+
+- [ ] Try it in Safari, on a real iPhone and on a low-cost Android phone. Look hardest at the sideways street: is it smooth, and is it too long?
+- [ ] Try it with a screen reader.
+- [ ] Watch 3 to 5 people use it without helping them. Can they find a term in under 10 seconds, and explain an idea after playing its page?
 - [ ] Paste a link into a chat to see its picture.
-- [ ] Submit to Awwwards, CSS Design Awards and Godly.
 
-## After launch
+## Submit
 
-- [ ] Add one or two worlds a month. Choose them from Search Console data. First one built: Recognition over Recall, a spice tin with and without names. Second: Progressive Disclosure, a stacked lunchbox.
+- [ ] Awwwards, CSS Design Awards and Godly.
+
+## Google Search Console
+
+- [ ] Request indexing for the homepage, `/hicks-law`, `/fitts-law`, `/anchoring`, `/card-sorting`, `/design-systems`, `/recognition-over-recall` and `/progressive-disclosure`.
+- [ ] A week after the move: check that the new sitemap says "Success" with about 110 pages.
+- [ ] Check that visits show up in Cloudflare Web Analytics.
+
+## Content
+
+- [ ] Merge or cut weak entries. 100 is not a target. UX Versus UI and User Experience overlap, as do Web Accessibility and Inclusive Design. Use Search Console data to choose.
+- [ ] Add your own examples from public services such as DigiLocker, where you are allowed to share them. No other glossary has these.
+- [x] Update the credit line: the glossary began with UX Companion, and every definition has since been rewritten.
+
+## Later
+
+- [ ] Add one or two worlds a month, chosen from Search Console data. The street is full at eight, so each new one takes a shop's place.
 - [ ] Optional: show how other visitors did ("most people took twice as long with 24 dishes"). Original data earns links. It needs a small database and a clear privacy note.
+- [ ] Update packages every few months: Astro first, then Sass 2.
 
-Ideas for later worlds:
-
-| Term | Place |
+| Idea for a world | Place |
 |---|---|
 | Gestalt Laws | Dots joining into a rangoli floor pattern |
 | Mapping | A wall of unlabelled light switches |
@@ -150,8 +195,6 @@ Ideas for later worlds:
 ## Decisions made
 
 - The bazaar is the idea for the whole site.
-- "UX Terms" is the name and wordmark.
+- The name and wordmark are "UX Bazaar", changed from "UX Terms" on 17 December 2026. The repository is still called `uxterm`.
+- The address is `uxbazaar.com`. `uxterm.amanmittal.me` redirects to it, page by page, and must stay connected to the same Netlify site. The name and address are set in `src/data/site.mjs`.
 
-## Still open
-
-- **Stay on `uxterm.amanmittal.me`?** Recommended: yes for now. Moving later is possible, but resets some search progress.

@@ -1,4 +1,4 @@
-import React from 'react';
+import React from 'preact/compat';
 
 // A steel bowl of spice, seen from above.
 const SPECKS = [[34, 38], [58, 28], [70, 48], [42, 62], [62, 70], [28, 54], [50, 46], [46, 78], [74, 62], [44, 24]];

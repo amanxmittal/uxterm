@@ -3,6 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Street from '../components/Street/Street.astro';
 import HomeSearch from '../components/TermSearch/HomeSearch.jsx';
 import { FLAGSHIP_SLUGS, SITE_URL, getTerms } from '../lib/terms';
+import { SITE_NAME } from '../data/site.mjs';
 import '../components/Street/street.scss';
 
 const terms = await getTerms();
@@ -16,7 +17,8 @@ const structuredData = {
     {
       '@type': 'WebSite',
       '@id': `${SITE_URL}/#website`,
-      name: 'UX Terms',
+      name: SITE_NAME,
+      alternateName: 'UX Terms',
       url: `${SITE_URL}/`,
       description,
       inLanguage: 'en',
@@ -29,7 +31,7 @@ const structuredData = {
     {
       '@type': 'DefinedTermSet',
       '@id': `${SITE_URL}/#glossary`,
-      name: 'UX Terms',
+      name: SITE_NAME,
       description,
       url: `${SITE_URL}/`,
       inLanguage: 'en',
@@ -95,8 +97,8 @@ const structuredData = {
       <h2>Who makes this</h2>
       <p>
         <a href="https://amanmittal.me" target="_blank" rel="noopener noreferrer">Aman Mittal</a>, a UX designer with
-        a computer science background who works on public digital services in India, including DigiLocker. Many of the
-        definitions are adapted from UX Companion, a glossary app by Cyber-Duck.
+        a computer science background who works on public digital services in India, including DigiLocker. This
+        glossary began with UX Companion, an app by Cyber-Duck, and every definition has since been rewritten.
       </p>
     </section>
   </main>

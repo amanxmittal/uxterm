@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState } from 'preact/compat';
 import useFocusOnChange from '../HicksCanteen/useFocusOnChange';
 
 const PARTS = [

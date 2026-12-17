@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState } from 'preact/compat';
 import styles from './styles.module.scss';
 
 export default function TypographyScaleLab() {
