@@ -151,7 +151,7 @@ In this order. If the new version goes live before the domain works, old links l
 - [x] Cloudflare, DNS for `uxbazaar.com`: delete the registrar's parking records for `uxbazaar.com` and keep only the Netlify one. Set it and `www` to "DNS only".
 - [x] Netlify, Domain management: `uxbazaar.com` is the primary domain, `uxterm.amanmittal.me` stays as a domain alias, and the certificate covers both.
 - [x] Publish the rename and the final audit's changes, then check the live site.
-- [ ] Cloudflare Web Analytics: add `uxbazaar.com` and put its new token in `src/layouts/BaseLayout.astro`.
+- [x] Cloudflare Web Analytics: add `uxbazaar.com` and put its new token in `src/layouts/BaseLayout.astro`.
 - [x] Google Search Console: add `uxbazaar.com`, submit its sitemap, then use Settings, Change of address on the old property. Keep the old address redirecting for at least a year.
 
 ## Before submitting to the award sites
