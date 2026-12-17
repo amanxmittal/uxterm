@@ -2,7 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Street from '../components/Street/Street.astro';
 import HomeSearch from '../components/TermSearch/HomeSearch.jsx';
-import { SITE_URL, getTerms } from '../lib/terms';
+import { FLAGSHIP_SLUGS, SITE_URL, getTerms } from '../lib/terms';
 import '../components/Street/street.scss';
 
 const terms = await getTerms();
@@ -67,7 +67,6 @@ const structuredData = {
         </div>
         <HomeSearch client:load />
       </div>
-      <h2 class="sr-only">Learn by playing</h2>
       <Street />
     </section>
 
@@ -79,7 +78,12 @@ const structuredData = {
             <h3>{letter}</h3>
             <ul>
               {terms.filter((term) => term.letter === letter).map((term) => (
-                <li><a href={term.slug}>{term.title}</a></li>
+                <li>
+                  <a href={term.slug}>
+                    {term.title}
+                    {FLAGSHIP_SLUGS.includes(term.slug) && <em>You can play this one</em>}
+                  </a>
+                </li>
               ))}
             </ul>
           </div>

@@ -1,0 +1,127 @@
+---
+import { render } from 'astro:content';
+import '@fontsource/ranga/latin-700.css';
+import displayFont from '@fontsource/ranga/files/ranga-latin-700-normal.woff2?url';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import TermPager from '../components/TermPager.astro';
+import Lunch from '../components/TiffinLunch/Lunch.jsx';
+import SplitTest from '../components/TiffinLunch/SplitTest.jsx';
+import { DISCIPLINES } from '../data/disciplines';
+import { buildTermJsonLd, getTermPages } from '../lib/terms';
+import '../components/TiffinLunch/tiffin.scss';
+
+const pages = await getTermPages();
+const { entry, prevTerm, nextTerm } = pages.find((page) => page.slug === '/progressive-disclosure')!;
+const { Content } = await render(entry);
+const { slug, tags, description } = entry.data;
+const topic = tags[0];
+const settings = ['Timer', 'Grid', 'Focus', 'ISO', 'Shutter', 'Size', 'Filter', 'Flash'];
+const links = [
+  { caption: 'Before: more of what?', text: 'More options' },
+  { caption: 'After: you know if you need it', text: 'Cabin class and travellers' },
+];
+---
+
+<BaseLayout title={entry.data.seoTitle} description={description} canonicalPath={slug} world="tiffin">
+  <Fragment slot="head">
+    <link rel="preload" href={displayFont} as="font" type="font/woff2" crossorigin />
+    <script is:inline type="application/ld+json" set:html={JSON.stringify(buildTermJsonLd(entry))} />
+  </Fragment>
+
+  <main id="main" tabindex="-1" class="place tiffin">
+    <section class="hero">
+      <div class="wrap">
+        <nav class="crumb" aria-label="Breadcrumb">
+          <a href="/">Glossary</a>
+          <span aria-hidden="true">/</span>
+          <a href={`/tags/${DISCIPLINES[topic].slug}`}>{topic}</a>
+        </nav>
+        <Lunch client:load>
+          <h1>Progressive Disclosure</h1>
+          <p class="hero__lede">Show the few things most people need, and keep the rest one step away.</p>
+          <p class="hero__tip">A tiffin is a stacked lunchbox that many people in India carry to work.</p>
+        </Lunch>
+      </div>
+    </section>
+
+    <section class="why" id="why">
+      <div class="wrap">
+        <div class="copy">
+          <h2>Why not show it all?</h2>
+          <p>
+            Everything on a screen asks for a little attention, even when you don’t need it. You have to look
+            at it before you can ignore it.
+          </p>
+          <p>
+            Put the main thing in front and beginners can start at once. Experts lose only one tap.
+          </p>
+        </div>
+        <div class="cameras">
+          <figure>
+            <div class="camera" role="img" aria-label="A camera app with a photo button lost among eight settings">
+              {settings.slice(0, 4).map((name) => <span>{name}</span>)}
+              <span class="camera__button"></span>
+              {settings.slice(4).map((name) => <span>{name}</span>)}
+            </div>
+            <figcaption>All at once: where’s the photo button?</figcaption>
+          </figure>
+          <figure>
+            <div class="camera camera--calm" role="img" aria-label="A camera app with one big photo button and a Settings button">
+              <span class="camera__button"></span>
+              <span>Settings</span>
+            </div>
+            <figcaption>One step away: take the photo</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="use" id="use">
+      <div class="wrap">
+        <div class="copy">
+          <h2>Use it in your designs</h2>
+          <p><strong>Do</strong> put what most people do most of the time first. Use real numbers, not opinions.</p>
+          <p><strong>Don’t</strong> hide costs, risks or anything people must fill in.</p>
+          <p>
+            <strong>Watch out:</strong> our tiffin has three tiers. On a screen, try to stop at two. After
+            that, people get lost.
+          </p>
+        </div>
+        <div class="compare">
+          {
+            links.map(({ caption, text }) => (
+              <figure>
+                <figcaption>{caption}</figcaption>
+                <div class="trip" role="img" aria-label={`A flight search with from, to and dates, and a link that says ${text}`}>
+                  <span>Delhi to Mumbai</span>
+                  <span>12 to 15 March</span>
+                  <b>{text}</b>
+                </div>
+              </figure>
+            ))
+          }
+        </div>
+      </div>
+    </section>
+
+    <section class="test" id="test">
+      <div class="wrap">
+        <SplitTest client:visible>
+          <h2>Curious? Split a flight search</h2>
+          <p>Five things want to be on the first screen. You decide which ones get in.</p>
+        </SplitTest>
+      </div>
+    </section>
+
+    <section class="more" id="more">
+      <div class="wrap">
+        <h2>Go deeper</h2>
+        <div class="more__body"><Content /></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="place-pager">
+    <TermPager prevTerm={prevTerm} nextTerm={nextTerm} topic={topic} />
+  </div>
+</BaseLayout>

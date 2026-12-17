@@ -2,7 +2,7 @@
 @use '../../styles/street-world.scss';
 
 // Each file holds only the letters on that shop's sign.
-$signs: canteen, fair, market, grocer, workshop, kitchen;
+$signs: canteen, fair, market, grocer, workshop, kitchen, tiffin;
 @each $sign in $signs {
   @font-face {
     font-family: 'Sign #{$sign}';
@@ -164,41 +164,265 @@ $signs: canteen, fair, market, grocer, workshop, kitchen;
   }
 }
 
-// The street
+// The street. A wide screen shows four shops and a button for the rest.
+// A narrow one shows a shop and a half, so it's clear there is more to swipe to.
 .street {
-  // The pavement runs the full width of the page behind the steps.
-  --step: 150px;
+  // Everything in a shop is drawn to the width of its column.
+  --col: min(25vw, 370px);
+  --step: 132px;
   --beam: #0b3434; // poles and roof edges drawn against the sky
-  padding: 0 max(0px, (100vw - 1480px) / 2) !important;
+  --pavement: #0b3434;
   display: grid;
-  grid-auto-flow: column;
-  grid-auto-columns: minmax(237px, 1fr);
-  overflow-x: auto;
-  scroll-snap-type: x proximity;
-  scrollbar-width: none;
   // Keeps awnings and price tags below the open search results.
   isolation: isolate;
-  background: linear-gradient(#0b3434 0 0) bottom / 100% var(--step) no-repeat;
-
-  // A mouse needs something to drag when the street is wider than the window.
-  @media (hover: hover) {
-    scrollbar-width: thin;
-    scrollbar-color: #ffd028 #0b3434;
-  }
-
-  @media (max-width: 700px) {
-    grid-auto-columns: 78vw;
-  }
 
   li {
     display: flex;
-    scroll-snap-align: start;
   }
+
+  @media (min-width: 900px) {
+    padding: 0 max(0px, (100vw - 1480px) / 2) !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    row-gap: 28px;
+    overflow-x: clip;
+
+    &:not([data-open]) li:nth-child(n + 5) {
+      display: none;
+    }
+  }
+
+  @media (min-width: 900px) and (max-width: 1199px) {
+    --step: 176px;
+  }
+
+  @media (max-width: 899px) {
+    --col: 38vw;
+    --step: 170px;
+    grid-auto-flow: column;
+    grid-auto-columns: var(--col);
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+
+    // Only for fingers: snapping would pull a shop reached with Tab back off the screen.
+    @media (pointer: coarse) {
+      scroll-snap-type: x proximity;
+
+      li {
+        scroll-snap-align: start;
+
+        &:last-child {
+          scroll-snap-align: end;
+        }
+      }
+    }
+
+    // A mouse needs something to drag.
+    @media (pointer: fine) {
+      scrollbar-width: thin;
+      scrollbar-color: var(--ink-primary) var(--pavement);
+    }
+  }
+
+  @media (max-width: 599px) {
+    --col: 64vw;
+    --step: 150px;
+  }
+
+  @media (max-width: 359px) {
+    --step: 190px;
+  }
+}
+
+.walk__head {
+  h2 {
+    font-size: 21px;
+    line-height: 1.25;
+    font-weight: 700;
+  }
+
+  a {
+    display: none;
+  }
+
+  @media (min-width: 900px) {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  @media (max-width: 899px) {
+    min-height: 48px;
+    padding: 0 clamp(16px, 3vw, 32px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+}
+
+.walk__bar {
+  display: none;
+}
+
+// Scrolling down walks you along the street. Only where the whole street fits on the screen, and
+// never for people who asked for less motion: they swipe instead.
+@media (max-width: 599px) and (min-height: 540px) and (prefers-reduced-motion: no-preference) and (scripting: enabled),
+  (min-width: 600px) and (max-width: 899px) and (min-height: 800px) and (prefers-reduced-motion: no-preference) and (scripting: enabled) {
+  .walk {
+    --view: calc(100svh - var(--header-height));
+    // On a tall screen the shops grow, so no empty pavement is left under them.
+    --room: calc(var(--view) - 48px - 32px);
+    --text: 150px; // the same as --step below
+    --walk-col: clamp(
+      min(64vw, (var(--room) - var(--text)) / 1.4),
+      (var(--room) - var(--text)) / 1.6,
+      78vw
+    );
+
+    @media (max-width: 359px) {
+      --text: 190px;
+    }
+
+    @media (max-width: 599px) and (max-height: 640px) {
+      --text: 84px;
+    }
+    // One pixel down the page is one pixel along the street.
+    height: calc(var(--view) + var(--walk-col) * 8 - 100vw);
+    background-color: #0b3434;
+
+    @media (min-width: 600px) {
+      --walk-col: clamp(38vw, calc((var(--room) - 170px) / 1.6), 52vw);
+    }
+  }
+
+  html[data-theme='dark'] .walk {
+    background-color: #031517;
+  }
+
+  .walk__view {
+    position: sticky;
+    top: var(--header-height);
+    height: var(--view);
+    display: flex;
+    flex-direction: column;
+    overflow: clip;
+    // Sky above, pavement below
+    background-color: var(--surface-canvas);
+
+    &::after {
+      content: '';
+      flex: 1;
+      background-color: #0b3434;
+    }
+  }
+
+  html[data-theme='dark'] .walk__view::after {
+    background-color: #031517;
+  }
+
+  // Any room still left goes to the sky and the pavement, half each.
+  .walk__head {
+    flex: 1 0 48px;
+  }
+
+  .walk__head a {
+    display: block;
+    padding: 12px 0;
+    font-weight: 600;
+    text-underline-offset: 5px;
+  }
+
+  .street {
+    --col: var(--walk-col);
+    width: max-content;
+    overflow: visible;
+    touch-action: pan-y;
+    will-change: transform;
+  }
+
+  .street .shop__window {
+    height: clamp(
+      var(--col) * 0.66,
+      var(--room) - var(--col) * 0.74 - var(--step),
+      var(--col) * 0.95
+    );
+  }
+
+  .walk__bar {
+    // Overlaps by a pixel, so the sky never shows through as a line.
+    margin-top: -1px;
+    position: relative;
+    padding: 8px 16px 20px;
+    display: block;
+    background-color: #0b3434;
+
+    i {
+      --at: calc(12.5% + var(--done, 0) * 87.5%);
+      display: block;
+      height: 4px;
+      border-radius: 2px;
+      background: linear-gradient(90deg, #ffd028 var(--at), #2c5a59 var(--at));
+    }
+  }
+
+  html[data-theme='dark'] .walk__bar {
+    background-color: #031517;
+  }
+}
+
+// Small phones: no summaries, so the street still fits.
+@media (max-width: 599px) and (max-height: 640px) {
+  .street {
+    --step: 84px;
+  }
+
+  .street .shop__step span {
+    display: none;
+  }
+}
+
+.street-more {
+  padding: 4px 16px 36px;
+  display: grid;
+  place-items: center;
+  background-color: #0b3434;
+
+  @media (max-width: 899px) {
+    display: none;
+  }
+
+  button {
+    min-height: 50px;
+    padding: 0 28px;
+    border: 2px solid #fff8ea;
+    border-radius: 999px;
+    background: none;
+    color: #fff8ea;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+
+    &:hover {
+      background-color: #fff8ea;
+      color: #0b3434;
+    }
+
+    &:focus-visible {
+      outline-color: #fff8ea !important;
+    }
+  }
+}
+
+html[data-theme='dark'] .street-more {
+  background-color: #031517;
 }
 
 html[data-theme='dark'] .street {
   --beam: #5fa39b;
-  background-image: linear-gradient(#031517 0 0);
+  --pavement: #031517;
 }
 
 .shop {
@@ -221,13 +445,14 @@ html[data-theme='dark'] .street {
 }
 
 .shop__sign {
-  height: 72px;
+  height: calc(var(--col) * 0.3);
   display: grid;
   place-items: center;
   background-color: var(--board);
   color: var(--letters);
   font-family: var(--sign-font);
-  font-size: var(--sign-size);
+  // Sign sizes are for a column of 240.
+  font-size: calc(var(--sign-size) * var(--col) / 240);
   line-height: 1;
   font-weight: 400;
   text-align: center;
@@ -236,27 +461,41 @@ html[data-theme='dark'] .street {
 
 .shop__window {
   position: relative;
-  height: 196px;
+  height: calc(var(--col) * 0.66);
+
+  @media (max-width: 899px) {
+    height: calc(var(--col) * 0.75);
+  }
   overflow: hidden;
   background-color: var(--inside);
   border: solid var(--wall);
-  border-width: 0 12px;
+  border-width: 0 calc(var(--col) * 0.05);
 }
 
 .shop__awning {
+  --stripe-width: calc(var(--col) / 10);
   position: absolute;
   z-index: 2;
-  inset: 0 -12px auto;
-  height: 40px;
-  background: repeating-linear-gradient(90deg, var(--stripe) 0 24px, #fff8ea 24px 48px);
+  inset: 0 calc(var(--col) * -0.05) auto;
+  height: calc(var(--stripe-width) * 1.65);
+  background: repeating-linear-gradient(
+    90deg,
+    var(--stripe) 0 var(--stripe-width),
+    #fff8ea var(--stripe-width) calc(var(--stripe-width) * 2)
+  );
   mask:
-    linear-gradient(#000 0 0) top / 100% 28px no-repeat,
-    radial-gradient(circle 12px at 12px 28px, #000 97%, transparent) 0 0 / 24px 100%;
+    linear-gradient(#000 0 0) top / 100% calc(var(--stripe-width) * 1.16) no-repeat,
+    radial-gradient(
+        circle calc(var(--stripe-width) / 2) at 50% calc(var(--stripe-width) * 1.15),
+        #000 97%,
+        transparent
+      )
+      0 0 / var(--stripe-width) 100%;
 }
 
 .shop__goods {
   position: absolute;
-  inset: 50px 10px 0;
+  inset: calc(var(--col) * 0.21) 4% 0;
   display: flex;
   align-items: flex-end;
   justify-content: center;
@@ -279,17 +518,31 @@ html[data-theme='dark'] .street {
   animation: shutter-up 0.9s cubic-bezier(0.6, 0, 0.2, 1) backwards;
 }
 
-@for $i from 1 through 6 {
+@for $i from 1 through 8 {
   .street li:nth-child(#{$i}) .shop__shutter {
-    animation-delay: #{0.15 + $i * 0.14}s;
+    animation-delay: #{0.15 + $i * 0.1}s;
   }
 }
 
 .shop__step {
   height: var(--step);
   padding: 18px 18px 0;
-  border-top: 10px solid var(--wall);
+  position: relative;
+  border-top: calc(var(--col) * 0.04) solid var(--wall);
   color: #fff8ea;
+
+  // The pavement runs the full width of the page.
+  &::before {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset: 0 -100vmax;
+    background-color: var(--pavement);
+
+    @media (max-width: 899px) {
+      inset-inline: 0;
+    }
+  }
 
   strong {
     display: block;
@@ -317,7 +570,7 @@ html[data-theme='dark'] .street {
   --letters: #ffc2d4;
   --stripe: #8f0c1c;
   --inside: #ffe9c7;
-  --sign-size: 41px;
+  --sign-size: 41;
 
   .plate {
     width: 36%;
@@ -341,7 +594,7 @@ html[data-theme='dark'] .street {
   --letters: #ffc53a;
   --stripe: #e23b2e;
   --inside: #2d3bb0;
-  --sign-size: 39px;
+  --sign-size: 39;
   --hoop: #ffc53a;
   --hoop-stripe: #e23b2e;
 
@@ -372,7 +625,7 @@ html[data-theme='dark'] .street {
   --letters: #ffb45c;
   --stripe: #f2417e;
   --inside: #5a1a6e;
-  --sign-size: 45px;
+  --sign-size: 45;
 
   .goods {
     width: 46%;
@@ -383,11 +636,11 @@ html[data-theme='dark'] .street {
     z-index: 1;
     top: 8px;
     right: 0;
-    padding: 5px 12px;
+    padding: 0.28em 0.65em;
     border-radius: 6px;
     background-color: #fff0dc;
     color: #2e0a3c;
-    font-size: 18px;
+    font-size: calc(var(--col) * 0.075);
     line-height: 1.2;
     font-weight: 800;
     transform: rotate(5deg);
@@ -404,13 +657,13 @@ html[data-theme='dark'] .street {
   --letters: #ffe27a;
   --stripe: #2fa65a;
   --inside: #0f5a37;
-  --sign-size: 38px;
+  --sign-size: 38;
 
   .shop__goods {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 0 18px;
-    padding: 0 14px;
+    gap: 0 calc(var(--col) * 0.07);
+    padding: 0 6%;
     align-items: end;
     justify-items: center;
     // Two shelves
@@ -421,7 +674,7 @@ html[data-theme='dark'] .street {
   }
 
   .grocery {
-    width: 54px;
+    width: calc(var(--col) * 0.21);
     margin-bottom: 4px;
   }
 }
@@ -432,7 +685,7 @@ html[data-theme='dark'] .street {
   --letters: #d9c5ff;
   --stripe: #9468e8;
   --inside: #c4a5ff;
-  --sign-size: 24px;
+  --sign-size: 24;
 
   .product {
     width: 32%;
@@ -451,7 +704,7 @@ html[data-theme='dark'] .street {
   --letters: #86e2d6;
   --stripe: #c5281c;
   --inside: #ffd98a;
-  --sign-size: 30px;
+  --sign-size: 30;
 
   // A long name, so it takes two lines.
   .shop__sign {
@@ -468,6 +721,64 @@ html[data-theme='dark'] .street {
   .tin-pic {
     width: 46%;
     margin-bottom: 6px;
+  }
+}
+
+.shop--tiffin {
+  --wall: #2c50dc;
+  --board: #fff3d6;
+  --letters: #2c50dc;
+  --stripe: #2c50dc;
+  --inside: #ffb59e;
+  --sign-size: 40;
+
+  .shop__sign {
+    white-space: normal;
+    text-wrap: balance;
+    line-height: 0.82;
+  }
+
+  .tower {
+    width: 38%;
+  }
+
+  .dish {
+    width: 29%;
+    margin-bottom: 4px;
+  }
+}
+
+.shop--parrot {
+  --wall: #ff6a4d;
+  --board: #2a0712;
+  --letters: #ff8d75;
+  --stripe: #0c7a43;
+  --inside: #ffd9a8;
+  --sign-font: var(--font-site);
+  --sign-size: 42;
+
+  .shop__sign {
+    font-weight: 800;
+    font-stretch: 88%;
+  }
+
+  .parrot {
+    width: 48%;
+    margin: 0;
+  }
+
+  .card {
+    width: 21%;
+    margin-bottom: 8%;
+    aspect-ratio: 3 / 4;
+    border: 3px solid #2a0712;
+    border-radius: 6px;
+    background: radial-gradient(circle, #ff6a4d 0 24%, transparent 26%), #fff8ea;
+    transform: rotate(-7deg);
+
+    &:last-child {
+      transform: rotate(7deg);
+    }
   }
 }
 
@@ -559,6 +870,13 @@ html[data-theme='dark'] .street {
     line-height: 1.3;
     font-weight: 600;
     text-decoration: none;
+
+    em {
+      display: block;
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 500;
+    }
 
     &:hover {
       text-decoration: underline;

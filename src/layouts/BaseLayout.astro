@@ -113,6 +113,16 @@ const shareUrl = `${siteUrl}/share/${shareImage}.png`;
         });
       })();
     </script>
+
+    {/* Cloudflare Web Analytics: counts visits without cookies. The token is public. */}
+    {import.meta.env.PROD && (
+      <script
+        is:inline
+        type="module"
+        src="https://static.cloudflareinsights.com/beacon.min.js"
+        data-cf-beacon='{"token": "4e085d7e35494975b3e727fb36a2cebd"}'
+      ></script>
+    )}
   </body>
 </html>
 

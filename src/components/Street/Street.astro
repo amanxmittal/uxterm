@@ -6,12 +6,17 @@ import Prize from '../FittsFair/Prize.jsx';
 import Ring from '../FittsFair/Ring.jsx';
 import Goods from '../AnchorMarket/Goods.jsx';
 import Grocery from '../SortingShop/Grocery.jsx';
+import Tower from '../TiffinLunch/Tower.jsx';
+import Dish from '../TiffinLunch/Dish.jsx';
+import Parrot from '../ParrotCards/Parrot.jsx';
 import Tin from '../SpiceKitchen/Tin.jsx';
 import Jar from '../SpiceKitchen/Jar.jsx';
 import Product from '../PrintWorkshop/Product.jsx';
 import { getTerms } from '../../lib/terms';
 
-// Left to right along the street. Add a shop here when its page is ready.
+// A wide screen shows the first four and keeps the rest behind one button. On a phone the
+// street stays in view and slides sideways as you scroll down the page. Put the best known terms first. The street holds eight: seven shops,
+// then the parrot. When another page is ready, swap a shop out.
 const SHOPS = [
   { id: 'canteen', slug: '/hicks-law', invite: 'Order lunch' },
   { id: 'fair', slug: '/fitts-law', invite: 'Throw a ring' },
@@ -19,20 +24,28 @@ const SHOPS = [
   { id: 'grocer', slug: '/card-sorting', invite: 'Stock the shelves' },
   { id: 'workshop', slug: '/design-systems', invite: 'Print some cloth' },
   { id: 'kitchen', slug: '/recognition-over-recall', invite: 'Cook from memory' },
+  { id: 'tiffin', slug: '/progressive-disclosure', invite: 'Open the lunchbox' },
+  { id: 'parrot', slug: '/practice', invite: 'Pick a card', name: 'Practice', line: 'Read what happened, then pick the idea that explains it' },
 ];
 
 const terms = await getTerms();
 const dish = (name: string) => DISHES.find((d) => d.name === name)!;
 ---
 
-<ul class="street">
-  {SHOPS.map(({ id, slug, invite }) => {
-    const term = terms.find((t) => t.slug === slug)!;
+<div class="walk">
+<div class="walk__view">
+<div class="walk__head">
+  <h2>{SHOPS.length} places to play</h2>
+  <a href="#index-title">Skip to A to Z</a>
+</div>
+<ul class="street" id="street">
+  {SHOPS.map(({ id, slug, invite, name, line }) => {
+    const term = terms.find((t) => t.slug === slug);
     return (
       <li>
         <a href={slug} class={`shop shop--${id}`}>
           <Roof shop={id} />
-          <h3 class="shop__sign">{term.title.split(' & ')[0]}</h3>
+          <h3 class="shop__sign">{name ?? term!.title.split(' & ')[0]}</h3>
           <div class="shop__window" aria-hidden="true">
             <div class="shop__awning" />
             <div class="shop__goods">
@@ -66,15 +79,114 @@ const dish = (name: string) => DISHES.find((d) => d.name === name)!;
                   <Jar color="#c5281c" />
                 </>
               )}
+              {id === 'tiffin' && (
+                <>
+                  <Dish name="vegetables" />
+                  <Tower />
+                  <Dish name="sweet" />
+                </>
+              )}
+              {id === 'parrot' && (
+                <>
+                  <span class="card"></span>
+                  <Parrot mood="idle" />
+                  <span class="card"></span>
+                </>
+              )}
             </div>
             <div class="shop__shutter" />
           </div>
           <div class="shop__step">
             <strong>{invite}</strong>
-            <span>{term.summary}</span>
+            <span>{line ?? term!.summary}</span>
           </div>
         </a>
       </li>
     );
   })}
 </ul>
+<div class="street-more">
+  <button type="button" aria-expanded="false" aria-controls="street" data-street-more>
+    Show all {SHOPS.length} places
+  </button>
+</div>
+<span class="walk__bar" aria-hidden="true"><i></i></span>
+</div>
+</div>
+
+<script>
+  // One listener for the life of the tab, so page transitions need no rebinding.
+  document.addEventListener('click', (e) => {
+    const button = (e.target as Element).closest<HTMLButtonElement>('[data-street-more]');
+    if (!button) return;
+    const street = document.getElementById('street')!;
+    const open = street.toggleAttribute('data-open');
+    button.setAttribute('aria-expanded', String(open));
+    button.textContent = open ? 'Show fewer' : `Show all ${street.children.length} places`;
+    // The new shops come before the button, so take keyboard users to the first one.
+    if (open) street.children[4].querySelector('a')!.focus({ preventScroll: true });
+  });
+
+  // Walking: on a phone, how far you have scrolled past the street sets how far along it you are.
+  // The CSS decides when this is on, by making the view sticky.
+  const getWalk = () => {
+    const box = document.querySelector<HTMLElement>('.walk');
+    const view = box?.querySelector<HTMLElement>('.walk__view');
+    const street = document.getElementById('street');
+    if (!box || !view || !street) return null;
+    const { position, top } = getComputedStyle(view);
+    return {
+      box,
+      street,
+      on: position === 'sticky',
+      top: parseFloat(top),
+      travel: box.offsetHeight - view.offsetHeight,
+      length: street.offsetWidth - view.offsetWidth,
+    };
+  };
+
+  const walk = () => {
+    const w = getWalk();
+    if (!w) return;
+    const done = w.on ? Math.min(Math.max((w.top - w.box.getBoundingClientRect().top) / w.travel, 0), 1) : 0;
+    w.street.style.transform = w.on ? `translate3d(${-done * w.length}px, 0, 0)` : '';
+    w.box.style.setProperty('--done', String(done));
+  };
+  let frame = 0;
+  const walkSoon = () => {
+    cancelAnimationFrame(frame);
+    frame = requestAnimationFrame(walk);
+  };
+  window.addEventListener('scroll', walkSoon, { passive: true });
+  window.addEventListener('resize', walkSoon);
+  document.addEventListener('astro:page-load', walk);
+
+  // People will also try to swipe sideways. Turn that into the same walk.
+  let touch: { x: number; y: number; sideways?: boolean } | null = null;
+  document.addEventListener('touchstart', (e) => {
+    const onStreet = (e.target as Element).closest('#street') && getWalk()?.on;
+    touch = onStreet ? { x: e.touches[0].clientX, y: e.touches[0].clientY } : null;
+  }, { passive: true });
+  document.addEventListener('touchmove', (e) => {
+    if (!touch) return;
+    const { clientX, clientY } = e.touches[0];
+    const dx = touch.x - clientX;
+    touch.sideways ??= Math.abs(dx) > Math.abs(touch.y - clientY);
+    if (touch.sideways) window.scrollBy({ top: dx * 1.4, behavior: 'instant' });
+    touch.x = clientX;
+  }, { passive: true });
+
+  // Bring a shop reached with Tab fully into view.
+  document.addEventListener('focusin', (e) => {
+    const shop = (e.target as Element).closest<HTMLElement>('.street a');
+    if (!shop?.matches(':focus-visible') || window.innerWidth >= 900) return;
+    const w = getWalk();
+    if (!w?.on) {
+      shop.scrollIntoView({ block: 'nearest', inline: 'start', behavior: 'instant' });
+      return;
+    }
+    const along = Math.min(shop.parentElement!.offsetLeft / w.length, 1);
+    const start = w.box.getBoundingClientRect().top + window.scrollY - w.top;
+    window.scrollTo({ top: start + along * w.travel, behavior: 'instant' });
+  });
+</script>

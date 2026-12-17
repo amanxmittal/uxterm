@@ -25,18 +25,20 @@ const PAINTS = {
   grocer: ['#4cc973', '#062818'],
   workshop: ['#c4a5ff', '#21104d'],
   kitchen: ['#54d1c2', '#4a0d12'],
+  tiffin: ['#2c50dc', '#fff3d6'],
   street: ['#ffd028', '#0b3434'],
   parrot: ['#ff6a4d', '#2a0712'],
 };
 
-// Worlds whose signs have their own lettering.
+// Worlds whose signs have their own lettering, with its weight.
 const SIGN_FONTS = {
-  canteen: 'rozha-one',
-  fair: 'shrikhand',
-  market: 'rakkas',
-  grocer: 'modak',
-  workshop: 'gajraj-one',
-  kitchen: 'yatra-one',
+  canteen: 'rozha-one-latin-400',
+  fair: 'shrikhand-latin-400',
+  market: 'rakkas-latin-400',
+  grocer: 'modak-latin-400',
+  workshop: 'gajraj-one-latin-400',
+  kitchen: 'yatra-one-latin-400',
+  tiffin: 'ranga-latin-700',
 };
 
 const open = (path) => fontkit.create(readFileSync(join(process.cwd(), path)));
@@ -51,7 +53,7 @@ const anek = (wght, wdth) =>
     once('anek', () => open('public/fonts/AnekLatin-subset.woff2')).getVariation({ wght, wdth })
   );
 const signFont = (name) =>
-  once(name, () => open(`node_modules/@fontsource/${name}/files/${name}-latin-400-normal.woff2`));
+  once(name, () => open(`node_modules/@fontsource/${name.split('-latin')[0]}/files/${name}-normal.woff2`));
 
 const measure = (font, text) => font.layout(text).advanceWidth / font.unitsPerEm;
 

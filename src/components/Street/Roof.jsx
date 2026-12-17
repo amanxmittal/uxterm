@@ -76,6 +76,26 @@ const ROOFS = {
       {range(6).map((i) => <path key={i} d={`M${20 + i * 40} 82l8 7-8 7-8-7Z`} fill="#4a0d12" />)}
     </>
   ),
+  tiffin: (
+    <>
+      {/* A railway station front, where lunchboxes change trains */}
+      <path d="M0 62h240v34H0Z" fill="#2c50dc" />
+      <path d="M76 96V30L120 6l44 24v66Z" fill="#2c50dc" />
+      <path d="M68 34L120 5l52 29" fill="none" stroke={CREAM} strokeWidth="7" strokeLinecap="round" strokeLinejoin="round" />
+      <circle cx="120" cy="54" r="21" fill={CREAM} />
+      <path d="M120 41v13l9 6" fill="none" stroke="#12206e" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
+      {[10, 42, 174, 206].map((x) => <path key={x} d={`M${x} 96V84q0-10 12-10t12 10v12Z`} fill={CREAM} />)}
+    </>
+  ),
+  parrot: (
+    <>
+      {/* The parrot sits under a tree */}
+      <path d="M108 60h24l6 36h-36Z" fill="#a3561f" />
+      <path d="M20 92Q-8 76 14 58 10 34 44 34 56 10 92 18q28-20 58 0 36-6 44 20 34 0 32 26 18 18-8 28Z" fill="#0c7a43" />
+      <path d="M44 74Q30 56 56 50 66 32 90 40q26-16 44 2 32-8 36 14 24 4 14 18Z" fill="#22a457" />
+      {[[58, 64], [94, 54], [132, 62], [166, 64], [110, 30]].map(([x, y]) => <circle key={x} cx={x} cy={y} r="5" fill="#ff6a4d" />)}
+    </>
+  ),
 };
 
 export default function Roof({ shop }) {

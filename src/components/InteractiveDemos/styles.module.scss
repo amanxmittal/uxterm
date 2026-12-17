@@ -227,19 +227,3 @@
   flex-direction: column;
   gap: 10px;
 }
-
-.settingRow {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 12px;
-  font-size: 16px;
-  color: var(--ink-primary);
-  padding-bottom: 8px;
-  border-bottom: 1px solid var(--border-hairline);
-
-  &:last-child {
-    padding-bottom: 0;
-    border-bottom: none;
-  }
-}

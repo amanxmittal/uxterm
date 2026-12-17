@@ -29,11 +29,12 @@ Rules that keep it clear:
 | Anchoring page | Built |
 | Card Sorting page | Built |
 | Design Systems page | Built |
-| Recognition over Recall page | Built, not yet published |
+| Recognition over Recall page | Built |
+| Progressive Disclosure page | Built, not yet published |
 | Homepage street, search and A to Z | Built |
 | Topics signpost, seven lanes and Practice | Built |
 | Header, footer, search dialog | Built, recolours per page |
-| Standard term page (94 terms) | Built, one colour per topic |
+| Standard term page (93 terms) | Built, one colour per topic |
 | Text | All 100 terms rewritten in plain words and fact-checked. A word-for-word check finds no copied UX Companion sentences |
 | Live site | The new version, since 16 December 2026 |
 
@@ -114,7 +115,7 @@ Run this alongside phases 2 to 4, one topic at a time.
 - [x] Page titles that match what people type (`seoTitle` in each term's file).
 - [x] Links between related terms inside the text, where a term is clearly named.
 - [x] Set up Google Search Console and submit the sitemap.
-- [ ] Add simple, cookie-free analytics (Cloudflare Web Analytics suggested).
+- [x] Add simple, cookie-free analytics (Cloudflare Web Analytics, in `BaseLayout.astro`).
 - [x] Remove the second public copy at `uxterm.vercel.app`.
 
 **What to expect:** Nielsen Norman Group, Laws of UX and Wikipedia have years of links behind them. Nobody can promise the top spot, and new pages usually take months to climb. The realistic way in is smaller searches ("Hick's Law example", "Hick's Law vs Miller's Law") and interactive pages that people choose to link to.
@@ -132,7 +133,7 @@ Run this alongside phases 2 to 4, one topic at a time.
 
 ## After launch
 
-- [ ] Add one or two worlds a month. Choose them from Search Console data. First one built: Recognition over Recall, a spice tin with and without names.
+- [ ] Add one or two worlds a month. Choose them from Search Console data. First one built: Recognition over Recall, a spice tin with and without names. Second: Progressive Disclosure, a stacked lunchbox.
 - [ ] Optional: show how other visitors did ("most people took twice as long with 24 dishes"). Original data earns links. It needs a small database and a clear privacy note.
 
 Ideas for later worlds:
@@ -144,7 +145,6 @@ Ideas for later worlds:
 | Social Proof | Two tea stalls, one with a queue |
 | Color Theory | Mixing powders at Holi |
 | Chunking | Hearing a phone number read aloud |
-| Progressive Disclosure | Opening a tiffin, one layer at a time |
 | Peak-end Rule | Rating a long train journey |
 
 ## Decisions made

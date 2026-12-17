@@ -6,4 +6,5 @@ export const FLAGSHIP_WORLDS = {
   '/card-sorting': 'grocer',
   '/design-systems': 'workshop',
   '/recognition-over-recall': 'kitchen',
+  '/progressive-disclosure': 'tiffin',
 };

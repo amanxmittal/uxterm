@@ -2,7 +2,6 @@ import React from 'react';
 import GestaltDemo from './GestaltDemo';
 import ContrastDemo from './ContrastDemo';
 import ChunkingLab from './ChunkingLab';
-import ProgressiveDisclosureLab from './ProgressiveDisclosureLab';
 import TypographyScaleLab from './TypographyScaleLab';
 
 export default function LabMount({ termId }) {
@@ -16,8 +15,6 @@ export default function LabMount({ termId }) {
     case 'chunking':
     case 'millers-law':
       return <ChunkingLab />;
-    case 'progressive-disclosure':
-      return <ProgressiveDisclosureLab />;
     case 'leading':
       return <TypographyScaleLab />;
     default:
