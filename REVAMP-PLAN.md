@@ -168,7 +168,7 @@ In this order. If the new version goes live before the domain works, old links l
 ## Google Search Console
 
 - [ ] Request indexing for the homepage, `/hicks-law`, `/fitts-law`, `/anchoring`, `/card-sorting`, `/design-systems`, `/recognition-over-recall` and `/progressive-disclosure`.
-- [ ] A week after the move: check that the new sitemap says "Success" with about 110 pages.
+- [ ] From 24 December 2026: check that the new sitemap says "Success" with about 110 pages.
 - [ ] Check that visits show up in Cloudflare Web Analytics.
 
 ## Content
